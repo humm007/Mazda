@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Configuration culture="" version="1.00">
+  <Items>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="0C" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="0D" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="04" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="49" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="10" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="66.1" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="0B" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="33" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="70.1" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="70.2" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="69.1" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="69.2" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="69.3" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="69.4" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="69.5" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="69.6" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="4C" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="11" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="72.1" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="72.2" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="73.1" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="7A.1" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="78.1" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="78.2" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="78.3" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="05" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="0F" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="5C" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="1" uid="42" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="2" uid="pw7WOX" />
+    </Item>
+    <Item ItemType="PIDLoggableItem">
+      <PID pt="17" uid="yqhhvF" />
+    </Item>
+  </Items>
+  <CsvFileSettings>
+    <TimeColumnFormat>Seconds</TimeColumnFormat>
+    <Precision>0</Precision>
+  </CsvFileSettings>
+</Configuration>

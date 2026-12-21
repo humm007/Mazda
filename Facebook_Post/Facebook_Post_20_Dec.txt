@@ -1,0 +1,35 @@
+Mazda3 2.2 SKYACTIV-D 150PS (66 plate, manual, about 141,250 miles). The DPF light is still flashing and P2458 keeps coming back after a successful forced regen. Now the car has started jerking at low revs. Any help is appreciated 🙏
+
+Short version: the DPF is clean (FORScan readings before and after are in the photo). But the engine computer still acts as if it's full. The DPF light keeps flashing, and P2458 comes back as soon as I switch the ignition on. Today a new problem started: jerking in 2nd to 4th gear at low revs.
+
+What I've done so far (FORScan and OBDwiz on a laptop):
+• 10 Dec: found both EGR connectors UNPLUGGED (main EGR valve and EGR cooler bypass valve). Both valves had been replaced with used parts at some point. I plugged them back in, and in FORScan both valves now follow the commanded position.
+• 14 Dec: the FORScan clear did nothing (codes still there after a fresh read). OBDwiz "Clear Trouble Codes" with ignition on and engine off did work.
+• 14 Dec: FORScan Injector Calibration, completed successfully.
+• 14 Dec: FORScan DPF Static Regeneration, about an hour, "regeneration successful".
+• 14 Dec: oil and filter changed (Castrol EDGE 5W-30 C3, MANN filter), oil reset done. Before the change, the oil was halfway between MAX and the X mark.
+
+Results (same test before and after: warm engine, 2 min idle, 2 min at 2,000 rpm, 1 min idle):
+• DPF pressure at idle: 2.48 → 0.25 kPa
+• DPF pressure at about 2,000 rpm: 5.26 → 0.66 kPa
+• Soot (PM_ACC): 9.92 → 0.02 g/L
+So the filter itself looks clean.
+
+But (codes as of my last full read on 14 Dec):
+• Regen count (DPF_REG_CNT) stayed at 105, and distance since regen (REG_DIS) did not reset (879 → 880 km)
+• DPF light still flashing (still flashing today)
+• P2458:00 (DPF excess accumulation, mid) came back at key-on with the engine off, straight after every clear
+• P0101 (MAF) was stored before. I cleared it on 14 Dec and it hadn't come back at the 14 Dec reads. I haven't re-read the codes since today's drive
+• Other modules only have old history codes: ABS C1031 (TPMS) and U0401, camera U0401/U0415/C1001, parking sensor B1B36, SSU P0830
+• PCM calibration: SHBM-188K2-G
+
+NEW today (20 Dec): I drove about 10 miles. In 2nd, 3rd and 4th, at a steady speed with light throttle under 2,000 rpm, the car jerks. Power cuts and comes back, like a learner driver bunny-hopping. It has never done this before, even with the DPF light flashing. No new warning lights, just the flashing DPF light. I've hardly driven since 14 Dec, so this was the first proper drive since the injector calibration and the regen.
+
+My questions:
+1. Has anyone had P2458 come straight back and the DPF light keep flashing after a successful FORScan static regen, with soot reading near zero? What fixed it: a second static regen, FORScan "Reset DPF Learned Values", or a Mazda dealer (IDS/MDARS)?
+2. Should DPF_REG_CNT go up and REG_DIS reset after a static regen? Mine didn't change.
+3. Is "Reset DPF Learned Values" OK to do on the original DPF when it's clean but hasn't been replaced?
+4. For the jerking at steady low revs, several things changed since 10 Dec: EGR plugged back in (used valves, so EGR is working again), codes cleared, injector calibration (it changed the learned fuel values), and the static regen. Which would you suspect? Has anyone seen a sticky EGR valve or cooler bypass valve cause this, or the torque limit while P2458 is set?
+5. Is there a TSB or software update for this calibration?
+
+Tomorrow I'm doing a test drive with FORScan recording (rpm, MAF, boost, rail pressure, EGR commanded vs actual) and will post the results. Thanks in advance 🙏

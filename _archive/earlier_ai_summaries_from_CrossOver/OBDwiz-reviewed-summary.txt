@@ -1,0 +1,62 @@
+OBDwiz saved diagnostic report review
+Source: Diagnostic Report.drt
+Created: 12/07/2026 00:31:50
+Calibration ID: SHBMEG000SH06060
+CVN: E78B8308
+
+Stored code(s):
+P0101 | Stored | Mass or Volume Air Flow Sensor "A" Circuit Range/Performance
+
+FreezeFrame (snapshot at report creation, not the later screen):
+Coolant, C: 85
+RPM: 1068.75
+Vehicle speed, km/h: 63
+MAF, g/s (OBDwiz reported metric): 19.7665369649805
+BARO, kPa: 101
+Module voltage, V: 13.847
+Accelerator D, %: 0
+Accelerator E, %: 0
+Coolant channel 2, C (requires validation): 135
+Boost pressure actual A, kPa: 108.125
+Exhaust pressure, kPa: 130.8
+DPF differential pressure, kPa: 3.29
+
+PIDResults (snapshot at report creation, not the later screen):
+Coolant, C: 9
+Intake MAP, kPa: 100
+RPM: 0
+Vehicle speed, km/h: 0
+MAF, g/s (OBDwiz reported metric): 0.622568093385214
+BARO, kPa: 104
+Module voltage, V: 11.845
+Accelerator D, %: 0
+Accelerator E, %: 0
+MAF A, g/s: 0.625
+Coolant channel 2, C (requires validation): 135
+Boost pressure actual A, kPa: 103.8125
+Exhaust pressure, kPa: 105.12
+DPF differential pressure, kPa: -0.08
+
+Mode 06 records: 10
+Records marked TestsComplete=True: 6
+This flag is not an independent overall vehicle pass/fail diagnosis.
+OBDMID=1 | TID=134 | UnitScalingId=20 | RawValue=31 | RawMin=0 | RawMax=100 | TestsComplete=True
+OBDMID=1 | TID=135 | UnitScalingId=47 | RawValue=98 | RawMin=64 | RawMax=137 | TestsComplete=True
+OBDMID=33 | TID=132 | UnitScalingId=150 | RawValue=0 | RawMin=0 | RawMax=0 | TestsComplete=False
+OBDMID=33 | TID=144 | UnitScalingId=150 | RawValue=0 | RawMin=0 | RawMax=0 | TestsComplete=False
+OBDMID=49 | TID=129 | UnitScalingId=132 | RawValue=0 | RawMin=0 | RawMax=0 | TestsComplete=True
+OBDMID=49 | TID=130 | UnitScalingId=132 | RawValue=0 | RawMin=0 | RawMax=0 | TestsComplete=True
+OBDMID=133 | TID=146 | UnitScalingId=131 | RawValue=62621 | RawMin=32768 | RawMax=3000 | TestsComplete=True
+OBDMID=133 | TID=147 | UnitScalingId=131 | RawValue=62621 | RawMin=57536 | RawMax=32767 | TestsComplete=True
+OBDMID=178 | TID=128 | UnitScalingId=23 | RawValue=724 | RawMin=130 | RawMax=65535 | TestsComplete=False
+OBDMID=178 | TID=129 | UnitScalingId=23 | RawValue=2274 | RawMin=20 | RawMax=65535 | TestsComplete=False
+
+Interpretation limits:
+- FreezeFrame contains historical running data. PIDResults contains the report-time engine-off snapshot.
+- DPF differential pressure is -0.08 kPa in the saved engine-off snapshot; the historical freeze-frame value is 3.29 kPa. Neither measures soot/ash directly or proves filter condition.
+- OBDwiz generic MAP is 100 kPa while FORScan generic MAP is 10 kPa; the second FORScan pressure channel is 103.8-103.9 kPa. Resolve source/scaling before blaming a sensor.
+- OBDwiz historical MAF is 19.7665369649805 g/s; the earlier FORScan snapshot reports 5.08 g/s. These values must not be treated as equivalent without accounting for decoding/scaling.
+- No raw diagnostic transport capture is available to attribute these differences definitively.
+- Readiness complete does not mean the corresponding system has no fault.
+- The communication error screenshot alone does not establish its cause.
+- Generic code reporting does not replace the manufacturer-specific P2458 result in the FORScan report.

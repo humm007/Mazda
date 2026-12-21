@@ -1,0 +1,194 @@
+PidType,UniqueId,Frame,Time,Value,elapsed_seconds,Id,PidName,PidDescription,UnitCategory,MetricUnitName
+1,0D,3042,639322006257860877,0.0,0.0,1,VehicleSpeed,Vehicle speed,2,km/h
+1,10,3042,639322006258332153,0.622568093385214,0.0471276,2,MassAirFlowRate,Mass air flow rate,13,g/s
+1,0D,3043,639322006258987967,0.0,0.112709,1,VehicleSpeed,Vehicle speed,2,km/h
+1,10,3043,639322006259461310,0.622568093385214,0.1600433,2,MassAirFlowRate,Mass air flow rate,13,g/s
+1,11,3043,639322006259934388,91.76470588235294,0.2073511,3,ThrottlePosition,Absolute throttle position,15,%
+1,47,3043,639322006260421590,91.76470588235294,0.2560713,4,AbsoluteThrottlePositionB,Absolute throttle position B,15,%
+1,49,3043,639322006260894368,0.0,0.3033491,5,AcceleratorPedalPositionD,Accelerator pedal position D,15,%
+1,4A,3043,639322006261388631,0.0,0.3527754,6,AcceleratorPedalPositionE,Accelerator pedal position E,15,%
+1,33,3043,639322006261813618,104.0,0.3952741,7,BarometricPressure,Barometric pressure,6,kPa
+1,04,3043,639322006262348410,0.0,0.4487533,8,EngineLoad,Calculated load value,15,%
+1,69.1,3043,639322006262991354,0.0,0.5130477,9,CommandedEGRADutyCyclePosition,Commanded EGR A duty cycle/position,15,%
+1,69.3,3043,639322006262991354,99.21875,0.5130477,10,EGRAError,EGR A error,15,%
+1,69.4,3043,639322006262991354,0.0,0.5130477,11,CommandedEGRBDutyCyclePosition,Commanded EGR B duty cycle/position,15,%
+1,69.6,3043,639322006262991354,99.21875,0.5130477,12,EGRBError,EGR B error,15,%
+1,6D.1,3043,639322006263632553,0.0,0.5771676,13,CommandedFuelRailPressureA,Commanded fuel rail pressure A,6,kPa
+1,42,3043,639322006264106004,11.829,0.6245127,14,ControlModuleVoltage,Control module voltage,19,V
+1,7A.1,3043,639322006264762066,-0.06,0.6901189,15,DieselParticulateFilterBank1DeltaPressure,DPF bank 1 delta pressure,6,kPa
+1,05,3043,639322006265227813,9.0,0.7366936,16,EngineCoolantTemp,Engine coolant temperature,5,°C
+1,67.1,3043,639322006265691780,9.0,0.7830903,17,EngineCoolantTemperature1,Engine coolant temperature 1,5,°C
+1,67.2,3043,639322006265691780,135.0,0.7830903,18,EngineCoolantTemperature2,Engine coolant temperature 2,5,°C
+1,5C,3043,639322006266163845,10.0,0.8302968,19,EngineOilTemperature,Engine oil temperature,5,°C
+1,0C,3043,639322006266662576,0.0,0.8801699,20,EngineRPM,Engine RPM,16,RPM
+1,5D,3043,639322006267153250,0.0,0.9292373,21,FuelInjectionTiming,Fuel injection timing,14,deg
+1,51,3043,639322006267623818,4.0,0.9762941,22,FuelType,Fuel type,0,
+1,0F,3043,639322006268081502,16.0,1.0220625,23,IntakeAirTemperature,Intake air temperature,5,°C
+1,66.1,3043,639322006268581965,0.625,1.0721088,24,MassAirFlowSensorA,Mass air flow sensor A,13,g/s
+1,0B,3043,639322006269080699,100.0,1.1219822,25,IntakeManifoldPressure,Intake manifold absolute pressure,6,kPa
+1,30,3043,639322006269550429,28.0,1.1689552,26,NumWarmUpsSinceCodesCleared,Number of warm-ups since DTCs cleared,18,
+1,1C,3043,639322006270010755,6.0,1.2149878,27,OBDStandard,OBD requirements to which vehicle or engine is certified,0,
+1,0D,3044,639322006271620615,0.0,1.3759738,1,VehicleSpeed,Vehicle speed,2,km/h
+1,10,3044,639322006272090389,0.622568093385214,1.4229512,2,MassAirFlowRate,Mass air flow rate,13,g/s
+1,11,3044,639322006272571194,91.76470588235294,1.4710317,3,ThrottlePosition,Absolute throttle position,15,%
+1,47,3044,639322006273055022,91.76470588235294,1.5194145,4,AbsoluteThrottlePositionB,Absolute throttle position B,15,%
+1,49,3044,639322006273530320,0.0,1.5669443,5,AcceleratorPedalPositionD,Accelerator pedal position D,15,%
+1,4A,3044,639322006274015079,0.0,1.6154202,6,AcceleratorPedalPositionE,Accelerator pedal position E,15,%
+1,33,3044,639322006274481234,104.0,1.6620357,7,BarometricPressure,Barometric pressure,6,kPa
+1,04,3044,639322006274987973,0.0,1.7127096,8,EngineLoad,Calculated load value,15,%
+1,69.1,3044,639322006275394611,0.0,1.7533734,9,CommandedEGRADutyCyclePosition,Commanded EGR A duty cycle/position,15,%
+1,69.3,3044,639322006275394611,99.21875,1.7533734,10,EGRAError,EGR A error,15,%
+1,69.4,3044,639322006275394611,0.0,1.7533734,11,CommandedEGRBDutyCyclePosition,Commanded EGR B duty cycle/position,15,%
+1,69.6,3044,639322006275394611,99.21875,1.7533734,12,EGRBError,EGR B error,15,%
+1,6D.1,3044,639322006275929192,0.0,1.8068315,13,CommandedFuelRailPressureA,Commanded fuel rail pressure A,6,kPa
+1,7A.1,3044,639322006276349822,-0.07,1.8488945,15,DieselParticulateFilterBank1DeltaPressure,DPF bank 1 delta pressure,6,kPa
+1,0C,3044,639322006276896284,0.0,1.9035407,20,EngineRPM,Engine RPM,16,RPM
+1,5D,3044,639322006277379992,0.0,1.9519115,21,FuelInjectionTiming,Fuel injection timing,14,deg
+1,66.1,3044,639322006277871895,0.625,2.0011018,24,MassAirFlowSensorA,Mass air flow sensor A,13,g/s
+1,0B,3044,639322006278335738,100.0,2.0474861,25,IntakeManifoldPressure,Intake manifold absolute pressure,6,kPa
+1,0D,3045,639322006279775918,0.0,2.1915041,1,VehicleSpeed,Vehicle speed,2,km/h
+1,10,3045,639322006280238464,0.622568093385214,2.2377587,2,MassAirFlowRate,Mass air flow rate,13,g/s
+1,11,3045,639322006280714978,91.76470588235294,2.2854101,3,ThrottlePosition,Absolute throttle position,15,%
+1,47,3045,639322006281201539,91.76470588235294,2.3340662,4,AbsoluteThrottlePositionB,Absolute throttle position B,15,%
+1,49,3045,639322006281686546,0.0,2.3825669,5,AcceleratorPedalPositionD,Accelerator pedal position D,15,%
+1,4A,3045,639322006282180873,0.0,2.4319996,6,AcceleratorPedalPositionE,Accelerator pedal position E,15,%
+1,33,3045,639322006282641849,104.0,2.4780972,7,BarometricPressure,Barometric pressure,6,kPa
+1,04,3045,639322006283127201,0.0,2.5266324,8,EngineLoad,Calculated load value,15,%
+1,69.1,3045,639322006283550492,0.0,2.5689615,9,CommandedEGRADutyCyclePosition,Commanded EGR A duty cycle/position,15,%
+1,69.3,3045,639322006283550492,99.21875,2.5689615,10,EGRAError,EGR A error,15,%
+1,69.4,3045,639322006283550492,0.0,2.5689615,11,CommandedEGRBDutyCyclePosition,Commanded EGR B duty cycle/position,15,%
+1,69.6,3045,639322006283550492,99.21875,2.5689615,12,EGRBError,EGR B error,15,%
+1,6D.1,3045,639322006284032424,0.0,2.6171547,13,CommandedFuelRailPressureA,Commanded fuel rail pressure A,6,kPa
+1,7A.1,3045,639322006284577400,-0.08,2.6716523,15,DieselParticulateFilterBank1DeltaPressure,DPF bank 1 delta pressure,6,kPa
+1,0C,3045,639322006285051442,0.0,2.7190565,20,EngineRPM,Engine RPM,16,RPM
+1,5D,3045,639322006285525540,0.0,2.7664663,21,FuelInjectionTiming,Fuel injection timing,14,deg
+1,66.1,3045,639322006285994185,0.625,2.8133308,24,MassAirFlowSensorA,Mass air flow sensor A,13,g/s
+1,0B,3045,639322006286490807,100.0,2.862993,25,IntakeManifoldPressure,Intake manifold absolute pressure,6,kPa
+1,0D,3046,639322006288079005,0.0,3.0218128,1,VehicleSpeed,Vehicle speed,2,km/h
+1,10,3046,639322006288568999,0.622568093385214,3.0708122,2,MassAirFlowRate,Mass air flow rate,13,g/s
+1,11,3046,639322006289034864,91.76470588235294,3.1173987,3,ThrottlePosition,Absolute throttle position,15,%
+1,47,3046,639322006289519133,91.76470588235294,3.1658256,4,AbsoluteThrottlePositionB,Absolute throttle position B,15,%
+1,49,3046,639322006289990919,0.0,3.2130042,5,AcceleratorPedalPositionD,Accelerator pedal position D,15,%
+1,4A,3046,639322006290490827,0.0,3.262995,6,AcceleratorPedalPositionE,Accelerator pedal position E,15,%
+1,33,3046,639322006290903674,104.0,3.3042797,7,BarometricPressure,Barometric pressure,6,kPa
+1,04,3046,639322006291460817,0.0,3.359994,8,EngineLoad,Calculated load value,15,%
+1,69.1,3046,639322006292068434,0.0,3.4207557,9,CommandedEGRADutyCyclePosition,Commanded EGR A duty cycle/position,15,%
+1,69.3,3046,639322006292068434,99.21875,3.4207557,10,EGRAError,EGR A error,15,%
+1,69.4,3046,639322006292068434,0.0,3.4207557,11,CommandedEGRBDutyCyclePosition,Commanded EGR B duty cycle/position,15,%
+1,69.6,3046,639322006292068434,99.21875,3.4207557,12,EGRBError,EGR B error,15,%
+1,6D.1,3046,639322006292504737,0.0,3.464386,13,CommandedFuelRailPressureA,Commanded fuel rail pressure A,6,kPa
+1,7A.1,3046,639322006293031194,-0.08,3.5170317,15,DieselParticulateFilterBank1DeltaPressure,DPF bank 1 delta pressure,6,kPa
+1,0C,3046,639322006293532542,0.0,3.5671665,20,EngineRPM,Engine RPM,16,RPM
+1,5D,3046,639322006294008289,0.0,3.6147412,21,FuelInjectionTiming,Fuel injection timing,14,deg
+1,66.1,3046,639322006294485599,0.625,3.6624722,24,MassAirFlowSensorA,Mass air flow sensor A,13,g/s
+1,0B,3046,639322006294955912,100.0,3.7095035,25,IntakeManifoldPressure,Intake manifold absolute pressure,6,kPa
+1,0D,3047,639322006296340385,0.0,3.8479508,1,VehicleSpeed,Vehicle speed,2,km/h
+1,10,3047,639322006296872067,0.622568093385214,3.901119,2,MassAirFlowRate,Mass air flow rate,13,g/s
+1,11,3047,639322006297364555,91.76470588235294,3.9503678,3,ThrottlePosition,Absolute throttle position,15,%
+1,47,3047,639322006297834524,91.76470588235294,3.9973647,4,AbsoluteThrottlePositionB,Absolute throttle position B,15,%
+1,49,3047,639322006298313391,0.0,4.0452514,5,AcceleratorPedalPositionD,Accelerator pedal position D,15,%
+1,4A,3047,639322006298786957,0.0,4.092608,6,AcceleratorPedalPositionE,Accelerator pedal position E,15,%
+1,33,3047,639322006299269824,104.0,4.1408947,7,BarometricPressure,Barometric pressure,6,kPa
+1,04,3047,639322006299774174,0.0,4.1913297,8,EngineLoad,Calculated load value,15,%
+1,69.1,3047,639322006300178184,0.0,4.2317307,9,CommandedEGRADutyCyclePosition,Commanded EGR A duty cycle/position,15,%
+1,69.3,3047,639322006300178184,99.21875,4.2317307,10,EGRAError,EGR A error,15,%
+1,69.4,3047,639322006300178184,0.0,4.2317307,11,CommandedEGRBDutyCyclePosition,Commanded EGR B duty cycle/position,15,%
+1,69.6,3047,639322006300178184,99.21875,4.2317307,12,EGRBError,EGR B error,15,%
+1,6D.1,3047,639322006300710216,0.0,4.2849339,13,CommandedFuelRailPressureA,Commanded fuel rail pressure A,6,kPa
+1,7A.1,3047,639322006301131480,-0.07,4.3270603,15,DieselParticulateFilterBank1DeltaPressure,DPF bank 1 delta pressure,6,kPa
+1,0C,3047,639322006301680689,0.0,4.3819812,20,EngineRPM,Engine RPM,16,RPM
+1,5D,3047,639322006302152305,0.0,4.4291428,21,FuelInjectionTiming,Fuel injection timing,14,deg
+1,0F,3047,639322006302634002,16.0,4.4773125,23,IntakeAirTemperature,Intake air temperature,5,°C
+1,66.1,3047,639322006303111143,0.625,4.5250266,24,MassAirFlowSensorA,Mass air flow sensor A,13,g/s
+1,0B,3047,639322006303600579,100.0,4.5739702,25,IntakeManifoldPressure,Intake manifold absolute pressure,6,kPa
+1,0D,3048,639322006305189817,0.0,4.732894,1,VehicleSpeed,Vehicle speed,2,km/h
+1,10,3048,639322006305658565,0.622568093385214,4.7797688,2,MassAirFlowRate,Mass air flow rate,13,g/s
+1,11,3048,639322006306148194,91.76470588235294,4.8287317,3,ThrottlePosition,Absolute throttle position,15,%
+1,47,3048,639322006306635827,91.76470588235294,4.877495,4,AbsoluteThrottlePositionB,Absolute throttle position B,15,%
+1,49,3048,639322006307104664,0.0,4.9243787,5,AcceleratorPedalPositionD,Accelerator pedal position D,15,%
+1,4A,3048,639322006307582459,0.0,4.9721582,6,AcceleratorPedalPositionE,Accelerator pedal position E,15,%
+1,33,3048,639322006308073219,104.0,5.0212342,7,BarometricPressure,Barometric pressure,6,kPa
+1,04,3048,639322006308542027,0.0,5.068115,8,EngineLoad,Calculated load value,15,%
+1,69.1,3048,639322006309030550,0.0,5.1169673,9,CommandedEGRADutyCyclePosition,Commanded EGR A duty cycle/position,15,%
+1,69.3,3048,639322006309030550,99.21875,5.1169673,10,EGRAError,EGR A error,15,%
+1,69.4,3048,639322006309030550,0.0,5.1169673,11,CommandedEGRBDutyCyclePosition,Commanded EGR B duty cycle/position,15,%
+1,69.6,3048,639322006309030550,99.21875,5.1169673,12,EGRBError,EGR B error,15,%
+1,6D.1,3048,639322006309452216,0.0,5.1591339,13,CommandedFuelRailPressureA,Commanded fuel rail pressure A,6,kPa
+1,7A.1,3048,639322006309998256,-0.07,5.2137379,15,DieselParticulateFilterBank1DeltaPressure,DPF bank 1 delta pressure,6,kPa
+1,0C,3048,639322006310415960,0.0,5.2555083,20,EngineRPM,Engine RPM,16,RPM
+1,5D,3048,639322006310939097,0.0,5.307822,21,FuelInjectionTiming,Fuel injection timing,14,deg
+1,66.1,3048,639322006311432922,0.625,5.3572045,24,MassAirFlowSensorA,Mass air flow sensor A,13,g/s
+1,0B,3048,639322006311901436,100.0,5.4040559,25,IntakeManifoldPressure,Intake manifold absolute pressure,6,kPa
+1,0D,3049,639322006313296296,0.0,5.5435419,1,VehicleSpeed,Vehicle speed,2,km/h
+1,10,3049,639322006313843024,0.622568093385214,5.5982147,2,MassAirFlowRate,Mass air flow rate,13,g/s
+1,11,3049,639322006314313627,91.76470588235294,5.645275,3,ThrottlePosition,Absolute throttle position,15,%
+1,47,3049,639322006314780953,91.76470588235294,5.6920076,4,AbsoluteThrottlePositionB,Absolute throttle position B,15,%
+1,49,3049,639322006315257836,0.0,5.7396959,5,AcceleratorPedalPositionD,Accelerator pedal position D,15,%
+1,4A,3049,639322006315753158,0.0,5.7892281,6,AcceleratorPedalPositionE,Accelerator pedal position E,15,%
+1,33,3049,639322006316216362,104.0,5.8355485,7,BarometricPressure,Barometric pressure,6,kPa
+1,04,3049,639322006316697082,0.0,5.8836205,8,EngineLoad,Calculated load value,15,%
+1,69.1,3049,639322006317123894,0.0,5.9263017,9,CommandedEGRADutyCyclePosition,Commanded EGR A duty cycle/position,15,%
+1,69.3,3049,639322006317123894,99.21875,5.9263017,10,EGRAError,EGR A error,15,%
+1,69.4,3049,639322006317123894,0.0,5.9263017,11,CommandedEGRBDutyCyclePosition,Commanded EGR B duty cycle/position,15,%
+1,69.6,3049,639322006317123894,99.21875,5.9263017,12,EGRBError,EGR B error,15,%
+1,6D.1,3049,639322006317676032,0.0,5.9815155,13,CommandedFuelRailPressureA,Commanded fuel rail pressure A,6,kPa
+1,7A.1,3049,639322006318086568,-0.07,6.0225691,15,DieselParticulateFilterBank1DeltaPressure,DPF bank 1 delta pressure,6,kPa
+1,0C,3049,639322006318637302,0.0,6.0776425,20,EngineRPM,Engine RPM,16,RPM
+1,5D,3049,639322006319044894,0.0,6.1184017,21,FuelInjectionTiming,Fuel injection timing,14,deg
+1,66.1,3049,639322006319580907,0.625,6.172003,24,MassAirFlowSensorA,Mass air flow sensor A,13,g/s
+1,0B,3049,639322006320072478,100.0,6.2211601,25,IntakeManifoldPressure,Intake manifold absolute pressure,6,kPa
+1,0D,3050,639322006321604302,0.0,6.3743425,1,VehicleSpeed,Vehicle speed,2,km/h
+1,10,3050,639322006322138479,0.622568093385214,6.4277602,2,MassAirFlowRate,Mass air flow rate,13,g/s
+1,11,3050,639322006322631137,91.76470588235294,6.477026,3,ThrottlePosition,Absolute throttle position,15,%
+1,47,3050,639322006323093762,91.76470588235294,6.5232885,4,AbsoluteThrottlePositionB,Absolute throttle position B,15,%
+1,49,3050,639322006323574027,0.0,6.571315,5,AcceleratorPedalPositionD,Accelerator pedal position D,15,%
+1,4A,3050,639322006324063754,0.0,6.6202877,6,AcceleratorPedalPositionE,Accelerator pedal position E,15,%
+1,33,3050,639322006324552767,104.0,6.669189,7,BarometricPressure,Barometric pressure,6,kPa
+1,04,3050,639322006325020440,0.0,6.7159563,8,EngineLoad,Calculated load value,15,%
+1,69.1,3050,639322006325446572,0.0,6.7585695,9,CommandedEGRADutyCyclePosition,Commanded EGR A duty cycle/position,15,%
+1,69.3,3050,639322006325446572,99.21875,6.7585695,10,EGRAError,EGR A error,15,%
+1,69.4,3050,639322006325446572,0.0,6.7585695,11,CommandedEGRBDutyCyclePosition,Commanded EGR B duty cycle/position,15,%
+1,69.6,3050,639322006325446572,99.21875,6.7585695,12,EGRBError,EGR B error,15,%
+1,6D.1,3050,639322006325978557,0.0,6.811768,13,CommandedFuelRailPressureA,Commanded fuel rail pressure A,6,kPa
+1,7A.1,3050,639322006326411112,-0.07,6.8550235,15,DieselParticulateFilterBank1DeltaPressure,DPF bank 1 delta pressure,6,kPa
+1,0C,3050,639322006326941802,0.0,6.9080925,20,EngineRPM,Engine RPM,16,RPM
+1,5D,3050,639322006327421397,0.0,6.956052,21,FuelInjectionTiming,Fuel injection timing,14,deg
+1,66.1,3050,639322006327887077,0.625,7.00262,24,MassAirFlowSensorA,Mass air flow sensor A,13,g/s
+1,0B,3050,639322006328370439,100.0,7.0509562,25,IntakeManifoldPressure,Intake manifold absolute pressure,6,kPa
+1,0D,3051,639322006329821327,0.0,7.196045,1,VehicleSpeed,Vehicle speed,2,km/h
+1,10,3051,639322006330303489,0.622568093385214,7.2442612,2,MassAirFlowRate,Mass air flow rate,13,g/s
+1,11,3051,639322006330772636,91.76470588235294,7.2911759,3,ThrottlePosition,Absolute throttle position,15,%
+1,47,3051,639322006331267229,91.76470588235294,7.3406352,4,AbsoluteThrottlePositionB,Absolute throttle position B,15,%
+1,49,3051,639322006331680699,0.0,7.3819822,5,AcceleratorPedalPositionD,Accelerator pedal position D,15,%
+1,4A,3051,639322006332211544,0.0,7.4350667,6,AcceleratorPedalPositionE,Accelerator pedal position E,15,%
+1,33,3051,639322006332692105,104.0,7.4831228,7,BarometricPressure,Barometric pressure,6,kPa
+1,04,3051,639322006333171147,0.0,7.531027,8,EngineLoad,Calculated load value,15,%
+1,69.1,3051,639322006333599322,0.0,7.5738445,9,CommandedEGRADutyCyclePosition,Commanded EGR A duty cycle/position,15,%
+1,69.3,3051,639322006333599322,99.21875,7.5738445,10,EGRAError,EGR A error,15,%
+1,69.4,3051,639322006333599322,0.0,7.5738445,11,CommandedEGRBDutyCyclePosition,Commanded EGR B duty cycle/position,15,%
+1,69.6,3051,639322006333599322,99.21875,7.5738445,12,EGRBError,EGR B error,15,%
+1,6D.1,3051,639322006334121524,0.0,7.6260647,13,CommandedFuelRailPressureA,Commanded fuel rail pressure A,6,kPa
+1,7A.1,3051,639322006334551480,-0.08,7.6690603,15,DieselParticulateFilterBank1DeltaPressure,DPF bank 1 delta pressure,6,kPa
+1,0C,3051,639322006335101779,0.0,7.7240902,20,EngineRPM,Engine RPM,16,RPM
+1,5D,3051,639322006335575538,0.0,7.7714661,21,FuelInjectionTiming,Fuel injection timing,14,deg
+1,0F,3051,639322006336040834,16.0,7.8179957,23,IntakeAirTemperature,Intake air temperature,5,°C
+1,66.1,3051,639322006336532386,0.625,7.8671509,24,MassAirFlowSensorA,Mass air flow sensor A,13,g/s
+1,0B,3051,639322006337014898,100.0,7.9154021,25,IntakeManifoldPressure,Intake manifold absolute pressure,6,kPa
+1,0D,3052,639322006338622370,0.0,8.0761493,1,VehicleSpeed,Vehicle speed,2,km/h
+1,10,3052,639322006339111196,0.622568093385214,8.1250319,2,MassAirFlowRate,Mass air flow rate,13,g/s
+1,11,3052,639322006339566069,91.76470588235294,8.1705192,3,ThrottlePosition,Absolute throttle position,15,%
+1,47,3052,639322006340073666,91.76470588235294,8.2212789,4,AbsoluteThrottlePositionB,Absolute throttle position B,15,%
+1,49,3052,639322006340478417,0.0,8.261754,5,AcceleratorPedalPositionD,Accelerator pedal position D,15,%
+1,4A,3052,639322006341016718,0.0,8.3155841,6,AcceleratorPedalPositionE,Accelerator pedal position E,15,%
+1,33,3052,639322006341491463,104.0,8.3630586,7,BarometricPressure,Barometric pressure,6,kPa
+1,04,3052,639322006341970909,0.0,8.4110032,8,EngineLoad,Calculated load value,15,%
+1,69.1,3052,639322006342399577,0.0,8.45387,9,CommandedEGRADutyCyclePosition,Commanded EGR A duty cycle/position,15,%
+1,69.3,3052,639322006342399577,99.21875,8.45387,10,EGRAError,EGR A error,15,%
+1,69.4,3052,639322006342399577,0.0,8.45387,11,CommandedEGRBDutyCyclePosition,Commanded EGR B duty cycle/position,15,%
+1,69.6,3052,639322006342399577,99.21875,8.45387,12,EGRBError,EGR B error,15,%
+1,6D.1,3052,639322006342882551,0.0,8.5021674,13,CommandedFuelRailPressureA,Commanded fuel rail pressure A,6,kPa
+1,7A.1,3052,639322006343427749,-0.07,8.5566872,15,DieselParticulateFilterBank1DeltaPressure,DPF bank 1 delta pressure,6,kPa
+1,0C,3052,639322006343886716,0.0,8.6025839,20,EngineRPM,Engine RPM,16,RPM
+1,5D,3052,639322006344355413,0.0,8.6494536,21,FuelInjectionTiming,Fuel injection timing,14,deg
+1,66.1,3052,639322006344845470,0.625,8.6984593,24,MassAirFlowSensorA,Mass air flow sensor A,13,g/s
+1,0B,3052,639322006345331044,100.0,8.7470167,25,IntakeManifoldPressure,Intake manifold absolute pressure,6,kPa

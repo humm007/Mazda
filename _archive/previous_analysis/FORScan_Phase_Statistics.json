@@ -1,0 +1,2985 @@
+{
+  "all_rows": {
+    "time(ms)": {
+      "min": 0.0,
+      "median": 112213.0,
+      "max": 225531.0
+    },
+    "RPM(1/min)": {
+      "min": 0.0,
+      "median": 802.0,
+      "max": 1914.0
+    },
+    "ECT(\u00b0C)": {
+      "min": 9.0,
+      "median": 15.0,
+      "max": 23.0
+    },
+    "BARO(kPa)": {
+      "min": 104.0,
+      "median": 104.0,
+      "max": 104.0
+    },
+    "MAF(g/s)": {
+      "min": 0.59,
+      "median": 13.88,
+      "max": 36.69
+    },
+    "MAF(g/s).1": {
+      "min": 0.16,
+      "median": 3.74,
+      "max": 9.37
+    },
+    "EXHPRES1(kPa)": {
+      "min": 105.0,
+      "median": 124.1,
+      "max": 192.0
+    },
+    "DP_DPF(kPa)": {
+      "min": 2.6,
+      "median": 6.2,
+      "max": 14.9
+    },
+    "PM_ACC(g/L)": {
+      "min": 8.87,
+      "median": 8.88,
+      "max": 8.94
+    },
+    "PM_GEN(g/L)": {
+      "min": 22.9,
+      "median": 22.91,
+      "max": 22.92
+    },
+    "REG_DIS(km)": {
+      "min": 826.7,
+      "median": 826.7,
+      "max": 826.7
+    },
+    "OIL_DIL(g)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "BATT_V(V)": {
+      "min": 10.55,
+      "median": 14.1,
+      "max": 14.2
+    },
+    "AC_PRES(kPa)": {
+      "min": 336.0,
+      "median": 338.0,
+      "max": 341.0
+    },
+    "ALTT V(V)": {
+      "min": 0.0,
+      "median": 14.75,
+      "max": 15.0
+    },
+    "ALT_CUR_DSD(A)": {
+      "min": 0.0,
+      "median": 36.0,
+      "max": 85.0
+    },
+    "AMB_TEMP(\u00b0C)": {
+      "min": 9.0,
+      "median": 10.0,
+      "max": 10.0
+    },
+    "APP1(V)": {
+      "min": 0.76,
+      "median": 0.76,
+      "max": 1.7
+    },
+    "APP2(V)": {
+      "min": 0.38,
+      "median": 0.38,
+      "max": 0.85
+    },
+    "APP_E(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 27.84
+    },
+    "APP_D(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 29.41
+    },
+    "APP_REL(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 29.41
+    },
+    "ARPMDES(1/min)": {
+      "min": 800.0,
+      "median": 800.0,
+      "max": 890.0
+    },
+    "BATT_CUR(A)": {
+      "min": -127.0,
+      "median": 16.0,
+      "max": 70.0
+    },
+    "BATT_DAY( )": {
+      "min": 3766.0,
+      "median": 3766.0,
+      "max": 3766.0
+    },
+    "BATT_RES(m\u03a9)": {
+      "min": 4.87,
+      "median": 4.87,
+      "max": 4.87
+    },
+    "BATT_RES( )": {
+      "min": 5.0,
+      "median": 5.0,
+      "max": 5.0
+    },
+    "BATT_SOC(%)": {
+      "min": 74.0,
+      "median": 74.0,
+      "max": 75.0
+    },
+    "BATT_TEMP(\u00b0C)": {
+      "min": 12.0,
+      "median": 12.0,
+      "max": 12.0
+    },
+    "BBP(kPa)": {
+      "min": 7.6,
+      "median": 14.1,
+      "max": 40.7
+    },
+    "BFP(kPa)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 4798.0
+    },
+    "BP_A_CMD(kPa)": {
+      "min": 50.0,
+      "median": 113.3,
+      "max": 185.3
+    },
+    "CACT11(\u00b0C)": {
+      "min": -40.0,
+      "median": -40.0,
+      "max": -40.0
+    },
+    "CACT12(\u00b0C)": {
+      "min": 9.0,
+      "median": 9.0,
+      "max": 10.0
+    },
+    "CC_DIFP_WOA(\u00b0)": {
+      "min": 0.0,
+      "median": 1.92,
+      "max": 1.92
+    },
+    "CLR_DIST(km)": {
+      "min": 2017.0,
+      "median": 2017.0,
+      "max": 2017.0
+    },
+    "CPP(%)": {
+      "min": 0.0,
+      "median": 0.09,
+      "max": 91.49
+    },
+    "DPF_LMP_CNT( )": {
+      "min": 4.0,
+      "median": 4.0,
+      "max": 4.0
+    },
+    "DPF_REG_CNT( )": {
+      "min": 105.0,
+      "median": 105.0,
+      "max": 105.0
+    },
+    "ECT1(\u00b0C)": {
+      "min": 9.0,
+      "median": 15.0,
+      "max": 23.0
+    },
+    "ECT2(\u00b0C)": {
+      "min": 135.0,
+      "median": 135.0,
+      "max": 135.0
+    },
+    "ECT_V(V)": {
+      "min": 2.24,
+      "median": 2.64,
+      "max": 2.93
+    },
+    "EGRP(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "EGRP(%).1": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "EGR_C_BP(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 47.84
+    },
+    "EGR_C_BP_ACT(%)": {
+      "min": 100.0,
+      "median": 100.0,
+      "max": 100.0
+    },
+    "EGR_ERR#1(%)": {
+      "min": 99.22,
+      "median": 99.22,
+      "max": 99.22
+    },
+    "EGR_LRN(V)": {
+      "min": 0.95,
+      "median": 0.95,
+      "max": 0.95
+    },
+    "EOP(kPa)": {
+      "min": 8.0,
+      "median": 183.0,
+      "max": 204.0
+    },
+    "EOT(\u00b0C)": {
+      "min": 10.0,
+      "median": 14.0,
+      "max": 24.0
+    },
+    "EXHP_DIF_AVE(kPa)": {
+      "min": 0.0,
+      "median": 6.0,
+      "max": 24.0
+    },
+    "EXHTEMP1(\u00b0C)": {
+      "min": 3.0,
+      "median": 111.0,
+      "max": 175.0
+    },
+    "EXHTEMP2(\u00b0C)": {
+      "min": 50.0,
+      "median": 59.0,
+      "max": 80.0
+    },
+    "EXHTEMP2(\u00b0C).1": {
+      "min": 50.0,
+      "median": 50.0,
+      "max": 72.0
+    },
+    "EXH_FL( )": {
+      "min": 0.0,
+      "median": 1.0,
+      "max": 3.0
+    },
+    "FANDC(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FANDC2(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FIA_DSD( )": {
+      "min": 0.0,
+      "median": 12.0,
+      "max": 17.0
+    },
+    "FIP_FL(A)": {
+      "min": 1.04,
+      "median": 1.77,
+      "max": 2.3
+    },
+    "FIP_SCV(A)": {
+      "min": 1.04,
+      "median": 1.84,
+      "max": 2.35
+    },
+    "FI_LRN_01( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FI_LRN_02( )": {
+      "min": 4.0,
+      "median": 4.0,
+      "max": 4.0
+    },
+    "FI_LRN_03( )": {
+      "min": -4.0,
+      "median": -4.0,
+      "max": -4.0
+    },
+    "FI_LRN_04( )": {
+      "min": -8.0,
+      "median": -8.0,
+      "max": -8.0
+    },
+    "FI_LRN_11( )": {
+      "min": 4.0,
+      "median": 4.0,
+      "max": 4.0
+    },
+    "FI_LRN_12( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FI_LRN_13( )": {
+      "min": -4.0,
+      "median": -4.0,
+      "max": -4.0
+    },
+    "FI_LRN_14( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_21( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FI_LRN_22( )": {
+      "min": -8.0,
+      "median": -8.0,
+      "max": -8.0
+    },
+    "FI_LRN_23( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_24( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_31( )": {
+      "min": -8.0,
+      "median": -8.0,
+      "max": -8.0
+    },
+    "FI_LRN_32( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_33( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_34( )": {
+      "min": -8.0,
+      "median": -8.0,
+      "max": -8.0
+    },
+    "FI_LRN_41( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_42( )": {
+      "min": -20.0,
+      "median": -20.0,
+      "max": -20.0
+    },
+    "FI_LRN_43( )": {
+      "min": -24.0,
+      "median": -24.0,
+      "max": -24.0
+    },
+    "FI_LRN_44( )": {
+      "min": -20.0,
+      "median": -20.0,
+      "max": -20.0
+    },
+    "FLI(%)": {
+      "min": 14.12,
+      "median": 16.86,
+      "max": 18.82
+    },
+    "FP_DUTY(%)": {
+      "min": 26.39,
+      "median": 47.41,
+      "max": 57.86
+    },
+    "FP_RCV( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FRP(kPa)": {
+      "min": 0.0,
+      "median": 55950.0,
+      "max": 76140.0
+    },
+    "FRP_A(kPa)": {
+      "min": 0.0,
+      "median": 55850.0,
+      "max": 78040.0
+    },
+    "FRP_ABS(kPa)": {
+      "min": 0.0,
+      "median": 55600.0,
+      "max": 77210.0
+    },
+    "FRP_DSD(kPa)": {
+      "min": 0.0,
+      "median": 55850.0,
+      "max": 75000.0
+    },
+    "FRT(\u00b0C)": {
+      "min": 9.0,
+      "median": 9.0,
+      "max": 11.0
+    },
+    "FUEL_TIMING(\u00b0)": {
+      "min": -3.46,
+      "median": -2.17,
+      "max": 0.79
+    },
+    "GENVDSD(V)": {
+      "min": 13.1,
+      "median": 14.1,
+      "max": 14.1
+    },
+    "GPC_DUTY(%)": {
+      "min": 0.0,
+      "median": 50.2,
+      "max": 83.92
+    },
+    "HTR11(%)": {
+      "min": 0.0,
+      "median": 13.73,
+      "max": 21.96
+    },
+    "IAT(\u00b0C)": {
+      "min": 10.0,
+      "median": 10.0,
+      "max": 11.0
+    },
+    "IAT(\u00b0C).1": {
+      "min": 10.0,
+      "median": 10.0,
+      "max": 11.0
+    },
+    "IAT11(\u00b0C)": {
+      "min": -40.0,
+      "median": -40.0,
+      "max": -40.0
+    },
+    "IAT12(\u00b0C)": {
+      "min": 10.0,
+      "median": 10.0,
+      "max": 11.0
+    },
+    "IAT13(\u00b0C)": {
+      "min": 10.0,
+      "median": 10.0,
+      "max": 12.0
+    },
+    "INJ1_CMP(mm\u00b3)": {
+      "min": -0.142,
+      "median": -0.001,
+      "max": 0.182
+    },
+    "INJ2_CMP(mm\u00b3)": {
+      "min": -0.342,
+      "median": -0.198,
+      "max": 0.011
+    },
+    "INJ3_CMP(mm\u00b3)": {
+      "min": -0.051,
+      "median": 0.0,
+      "max": 0.213
+    },
+    "INJ4_CMP(mm\u00b3)": {
+      "min": -0.16,
+      "median": 0.142,
+      "max": 0.557
+    },
+    "INJ_AL_DIS(km)": {
+      "min": 65535.0,
+      "median": 65535.0,
+      "max": 65535.0
+    },
+    "INJ_AL_FRQ( )": {
+      "min": 96.0,
+      "median": 96.0,
+      "max": 96.0
+    },
+    "INJ_WL_DIS(km)": {
+      "min": 65535.0,
+      "median": 65535.0,
+      "max": 65535.0
+    },
+    "INJ_WL_FRQ( )": {
+      "min": 1.0,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "ISV_ACT(\u00b0)": {
+      "min": 7.32,
+      "median": 15.46,
+      "max": 92.35
+    },
+    "ISV_DSD(%)": {
+      "min": 7.06,
+      "median": 15.69,
+      "max": 82.35
+    },
+    "ISV_DSD(\u00b0)": {
+      "min": 7.05,
+      "median": 15.47,
+      "max": 82.5
+    },
+    "ISV_LRN_C(\u00b0)": {
+      "min": -0.77,
+      "median": -0.77,
+      "max": -0.77
+    },
+    "ISV_POS(%)": {
+      "min": 6.27,
+      "median": 14.9,
+      "max": 91.76
+    },
+    "LOAD(%)": {
+      "min": 0.0,
+      "median": 23.92,
+      "max": 40.78
+    },
+    "LPEGRP(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 47.84
+    },
+    "LPEGRP_ACT(%)": {
+      "min": 100.0,
+      "median": 100.0,
+      "max": 100.0
+    },
+    "LPEGR_ERR(%)": {
+      "min": 99.22,
+      "median": 99.22,
+      "max": 99.22
+    },
+    "MAF_A(%)": {
+      "min": -106.0,
+      "median": 319.0,
+      "max": 1049.0
+    },
+    "MAF_V(V)": {
+      "min": 0.72,
+      "median": 1.4,
+      "max": 1.89
+    },
+    "MAP(kPa)": {
+      "min": 8.0,
+      "median": 10.0,
+      "max": 10.0
+    },
+    "MAP(kPa).1": {
+      "min": 74.5,
+      "median": 96.5,
+      "max": 124.1
+    },
+    "MIL_DIST(km)": {
+      "min": 791.0,
+      "median": 791.0,
+      "max": 791.0
+    },
+    "O2(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "O2S11(mA)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "O2S11_CAL( )": {
+      "min": 1.0,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "O2S11_MODE( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "O2S_IMP(\u03a9)": {
+      "min": 480.0,
+      "median": 480.0,
+      "max": 480.0
+    },
+    "OILCHG_DIS(km)": {
+      "min": 6512.0,
+      "median": 6512.0,
+      "max": 6512.0
+    },
+    "OIL_P_DUTY(%)": {
+      "min": 0.0,
+      "median": 55.67,
+      "max": 100.0
+    },
+    "PCVHC(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 100.0
+    },
+    "PM_ACC_DSD(g/L)": {
+      "min": 8.87,
+      "median": 8.87,
+      "max": 8.93
+    },
+    "PRE_CHG_DIS(km)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "REGRP(%)": {
+      "min": 16.86,
+      "median": 17.25,
+      "max": 85.49
+    },
+    "REGV(%)": {
+      "min": 0.0,
+      "median": 63.12,
+      "max": 70.13
+    },
+    "REGVP(mm)": {
+      "min": -0.1,
+      "median": 18.9,
+      "max": 19.0
+    },
+    "REGVP_DSD(mm)": {
+      "min": 19.0,
+      "median": 19.0,
+      "max": 19.0
+    },
+    "REGVP_DSD(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "RUNTM(s)": {
+      "min": 0.0,
+      "median": 79.0,
+      "max": 191.0
+    },
+    "TAC_A_CMD(%)": {
+      "min": 6.67,
+      "median": 15.69,
+      "max": 82.35
+    },
+    "TB_LRN_FRQ( )": {
+      "min": 255.0,
+      "median": 255.0,
+      "max": 255.0
+    },
+    "TCA_CINP(kPa)": {
+      "min": 104.0,
+      "median": 104.0,
+      "max": 104.0
+    },
+    "TCB_CINP(kPa)": {
+      "min": 0.0,
+      "median": 13.0,
+      "max": 13.0
+    },
+    "TOTAL_DIST(km)": {
+      "min": 227264.0,
+      "median": 227264.0,
+      "max": 227264.0
+    },
+    "TOTAL_TIME(s)": {
+      "min": 320255133.0,
+      "median": 320255242.0,
+      "max": 320255354.0
+    },
+    "TP_A_REL(%)": {
+      "min": 6.67,
+      "median": 15.69,
+      "max": 92.55
+    },
+    "TP_B(%)": {
+      "min": 6.27,
+      "median": 14.51,
+      "max": 91.76
+    },
+    "TP_REL(%)": {
+      "min": 6.67,
+      "median": 15.29,
+      "max": 92.16
+    },
+    "VPWR(V)": {
+      "min": 10.48,
+      "median": 13.82,
+      "max": 13.99
+    },
+    "VSS(km/h)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "WARM_UPS( )": {
+      "min": 28.0,
+      "median": 28.0,
+      "max": 28.0
+    },
+    "WGV(%)": {
+      "min": 0.0,
+      "median": 78.12,
+      "max": 100.0
+    },
+    "WT_LEV_CNT( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    }
+  },
+  "engine_off": {
+    "time(ms)": {
+      "min": 0.0,
+      "median": 15982.0,
+      "max": 32055.0
+    },
+    "RPM(1/min)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "ECT(\u00b0C)": {
+      "min": 9.0,
+      "median": 9.0,
+      "max": 9.0
+    },
+    "BARO(kPa)": {
+      "min": 104.0,
+      "median": 104.0,
+      "max": 104.0
+    },
+    "MAF(g/s)": {
+      "min": 0.59,
+      "median": 0.63,
+      "max": 0.63
+    },
+    "MAF(g/s).1": {
+      "min": 0.16,
+      "median": 0.16,
+      "max": 0.16
+    },
+    "EXHPRES1(kPa)": {
+      "min": 105.0,
+      "median": 105.0,
+      "max": 105.0
+    },
+    "PM_ACC(g/L)": {
+      "min": 8.87,
+      "median": 8.87,
+      "max": 8.87
+    },
+    "PM_GEN(g/L)": {
+      "min": 22.9,
+      "median": 22.9,
+      "max": 22.9
+    },
+    "REG_DIS(km)": {
+      "min": 826.7,
+      "median": 826.7,
+      "max": 826.7
+    },
+    "OIL_DIL(g)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "BATT_V(V)": {
+      "min": 11.55,
+      "median": 11.9,
+      "max": 11.95
+    },
+    "AC_PRES(kPa)": {
+      "min": 339.0,
+      "median": 340.0,
+      "max": 341.0
+    },
+    "ALTT V(V)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "ALT_CUR_DSD(A)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "AMB_TEMP(\u00b0C)": {
+      "min": 9.0,
+      "median": 9.0,
+      "max": 9.0
+    },
+    "APP1(V)": {
+      "min": 0.76,
+      "median": 0.76,
+      "max": 0.76
+    },
+    "APP2(V)": {
+      "min": 0.38,
+      "median": 0.38,
+      "max": 0.38
+    },
+    "APP_E(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "APP_D(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "APP_REL(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "ARPMDES(1/min)": {
+      "min": 815.0,
+      "median": 816.0,
+      "max": 818.0
+    },
+    "BATT_CUR(A)": {
+      "min": -61.0,
+      "median": -13.0,
+      "max": -13.0
+    },
+    "BATT_DAY( )": {
+      "min": 3766.0,
+      "median": 3766.0,
+      "max": 3766.0
+    },
+    "BATT_RES(m\u03a9)": {
+      "min": 4.87,
+      "median": 4.87,
+      "max": 4.87
+    },
+    "BATT_RES( )": {
+      "min": 5.0,
+      "median": 5.0,
+      "max": 5.0
+    },
+    "BATT_SOC(%)": {
+      "min": 74.0,
+      "median": 74.0,
+      "max": 74.0
+    },
+    "BATT_TEMP(\u00b0C)": {
+      "min": 12.0,
+      "median": 12.0,
+      "max": 12.0
+    },
+    "BBP(kPa)": {
+      "min": 40.7,
+      "median": 40.7,
+      "max": 40.7
+    },
+    "BFP(kPa)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "BP_A_CMD(kPa)": {
+      "min": 50.0,
+      "median": 50.0,
+      "max": 50.0
+    },
+    "CACT11(\u00b0C)": {
+      "min": -40.0,
+      "median": -40.0,
+      "max": -40.0
+    },
+    "CACT12(\u00b0C)": {
+      "min": 9.0,
+      "median": 9.0,
+      "max": 9.0
+    },
+    "CC_DIFP_WOA(\u00b0)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "CLR_DIST(km)": {
+      "min": 2017.0,
+      "median": 2017.0,
+      "max": 2017.0
+    },
+    "CPP(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 91.42
+    },
+    "DPF_LMP_CNT( )": {
+      "min": 4.0,
+      "median": 4.0,
+      "max": 4.0
+    },
+    "DPF_REG_CNT( )": {
+      "min": 105.0,
+      "median": 105.0,
+      "max": 105.0
+    },
+    "ECT1(\u00b0C)": {
+      "min": 9.0,
+      "median": 9.0,
+      "max": 9.0
+    },
+    "ECT2(\u00b0C)": {
+      "min": 135.0,
+      "median": 135.0,
+      "max": 135.0
+    },
+    "ECT_V(V)": {
+      "min": 2.92,
+      "median": 2.93,
+      "max": 2.93
+    },
+    "EGRP(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "EGRP(%).1": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "EGR_C_BP(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "EGR_C_BP_ACT(%)": {
+      "min": 100.0,
+      "median": 100.0,
+      "max": 100.0
+    },
+    "EGR_ERR#1(%)": {
+      "min": 99.22,
+      "median": 99.22,
+      "max": 99.22
+    },
+    "EGR_LRN(V)": {
+      "min": 0.95,
+      "median": 0.95,
+      "max": 0.95
+    },
+    "EOP(kPa)": {
+      "min": 8.0,
+      "median": 8.0,
+      "max": 9.0
+    },
+    "EOT(\u00b0C)": {
+      "min": 10.0,
+      "median": 10.0,
+      "max": 10.0
+    },
+    "EXHP_DIF_AVE(kPa)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "EXHTEMP1(\u00b0C)": {
+      "min": 3.0,
+      "median": 4.0,
+      "max": 4.0
+    },
+    "EXHTEMP2(\u00b0C)": {
+      "min": 50.0,
+      "median": 50.0,
+      "max": 50.0
+    },
+    "EXHTEMP2(\u00b0C).1": {
+      "min": 50.0,
+      "median": 50.0,
+      "max": 50.0
+    },
+    "EXH_FL( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FANDC(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FANDC2(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FIA_DSD( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FIP_FL(A)": {
+      "min": 1.04,
+      "median": 1.04,
+      "max": 1.04
+    },
+    "FIP_SCV(A)": {
+      "min": 1.04,
+      "median": 1.05,
+      "max": 1.06
+    },
+    "FI_LRN_01( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FI_LRN_02( )": {
+      "min": 4.0,
+      "median": 4.0,
+      "max": 4.0
+    },
+    "FI_LRN_03( )": {
+      "min": -4.0,
+      "median": -4.0,
+      "max": -4.0
+    },
+    "FI_LRN_04( )": {
+      "min": -8.0,
+      "median": -8.0,
+      "max": -8.0
+    },
+    "FI_LRN_11( )": {
+      "min": 4.0,
+      "median": 4.0,
+      "max": 4.0
+    },
+    "FI_LRN_12( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FI_LRN_13( )": {
+      "min": -4.0,
+      "median": -4.0,
+      "max": -4.0
+    },
+    "FI_LRN_14( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_21( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FI_LRN_22( )": {
+      "min": -8.0,
+      "median": -8.0,
+      "max": -8.0
+    },
+    "FI_LRN_23( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_24( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_31( )": {
+      "min": -8.0,
+      "median": -8.0,
+      "max": -8.0
+    },
+    "FI_LRN_32( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_33( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_34( )": {
+      "min": -8.0,
+      "median": -8.0,
+      "max": -8.0
+    },
+    "FI_LRN_41( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_42( )": {
+      "min": -20.0,
+      "median": -20.0,
+      "max": -20.0
+    },
+    "FI_LRN_43( )": {
+      "min": -24.0,
+      "median": -24.0,
+      "max": -24.0
+    },
+    "FI_LRN_44( )": {
+      "min": -20.0,
+      "median": -20.0,
+      "max": -20.0
+    },
+    "FLI(%)": {
+      "min": 16.86,
+      "median": 16.86,
+      "max": 17.65
+    },
+    "FP_DUTY(%)": {
+      "min": 26.39,
+      "median": 26.39,
+      "max": 26.39
+    },
+    "FP_RCV( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FRP(kPa)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FRP_A(kPa)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FRP_ABS(kPa)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FRP_DSD(kPa)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FRT(\u00b0C)": {
+      "min": 9.0,
+      "median": 9.0,
+      "max": 9.0
+    },
+    "FUEL_TIMING(\u00b0)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "GENVDSD(V)": {
+      "min": 13.1,
+      "median": 13.1,
+      "max": 13.1
+    },
+    "GPC_DUTY(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 30.98
+    },
+    "HTR11(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 7.84
+    },
+    "IAT(\u00b0C)": {
+      "min": 11.0,
+      "median": 11.0,
+      "max": 11.0
+    },
+    "IAT(\u00b0C).1": {
+      "min": 11.0,
+      "median": 11.0,
+      "max": 11.0
+    },
+    "IAT11(\u00b0C)": {
+      "min": -40.0,
+      "median": -40.0,
+      "max": -40.0
+    },
+    "IAT12(\u00b0C)": {
+      "min": 11.0,
+      "median": 11.0,
+      "max": 11.0
+    },
+    "IAT13(\u00b0C)": {
+      "min": 10.0,
+      "median": 10.0,
+      "max": 10.0
+    },
+    "INJ1_CMP(mm\u00b3)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "INJ2_CMP(mm\u00b3)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "INJ3_CMP(mm\u00b3)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "INJ4_CMP(mm\u00b3)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "INJ_AL_DIS(km)": {
+      "min": 65535.0,
+      "median": 65535.0,
+      "max": 65535.0
+    },
+    "INJ_AL_FRQ( )": {
+      "min": 96.0,
+      "median": 96.0,
+      "max": 96.0
+    },
+    "INJ_WL_DIS(km)": {
+      "min": 65535.0,
+      "median": 65535.0,
+      "max": 65535.0
+    },
+    "INJ_WL_FRQ( )": {
+      "min": 1.0,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "ISV_ACT(\u00b0)": {
+      "min": 92.26,
+      "median": 92.34,
+      "max": 92.35
+    },
+    "ISV_DSD(%)": {
+      "min": 82.35,
+      "median": 82.35,
+      "max": 82.35
+    },
+    "ISV_DSD(\u00b0)": {
+      "min": 82.5,
+      "median": 82.5,
+      "max": 82.5
+    },
+    "ISV_LRN_C(\u00b0)": {
+      "min": -0.77,
+      "median": -0.77,
+      "max": -0.77
+    },
+    "ISV_POS(%)": {
+      "min": 91.37,
+      "median": 91.76,
+      "max": 91.76
+    },
+    "LOAD(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "LPEGRP(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "LPEGRP_ACT(%)": {
+      "min": 100.0,
+      "median": 100.0,
+      "max": 100.0
+    },
+    "LPEGR_ERR(%)": {
+      "min": 99.22,
+      "median": 99.22,
+      "max": 99.22
+    },
+    "MAF_A(%)": {
+      "min": -106.0,
+      "median": -105.0,
+      "max": -105.0
+    },
+    "MAF_V(V)": {
+      "min": 0.72,
+      "median": 0.72,
+      "max": 0.74
+    },
+    "MAP(kPa)": {
+      "min": 10.0,
+      "median": 10.0,
+      "max": 10.0
+    },
+    "MAP(kPa).1": {
+      "min": 103.8,
+      "median": 103.9,
+      "max": 103.9
+    },
+    "MIL_DIST(km)": {
+      "min": 791.0,
+      "median": 791.0,
+      "max": 791.0
+    },
+    "O2(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "O2S11(mA)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "O2S11_CAL( )": {
+      "min": 1.0,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "O2S11_MODE( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "O2S_IMP(\u03a9)": {
+      "min": 480.0,
+      "median": 480.0,
+      "max": 480.0
+    },
+    "OILCHG_DIS(km)": {
+      "min": 6512.0,
+      "median": 6512.0,
+      "max": 6512.0
+    },
+    "OIL_P_DUTY(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "PCVHC(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "PM_ACC_DSD(g/L)": {
+      "min": 8.87,
+      "median": 8.87,
+      "max": 8.87
+    },
+    "PRE_CHG_DIS(km)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "REGRP(%)": {
+      "min": 85.1,
+      "median": 85.1,
+      "max": 85.49
+    },
+    "REGV(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "REGVP(mm)": {
+      "min": -0.1,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "REGVP_DSD(mm)": {
+      "min": 19.0,
+      "median": 19.0,
+      "max": 19.0
+    },
+    "REGVP_DSD(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "RUNTM(s)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "TAC_A_CMD(%)": {
+      "min": 82.35,
+      "median": 82.35,
+      "max": 82.35
+    },
+    "TB_LRN_FRQ( )": {
+      "min": 255.0,
+      "median": 255.0,
+      "max": 255.0
+    },
+    "TCA_CINP(kPa)": {
+      "min": 104.0,
+      "median": 104.0,
+      "max": 104.0
+    },
+    "TCB_CINP(kPa)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "TOTAL_DIST(km)": {
+      "min": 227264.0,
+      "median": 227264.0,
+      "max": 227264.0
+    },
+    "TOTAL_TIME(s)": {
+      "min": 320255133.0,
+      "median": 320255148.0,
+      "max": 320255163.0
+    },
+    "TP_A_REL(%)": {
+      "min": 92.16,
+      "median": 92.16,
+      "max": 92.55
+    },
+    "TP_B(%)": {
+      "min": 91.37,
+      "median": 91.76,
+      "max": 91.76
+    },
+    "TP_REL(%)": {
+      "min": 92.16,
+      "median": 92.16,
+      "max": 92.16
+    },
+    "VPWR(V)": {
+      "min": 11.6,
+      "median": 11.75,
+      "max": 11.8
+    },
+    "VSS(km/h)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "WARM_UPS( )": {
+      "min": 28.0,
+      "median": 28.0,
+      "max": 28.0
+    },
+    "WGV(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.84
+    },
+    "WT_LEV_CNT( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    }
+  },
+  "engine_running": {
+    "time(ms)": {
+      "min": 33089.0,
+      "median": 129038.0,
+      "max": 225531.0
+    },
+    "RPM(1/min)": {
+      "min": 502.0,
+      "median": 803.0,
+      "max": 1914.0
+    },
+    "ECT(\u00b0C)": {
+      "min": 9.0,
+      "median": 17.0,
+      "max": 23.0
+    },
+    "BARO(kPa)": {
+      "min": 104.0,
+      "median": 104.0,
+      "max": 104.0
+    },
+    "MAF(g/s)": {
+      "min": 0.63,
+      "median": 15.16,
+      "max": 36.69
+    },
+    "MAF(g/s).1": {
+      "min": 2.4,
+      "median": 3.91,
+      "max": 9.37
+    },
+    "EXHPRES1(kPa)": {
+      "min": 105.1,
+      "median": 124.5,
+      "max": 192.0
+    },
+    "DP_DPF(kPa)": {
+      "min": 2.6,
+      "median": 6.2,
+      "max": 14.9
+    },
+    "PM_ACC(g/L)": {
+      "min": 8.87,
+      "median": 8.93,
+      "max": 8.94
+    },
+    "PM_GEN(g/L)": {
+      "min": 22.9,
+      "median": 22.91,
+      "max": 22.92
+    },
+    "REG_DIS(km)": {
+      "min": 826.7,
+      "median": 826.7,
+      "max": 826.7
+    },
+    "OIL_DIL(g)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "BATT_V(V)": {
+      "min": 10.55,
+      "median": 14.1,
+      "max": 14.2
+    },
+    "AC_PRES(kPa)": {
+      "min": 336.0,
+      "median": 337.0,
+      "max": 341.0
+    },
+    "ALTT V(V)": {
+      "min": 0.0,
+      "median": 14.75,
+      "max": 15.0
+    },
+    "ALT_CUR_DSD(A)": {
+      "min": 2.0,
+      "median": 37.0,
+      "max": 85.0
+    },
+    "AMB_TEMP(\u00b0C)": {
+      "min": 9.0,
+      "median": 10.0,
+      "max": 10.0
+    },
+    "APP1(V)": {
+      "min": 0.76,
+      "median": 0.76,
+      "max": 1.7
+    },
+    "APP2(V)": {
+      "min": 0.38,
+      "median": 0.38,
+      "max": 0.85
+    },
+    "APP_E(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 27.84
+    },
+    "APP_D(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 29.41
+    },
+    "APP_REL(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 29.41
+    },
+    "ARPMDES(1/min)": {
+      "min": 800.0,
+      "median": 800.0,
+      "max": 890.0
+    },
+    "BATT_CUR(A)": {
+      "min": -127.0,
+      "median": 16.0,
+      "max": 70.0
+    },
+    "BATT_DAY( )": {
+      "min": 3766.0,
+      "median": 3766.0,
+      "max": 3766.0
+    },
+    "BATT_RES(m\u03a9)": {
+      "min": 4.87,
+      "median": 4.87,
+      "max": 4.87
+    },
+    "BATT_RES( )": {
+      "min": 5.0,
+      "median": 5.0,
+      "max": 5.0
+    },
+    "BATT_SOC(%)": {
+      "min": 74.0,
+      "median": 75.0,
+      "max": 75.0
+    },
+    "BATT_TEMP(\u00b0C)": {
+      "min": 12.0,
+      "median": 12.0,
+      "max": 12.0
+    },
+    "BBP(kPa)": {
+      "min": 7.6,
+      "median": 14.1,
+      "max": 40.7
+    },
+    "BFP(kPa)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 4798.0
+    },
+    "BP_A_CMD(kPa)": {
+      "min": 50.0,
+      "median": 120.7,
+      "max": 185.3
+    },
+    "CACT11(\u00b0C)": {
+      "min": -40.0,
+      "median": -40.0,
+      "max": -40.0
+    },
+    "CACT12(\u00b0C)": {
+      "min": 9.0,
+      "median": 9.0,
+      "max": 10.0
+    },
+    "CC_DIFP_WOA(\u00b0)": {
+      "min": 0.0,
+      "median": 1.92,
+      "max": 1.92
+    },
+    "CLR_DIST(km)": {
+      "min": 2017.0,
+      "median": 2017.0,
+      "max": 2017.0
+    },
+    "CPP(%)": {
+      "min": 0.0,
+      "median": 0.1,
+      "max": 91.49
+    },
+    "DPF_LMP_CNT( )": {
+      "min": 4.0,
+      "median": 4.0,
+      "max": 4.0
+    },
+    "DPF_REG_CNT( )": {
+      "min": 105.0,
+      "median": 105.0,
+      "max": 105.0
+    },
+    "ECT1(\u00b0C)": {
+      "min": 9.0,
+      "median": 16.0,
+      "max": 23.0
+    },
+    "ECT2(\u00b0C)": {
+      "min": 135.0,
+      "median": 135.0,
+      "max": 135.0
+    },
+    "ECT_V(V)": {
+      "min": 2.24,
+      "median": 2.55,
+      "max": 2.92
+    },
+    "EGRP(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "EGRP(%).1": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "EGR_C_BP(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 47.84
+    },
+    "EGR_C_BP_ACT(%)": {
+      "min": 100.0,
+      "median": 100.0,
+      "max": 100.0
+    },
+    "EGR_ERR#1(%)": {
+      "min": 99.22,
+      "median": 99.22,
+      "max": 99.22
+    },
+    "EGR_LRN(V)": {
+      "min": 0.95,
+      "median": 0.95,
+      "max": 0.95
+    },
+    "EOP(kPa)": {
+      "min": 15.0,
+      "median": 183.0,
+      "max": 204.0
+    },
+    "EOT(\u00b0C)": {
+      "min": 10.0,
+      "median": 16.0,
+      "max": 24.0
+    },
+    "EXHP_DIF_AVE(kPa)": {
+      "min": 0.0,
+      "median": 6.0,
+      "max": 24.0
+    },
+    "EXHTEMP1(\u00b0C)": {
+      "min": 4.0,
+      "median": 115.0,
+      "max": 175.0
+    },
+    "EXHTEMP2(\u00b0C)": {
+      "min": 50.0,
+      "median": 70.0,
+      "max": 80.0
+    },
+    "EXHTEMP2(\u00b0C).1": {
+      "min": 50.0,
+      "median": 56.0,
+      "max": 72.0
+    },
+    "EXH_FL( )": {
+      "min": 0.0,
+      "median": 1.0,
+      "max": 3.0
+    },
+    "FANDC(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FANDC2(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FIA_DSD( )": {
+      "min": 0.0,
+      "median": 12.0,
+      "max": 17.0
+    },
+    "FIP_FL(A)": {
+      "min": 1.04,
+      "median": 1.78,
+      "max": 2.3
+    },
+    "FIP_SCV(A)": {
+      "min": 1.04,
+      "median": 1.84,
+      "max": 2.35
+    },
+    "FI_LRN_01( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FI_LRN_02( )": {
+      "min": 4.0,
+      "median": 4.0,
+      "max": 4.0
+    },
+    "FI_LRN_03( )": {
+      "min": -4.0,
+      "median": -4.0,
+      "max": -4.0
+    },
+    "FI_LRN_04( )": {
+      "min": -8.0,
+      "median": -8.0,
+      "max": -8.0
+    },
+    "FI_LRN_11( )": {
+      "min": 4.0,
+      "median": 4.0,
+      "max": 4.0
+    },
+    "FI_LRN_12( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FI_LRN_13( )": {
+      "min": -4.0,
+      "median": -4.0,
+      "max": -4.0
+    },
+    "FI_LRN_14( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_21( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FI_LRN_22( )": {
+      "min": -8.0,
+      "median": -8.0,
+      "max": -8.0
+    },
+    "FI_LRN_23( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_24( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_31( )": {
+      "min": -8.0,
+      "median": -8.0,
+      "max": -8.0
+    },
+    "FI_LRN_32( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_33( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_34( )": {
+      "min": -8.0,
+      "median": -8.0,
+      "max": -8.0
+    },
+    "FI_LRN_41( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_42( )": {
+      "min": -20.0,
+      "median": -20.0,
+      "max": -20.0
+    },
+    "FI_LRN_43( )": {
+      "min": -24.0,
+      "median": -24.0,
+      "max": -24.0
+    },
+    "FI_LRN_44( )": {
+      "min": -20.0,
+      "median": -20.0,
+      "max": -20.0
+    },
+    "FLI(%)": {
+      "min": 14.12,
+      "median": 16.86,
+      "max": 18.82
+    },
+    "FP_DUTY(%)": {
+      "min": 26.39,
+      "median": 47.53,
+      "max": 57.86
+    },
+    "FP_RCV( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FRP(kPa)": {
+      "min": 0.0,
+      "median": 58735.0,
+      "max": 76140.0
+    },
+    "FRP_A(kPa)": {
+      "min": 0.0,
+      "median": 57740.0,
+      "max": 78040.0
+    },
+    "FRP_ABS(kPa)": {
+      "min": 0.0,
+      "median": 58310.0,
+      "max": 77210.0
+    },
+    "FRP_DSD(kPa)": {
+      "min": 0.0,
+      "median": 59080.0,
+      "max": 75000.0
+    },
+    "FRT(\u00b0C)": {
+      "min": 9.0,
+      "median": 9.0,
+      "max": 11.0
+    },
+    "FUEL_TIMING(\u00b0)": {
+      "min": -3.46,
+      "median": -2.3,
+      "max": 0.79
+    },
+    "GENVDSD(V)": {
+      "min": 13.1,
+      "median": 14.1,
+      "max": 14.1
+    },
+    "GPC_DUTY(%)": {
+      "min": 43.14,
+      "median": 50.59,
+      "max": 83.92
+    },
+    "HTR11(%)": {
+      "min": 13.33,
+      "median": 13.73,
+      "max": 21.96
+    },
+    "IAT(\u00b0C)": {
+      "min": 10.0,
+      "median": 10.0,
+      "max": 11.0
+    },
+    "IAT(\u00b0C).1": {
+      "min": 10.0,
+      "median": 10.0,
+      "max": 11.0
+    },
+    "IAT11(\u00b0C)": {
+      "min": -40.0,
+      "median": -40.0,
+      "max": -40.0
+    },
+    "IAT12(\u00b0C)": {
+      "min": 10.0,
+      "median": 10.0,
+      "max": 11.0
+    },
+    "IAT13(\u00b0C)": {
+      "min": 10.0,
+      "median": 10.0,
+      "max": 12.0
+    },
+    "INJ1_CMP(mm\u00b3)": {
+      "min": -0.142,
+      "median": -0.017,
+      "max": 0.182
+    },
+    "INJ2_CMP(mm\u00b3)": {
+      "min": -0.342,
+      "median": -0.208,
+      "max": 0.011
+    },
+    "INJ3_CMP(mm\u00b3)": {
+      "min": -0.051,
+      "median": 0.013,
+      "max": 0.213
+    },
+    "INJ4_CMP(mm\u00b3)": {
+      "min": -0.16,
+      "median": 0.174,
+      "max": 0.557
+    },
+    "INJ_AL_DIS(km)": {
+      "min": 65535.0,
+      "median": 65535.0,
+      "max": 65535.0
+    },
+    "INJ_AL_FRQ( )": {
+      "min": 96.0,
+      "median": 96.0,
+      "max": 96.0
+    },
+    "INJ_WL_DIS(km)": {
+      "min": 65535.0,
+      "median": 65535.0,
+      "max": 65535.0
+    },
+    "INJ_WL_FRQ( )": {
+      "min": 1.0,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "ISV_ACT(\u00b0)": {
+      "min": 7.32,
+      "median": 13.67,
+      "max": 92.13
+    },
+    "ISV_DSD(%)": {
+      "min": 7.06,
+      "median": 13.33,
+      "max": 82.35
+    },
+    "ISV_DSD(\u00b0)": {
+      "min": 7.05,
+      "median": 13.5,
+      "max": 82.5
+    },
+    "ISV_LRN_C(\u00b0)": {
+      "min": -0.77,
+      "median": -0.77,
+      "max": -0.77
+    },
+    "ISV_POS(%)": {
+      "min": 6.27,
+      "median": 12.94,
+      "max": 91.37
+    },
+    "LOAD(%)": {
+      "min": 0.0,
+      "median": 24.31,
+      "max": 40.78
+    },
+    "LPEGRP(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 47.84
+    },
+    "LPEGRP_ACT(%)": {
+      "min": 100.0,
+      "median": 100.0,
+      "max": 100.0
+    },
+    "LPEGR_ERR(%)": {
+      "min": 99.22,
+      "median": 99.22,
+      "max": 99.22
+    },
+    "MAF_A(%)": {
+      "min": -105.0,
+      "median": 360.0,
+      "max": 1049.0
+    },
+    "MAF_V(V)": {
+      "min": 0.8,
+      "median": 1.42,
+      "max": 1.89
+    },
+    "MAP(kPa)": {
+      "min": 8.0,
+      "median": 9.0,
+      "max": 10.0
+    },
+    "MAP(kPa).1": {
+      "min": 74.5,
+      "median": 96.1,
+      "max": 124.1
+    },
+    "MIL_DIST(km)": {
+      "min": 791.0,
+      "median": 791.0,
+      "max": 791.0
+    },
+    "O2(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "O2S11(mA)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "O2S11_CAL( )": {
+      "min": 1.0,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "O2S11_MODE( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "O2S_IMP(\u03a9)": {
+      "min": 480.0,
+      "median": 480.0,
+      "max": 480.0
+    },
+    "OILCHG_DIS(km)": {
+      "min": 6512.0,
+      "median": 6512.0,
+      "max": 6512.0
+    },
+    "OIL_P_DUTY(%)": {
+      "min": 0.0,
+      "median": 55.7,
+      "max": 100.0
+    },
+    "PCVHC(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 100.0
+    },
+    "PM_ACC_DSD(g/L)": {
+      "min": 8.87,
+      "median": 8.93,
+      "max": 8.93
+    },
+    "PRE_CHG_DIS(km)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "REGRP(%)": {
+      "min": 16.86,
+      "median": 17.25,
+      "max": 85.49
+    },
+    "REGV(%)": {
+      "min": 0.0,
+      "median": 63.15,
+      "max": 70.13
+    },
+    "REGVP(mm)": {
+      "min": -0.1,
+      "median": 18.9,
+      "max": 19.0
+    },
+    "REGVP_DSD(mm)": {
+      "min": 19.0,
+      "median": 19.0,
+      "max": 19.0
+    },
+    "REGVP_DSD(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "RUNTM(s)": {
+      "min": 0.0,
+      "median": 95.0,
+      "max": 191.0
+    },
+    "TAC_A_CMD(%)": {
+      "min": 6.67,
+      "median": 13.73,
+      "max": 82.35
+    },
+    "TB_LRN_FRQ( )": {
+      "min": 255.0,
+      "median": 255.0,
+      "max": 255.0
+    },
+    "TCA_CINP(kPa)": {
+      "min": 104.0,
+      "median": 104.0,
+      "max": 104.0
+    },
+    "TCB_CINP(kPa)": {
+      "min": 0.0,
+      "median": 13.0,
+      "max": 13.0
+    },
+    "TOTAL_DIST(km)": {
+      "min": 227264.0,
+      "median": 227264.0,
+      "max": 227264.0
+    },
+    "TOTAL_TIME(s)": {
+      "min": 320255163.0,
+      "median": 320255259.0,
+      "max": 320255354.0
+    },
+    "TP_A_REL(%)": {
+      "min": 6.67,
+      "median": 13.73,
+      "max": 92.55
+    },
+    "TP_B(%)": {
+      "min": 6.27,
+      "median": 12.94,
+      "max": 91.37
+    },
+    "TP_REL(%)": {
+      "min": 6.67,
+      "median": 13.73,
+      "max": 92.16
+    },
+    "VPWR(V)": {
+      "min": 10.48,
+      "median": 13.83,
+      "max": 13.99
+    },
+    "VSS(km/h)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "WARM_UPS( )": {
+      "min": 28.0,
+      "median": 28.0,
+      "max": 28.0
+    },
+    "WGV(%)": {
+      "min": 50.42,
+      "median": 78.15,
+      "max": 100.0
+    },
+    "WT_LEV_CNT( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    }
+  },
+  "steady_idle_selection": {
+    "time(ms)": {
+      "min": 60016.0,
+      "median": 153974.0,
+      "max": 225531.0
+    },
+    "RPM(1/min)": {
+      "min": 771.0,
+      "median": 802.0,
+      "max": 900.0
+    },
+    "ECT(\u00b0C)": {
+      "min": 11.0,
+      "median": 19.0,
+      "max": 23.0
+    },
+    "BARO(kPa)": {
+      "min": 104.0,
+      "median": 104.0,
+      "max": 104.0
+    },
+    "MAF(g/s)": {
+      "min": 8.88,
+      "median": 13.88,
+      "max": 19.13
+    },
+    "MAF(g/s).1": {
+      "min": 2.58,
+      "median": 3.68,
+      "max": 5.88
+    },
+    "EXHPRES1(kPa)": {
+      "min": 118.8,
+      "median": 124.2,
+      "max": 127.7
+    },
+    "DP_DPF(kPa)": {
+      "min": 4.9,
+      "median": 6.2,
+      "max": 7.1
+    },
+    "PM_ACC(g/L)": {
+      "min": 8.87,
+      "median": 8.93,
+      "max": 8.94
+    },
+    "PM_GEN(g/L)": {
+      "min": 22.9,
+      "median": 22.91,
+      "max": 22.92
+    },
+    "REG_DIS(km)": {
+      "min": 826.7,
+      "median": 826.7,
+      "max": 826.7
+    },
+    "OIL_DIL(g)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "BATT_V(V)": {
+      "min": 13.95,
+      "median": 14.1,
+      "max": 14.2
+    },
+    "AC_PRES(kPa)": {
+      "min": 336.0,
+      "median": 337.0,
+      "max": 341.0
+    },
+    "ALTT V(V)": {
+      "min": 14.63,
+      "median": 14.75,
+      "max": 14.88
+    },
+    "ALT_CUR_DSD(A)": {
+      "min": 34.0,
+      "median": 36.0,
+      "max": 43.0
+    },
+    "AMB_TEMP(\u00b0C)": {
+      "min": 9.0,
+      "median": 10.0,
+      "max": 10.0
+    },
+    "APP1(V)": {
+      "min": 0.76,
+      "median": 0.76,
+      "max": 0.83
+    },
+    "APP2(V)": {
+      "min": 0.38,
+      "median": 0.38,
+      "max": 0.42
+    },
+    "APP_E(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.18
+    },
+    "APP_D(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.18
+    },
+    "APP_REL(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.78
+    },
+    "ARPMDES(1/min)": {
+      "min": 800.0,
+      "median": 800.0,
+      "max": 890.0
+    },
+    "BATT_CUR(A)": {
+      "min": 13.0,
+      "median": 16.0,
+      "max": 24.0
+    },
+    "BATT_DAY( )": {
+      "min": 3766.0,
+      "median": 3766.0,
+      "max": 3766.0
+    },
+    "BATT_RES(m\u03a9)": {
+      "min": 4.87,
+      "median": 4.87,
+      "max": 4.87
+    },
+    "BATT_RES( )": {
+      "min": 5.0,
+      "median": 5.0,
+      "max": 5.0
+    },
+    "BATT_SOC(%)": {
+      "min": 74.0,
+      "median": 75.0,
+      "max": 75.0
+    },
+    "BATT_TEMP(\u00b0C)": {
+      "min": 12.0,
+      "median": 12.0,
+      "max": 12.0
+    },
+    "BBP(kPa)": {
+      "min": 7.6,
+      "median": 14.1,
+      "max": 17.8
+    },
+    "BFP(kPa)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 4798.0
+    },
+    "BP_A_CMD(kPa)": {
+      "min": 95.5,
+      "median": 112.1,
+      "max": 141.3
+    },
+    "CACT11(\u00b0C)": {
+      "min": -40.0,
+      "median": -40.0,
+      "max": -40.0
+    },
+    "CACT12(\u00b0C)": {
+      "min": 9.0,
+      "median": 10.0,
+      "max": 10.0
+    },
+    "CC_DIFP_WOA(\u00b0)": {
+      "min": 1.92,
+      "median": 1.92,
+      "max": 1.92
+    },
+    "CLR_DIST(km)": {
+      "min": 2017.0,
+      "median": 2017.0,
+      "max": 2017.0
+    },
+    "CPP(%)": {
+      "min": 0.0,
+      "median": 0.11,
+      "max": 91.48
+    },
+    "DPF_LMP_CNT( )": {
+      "min": 4.0,
+      "median": 4.0,
+      "max": 4.0
+    },
+    "DPF_REG_CNT( )": {
+      "min": 105.0,
+      "median": 105.0,
+      "max": 105.0
+    },
+    "ECT1(\u00b0C)": {
+      "min": 11.0,
+      "median": 19.0,
+      "max": 23.0
+    },
+    "ECT2(\u00b0C)": {
+      "min": 135.0,
+      "median": 135.0,
+      "max": 135.0
+    },
+    "ECT_V(V)": {
+      "min": 2.24,
+      "median": 2.45,
+      "max": 2.84
+    },
+    "EGRP(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "EGRP(%).1": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "EGR_C_BP(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 47.84
+    },
+    "EGR_C_BP_ACT(%)": {
+      "min": 100.0,
+      "median": 100.0,
+      "max": 100.0
+    },
+    "EGR_ERR#1(%)": {
+      "min": 99.22,
+      "median": 99.22,
+      "max": 99.22
+    },
+    "EGR_LRN(V)": {
+      "min": 0.95,
+      "median": 0.95,
+      "max": 0.95
+    },
+    "EOP(kPa)": {
+      "min": 179.0,
+      "median": 183.0,
+      "max": 197.0
+    },
+    "EOT(\u00b0C)": {
+      "min": 11.0,
+      "median": 18.0,
+      "max": 24.0
+    },
+    "EXHP_DIF_AVE(kPa)": {
+      "min": 5.0,
+      "median": 6.0,
+      "max": 8.0
+    },
+    "EXHTEMP1(\u00b0C)": {
+      "min": 101.0,
+      "median": 115.0,
+      "max": 171.0
+    },
+    "EXHTEMP2(\u00b0C)": {
+      "min": 50.0,
+      "median": 72.0,
+      "max": 80.0
+    },
+    "EXHTEMP2(\u00b0C).1": {
+      "min": 50.0,
+      "median": 66.0,
+      "max": 72.0
+    },
+    "EXH_FL( )": {
+      "min": 1.0,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "FANDC(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FANDC2(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FIA_DSD( )": {
+      "min": 9.0,
+      "median": 12.0,
+      "max": 17.0
+    },
+    "FIP_FL(A)": {
+      "min": 1.56,
+      "median": 1.78,
+      "max": 2.3
+    },
+    "FIP_SCV(A)": {
+      "min": 1.61,
+      "median": 1.84,
+      "max": 2.35
+    },
+    "FI_LRN_01( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FI_LRN_02( )": {
+      "min": 4.0,
+      "median": 4.0,
+      "max": 4.0
+    },
+    "FI_LRN_03( )": {
+      "min": -4.0,
+      "median": -4.0,
+      "max": -4.0
+    },
+    "FI_LRN_04( )": {
+      "min": -8.0,
+      "median": -8.0,
+      "max": -8.0
+    },
+    "FI_LRN_11( )": {
+      "min": 4.0,
+      "median": 4.0,
+      "max": 4.0
+    },
+    "FI_LRN_12( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FI_LRN_13( )": {
+      "min": -4.0,
+      "median": -4.0,
+      "max": -4.0
+    },
+    "FI_LRN_14( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_21( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FI_LRN_22( )": {
+      "min": -8.0,
+      "median": -8.0,
+      "max": -8.0
+    },
+    "FI_LRN_23( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_24( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_31( )": {
+      "min": -8.0,
+      "median": -8.0,
+      "max": -8.0
+    },
+    "FI_LRN_32( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_33( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_34( )": {
+      "min": -8.0,
+      "median": -8.0,
+      "max": -8.0
+    },
+    "FI_LRN_41( )": {
+      "min": -12.0,
+      "median": -12.0,
+      "max": -12.0
+    },
+    "FI_LRN_42( )": {
+      "min": -20.0,
+      "median": -20.0,
+      "max": -20.0
+    },
+    "FI_LRN_43( )": {
+      "min": -24.0,
+      "median": -24.0,
+      "max": -24.0
+    },
+    "FI_LRN_44( )": {
+      "min": -20.0,
+      "median": -20.0,
+      "max": -20.0
+    },
+    "FLI(%)": {
+      "min": 14.12,
+      "median": 16.86,
+      "max": 18.82
+    },
+    "FP_DUTY(%)": {
+      "min": 43.18,
+      "median": 47.81,
+      "max": 57.86
+    },
+    "FP_RCV( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "FRP(kPa)": {
+      "min": 51350.0,
+      "median": 54420.0,
+      "max": 75440.0
+    },
+    "FRP_A(kPa)": {
+      "min": 46670.0,
+      "median": 55740.0,
+      "max": 76130.0
+    },
+    "FRP_ABS(kPa)": {
+      "min": 49540.0,
+      "median": 54440.0,
+      "max": 76330.0
+    },
+    "FRP_DSD(kPa)": {
+      "min": 45000.0,
+      "median": 54070.0,
+      "max": 75000.0
+    },
+    "FRT(\u00b0C)": {
+      "min": 9.0,
+      "median": 10.0,
+      "max": 11.0
+    },
+    "FUEL_TIMING(\u00b0)": {
+      "min": -3.46,
+      "median": -2.23,
+      "max": -1.55
+    },
+    "GENVDSD(V)": {
+      "min": 14.04,
+      "median": 14.1,
+      "max": 14.1
+    },
+    "GPC_DUTY(%)": {
+      "min": 43.14,
+      "median": 50.59,
+      "max": 57.25
+    },
+    "HTR11(%)": {
+      "min": 13.33,
+      "median": 13.73,
+      "max": 14.51
+    },
+    "IAT(\u00b0C)": {
+      "min": 10.0,
+      "median": 10.0,
+      "max": 11.0
+    },
+    "IAT(\u00b0C).1": {
+      "min": 10.0,
+      "median": 10.0,
+      "max": 11.0
+    },
+    "IAT11(\u00b0C)": {
+      "min": -40.0,
+      "median": -40.0,
+      "max": -40.0
+    },
+    "IAT12(\u00b0C)": {
+      "min": 10.0,
+      "median": 10.0,
+      "max": 11.0
+    },
+    "IAT13(\u00b0C)": {
+      "min": 10.0,
+      "median": 10.0,
+      "max": 12.0
+    },
+    "INJ1_CMP(mm\u00b3)": {
+      "min": -0.142,
+      "median": -0.018,
+      "max": 0.182
+    },
+    "INJ2_CMP(mm\u00b3)": {
+      "min": -0.335,
+      "median": -0.212,
+      "max": -0.113
+    },
+    "INJ3_CMP(mm\u00b3)": {
+      "min": -0.051,
+      "median": 0.037,
+      "max": 0.213
+    },
+    "INJ4_CMP(mm\u00b3)": {
+      "min": -0.16,
+      "median": 0.211,
+      "max": 0.544
+    },
+    "INJ_AL_DIS(km)": {
+      "min": 65535.0,
+      "median": 65535.0,
+      "max": 65535.0
+    },
+    "INJ_AL_FRQ( )": {
+      "min": 96.0,
+      "median": 96.0,
+      "max": 96.0
+    },
+    "INJ_WL_DIS(km)": {
+      "min": 65535.0,
+      "median": 65535.0,
+      "max": 65535.0
+    },
+    "INJ_WL_FRQ( )": {
+      "min": 1.0,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "ISV_ACT(\u00b0)": {
+      "min": 7.32,
+      "median": 13.38,
+      "max": 53.25
+    },
+    "ISV_DSD(%)": {
+      "min": 7.06,
+      "median": 12.94,
+      "max": 57.25
+    },
+    "ISV_DSD(\u00b0)": {
+      "min": 7.05,
+      "median": 12.91,
+      "max": 57.18
+    },
+    "ISV_LRN_C(\u00b0)": {
+      "min": -0.77,
+      "median": -0.77,
+      "max": -0.77
+    },
+    "ISV_POS(%)": {
+      "min": 6.27,
+      "median": 12.16,
+      "max": 47.84
+    },
+    "LOAD(%)": {
+      "min": 0.0,
+      "median": 24.31,
+      "max": 40.78
+    },
+    "LPEGRP(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 47.84
+    },
+    "LPEGRP_ACT(%)": {
+      "min": 100.0,
+      "median": 100.0,
+      "max": 100.0
+    },
+    "LPEGR_ERR(%)": {
+      "min": 99.22,
+      "median": 99.22,
+      "max": 99.22
+    },
+    "MAF_A(%)": {
+      "min": 159.0,
+      "median": 319.0,
+      "max": 487.0
+    },
+    "MAF_V(V)": {
+      "min": 1.16,
+      "median": 1.39,
+      "max": 1.61
+    },
+    "MAP(kPa)": {
+      "min": 8.0,
+      "median": 9.0,
+      "max": 10.0
+    },
+    "MAP(kPa).1": {
+      "min": 74.5,
+      "median": 95.1,
+      "max": 100.1
+    },
+    "MIL_DIST(km)": {
+      "min": 791.0,
+      "median": 791.0,
+      "max": 791.0
+    },
+    "O2(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "O2S11(mA)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "O2S11_CAL( )": {
+      "min": 1.0,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "O2S11_MODE( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "O2S_IMP(\u03a9)": {
+      "min": 480.0,
+      "median": 480.0,
+      "max": 480.0
+    },
+    "OILCHG_DIS(km)": {
+      "min": 6512.0,
+      "median": 6512.0,
+      "max": 6512.0
+    },
+    "OIL_P_DUTY(%)": {
+      "min": 54.84,
+      "median": 55.71,
+      "max": 57.28
+    },
+    "PCVHC(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "PM_ACC_DSD(g/L)": {
+      "min": 8.87,
+      "median": 8.93,
+      "max": 8.93
+    },
+    "PRE_CHG_DIS(km)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "REGRP(%)": {
+      "min": 16.86,
+      "median": 17.25,
+      "max": 17.25
+    },
+    "REGV(%)": {
+      "min": 58.57,
+      "median": 63.12,
+      "max": 63.93
+    },
+    "REGVP(mm)": {
+      "min": 18.9,
+      "median": 18.9,
+      "max": 19.0
+    },
+    "REGVP_DSD(mm)": {
+      "min": 19.0,
+      "median": 19.0,
+      "max": 19.0
+    },
+    "REGVP_DSD(%)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "RUNTM(s)": {
+      "min": 26.0,
+      "median": 120.0,
+      "max": 191.0
+    },
+    "TAC_A_CMD(%)": {
+      "min": 6.67,
+      "median": 12.94,
+      "max": 16.08
+    },
+    "TB_LRN_FRQ( )": {
+      "min": 255.0,
+      "median": 255.0,
+      "max": 255.0
+    },
+    "TCA_CINP(kPa)": {
+      "min": 104.0,
+      "median": 104.0,
+      "max": 104.0
+    },
+    "TCB_CINP(kPa)": {
+      "min": 13.0,
+      "median": 13.0,
+      "max": 13.0
+    },
+    "TOTAL_DIST(km)": {
+      "min": 227264.0,
+      "median": 227264.0,
+      "max": 227264.0
+    },
+    "TOTAL_TIME(s)": {
+      "min": 320255191.0,
+      "median": 320255283.0,
+      "max": 320255354.0
+    },
+    "TP_A_REL(%)": {
+      "min": 6.67,
+      "median": 12.94,
+      "max": 16.47
+    },
+    "TP_B(%)": {
+      "min": 6.27,
+      "median": 12.16,
+      "max": 15.29
+    },
+    "TP_REL(%)": {
+      "min": 6.67,
+      "median": 12.94,
+      "max": 16.08
+    },
+    "VPWR(V)": {
+      "min": 13.72,
+      "median": 13.83,
+      "max": 13.91
+    },
+    "VSS(km/h)": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "WARM_UPS( )": {
+      "min": 28.0,
+      "median": 28.0,
+      "max": 28.0
+    },
+    "WGV(%)": {
+      "min": 77.65,
+      "median": 78.15,
+      "max": 78.78
+    },
+    "WT_LEV_CNT( )": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    }
+  }
+}

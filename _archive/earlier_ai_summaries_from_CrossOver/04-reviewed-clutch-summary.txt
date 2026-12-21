@@ -1,0 +1,22 @@
+SSU clutch engine-off recording review
+Source: 04-SSU-clutch-engine-off.csv
+Duration: 68.019 seconds
+Selected channels: 68
+Complete observed Off-On-Off clutch cycles: 6
+
+Cycle | On at s | Off at s | On duration s
+1 | 11.976 | 21.218 | 9.242
+2 | 24.414 | 31.626 | 7.212
+3 | 32.825 | 39.220 | 6.395
+4 | 40.421 | 47.617 | 7.196
+5 | 48.815 | 55.626 | 6.811
+6 | 56.826 | 63.221 | 6.395
+
+CLUTCH_SW starts Off, changes through six On/Off cycles, and ends Off.
+BRAKE_SW1 remains Off; this record does not test brake-switch operation.
+IG_POSITION is ON throughout the available data.
+VPWR is 11.90 V in this capture; voltage alone does not establish battery health.
+No continuously stuck clutch input is demonstrated during this recording.
+Intermittent, travel-dependent, vibration-dependent, or other clutch input faults are not excluded.
+A fresh post-test DTC report was not found in the supplied capture folder; recurrence of P0830 cannot be determined from this CSV.
+This is an input-state test, not a mechanical clutch condition test.

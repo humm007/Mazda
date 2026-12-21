@@ -1,0 +1,644 @@
+path,kind,value
+/doc,attributes,"{""culture"": """", ""version"": ""2.0""}"
+/doc[0]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[0]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""0D""}"
+/doc[0]/Row[0]/PIDResponse[0]/PID,text,
+/doc[0]/Row[0]/PIDResponse[1]/Time,text,5251008049540065091
+/doc[0]/Row[0]/PIDResponse[2]/ValueMetric,text,0
+/doc[0]/Row[1]/Mean[0]/NumberOfSamples,text,19
+/doc[0]/Row[1]/Mean[1]/TotalSum,text,0
+/doc[0]/Row[2]/MinMax[0]/Min,text,0
+/doc[0]/Row[2]/MinMax[1]/Max,text,0
+/doc[1]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[1]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""10""}"
+/doc[1]/Row[0]/PIDResponse[0]/PID,text,
+/doc[1]/Row[0]/PIDResponse[1]/Time,text,5251008049540553825
+/doc[1]/Row[0]/PIDResponse[2]/ValueMetric,text,11.4396887159533
+/doc[1]/Row[1]/Mean[0]/NumberOfSamples,text,19
+/doc[1]/Row[1]/Mean[1]/TotalSum,text,269.88326848249
+/doc[1]/Row[2]/MinMax[0]/Min,text,9.92217898832685
+/doc[1]/Row[2]/MinMax[1]/Max,text,19.1050583657588
+/doc[2]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[2]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""04""}"
+/doc[2]/Row[0]/PIDResponse[0]/PID,text,
+/doc[2]/Row[0]/PIDResponse[1]/Time,text,5251008049541043125
+/doc[2]/Row[0]/PIDResponse[2]/ValueMetric,text,19.6078431372549
+/doc[2]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[2]/Row[1]/Mean[1]/TotalSum,text,401.176470588235
+/doc[2]/Row[2]/MinMax[0]/Min,text,19.6078431372549
+/doc[2]/Row[2]/MinMax[1]/Max,text,39.6078431372549
+/doc[3]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[3]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""05""}"
+/doc[3]/Row[0]/PIDResponse[0]/PID,text,
+/doc[3]/Row[0]/PIDResponse[1]/Time,text,5251008049285194871
+/doc[3]/Row[0]/PIDResponse[2]/ValueMetric,text,34
+/doc[3]/Row[1]/Mean[0]/NumberOfSamples,text,0
+/doc[3]/Row[1]/Mean[1]/TotalSum,text,0
+/doc[3]/Row[2]/MinMax,text,
+/doc[4]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[4]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""0B""}"
+/doc[4]/Row[0]/PIDResponse[0]/PID,text,
+/doc[4]/Row[0]/PIDResponse[1]/Time,text,5251008049541507488
+/doc[4]/Row[0]/PIDResponse[2]/ValueMetric,text,90
+/doc[4]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[4]/Row[1]/Mean[1]/TotalSum,text,1580
+/doc[4]/Row[2]/MinMax[0]/Min,text,80
+/doc[4]/Row[2]/MinMax[1]/Max,text,90
+/doc[5]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[5]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""0C""}"
+/doc[5]/Row[0]/PIDResponse[0]/PID,text,
+/doc[5]/Row[0]/PIDResponse[1]/Time,text,5251008049541982173
+/doc[5]/Row[0]/PIDResponse[2]/ValueMetric,text,802.5
+/doc[5]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[5]/Row[1]/Mean[1]/TotalSum,text,15541.25
+/doc[5]/Row[2]/MinMax[0]/Min,text,797.25
+/doc[5]/Row[2]/MinMax[1]/Max,text,1172.25
+/doc[6]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[6]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""0F""}"
+/doc[6]/Row[0]/PIDResponse[0]/PID,text,
+/doc[6]/Row[0]/PIDResponse[1]/Time,text,5251008049514811239
+/doc[6]/Row[0]/PIDResponse[2]/ValueMetric,text,11
+/doc[6]/Row[1]/Mean[0]/NumberOfSamples,text,4
+/doc[6]/Row[1]/Mean[1]/TotalSum,text,44
+/doc[6]/Row[2]/MinMax[0]/Min,text,11
+/doc[6]/Row[2]/MinMax[1]/Max,text,11
+/doc[7]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[7]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""11""}"
+/doc[7]/Row[0]/PIDResponse[0]/PID,text,
+/doc[7]/Row[0]/PIDResponse[1]/Time,text,5251008049542464659
+/doc[7]/Row[0]/PIDResponse[2]/ValueMetric,text,10.9803921568627
+/doc[7]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[7]/Row[1]/Mean[1]/TotalSum,text,186.666666666667
+/doc[7]/Row[2]/MinMax[0]/Min,text,8.23529411764706
+/doc[7]/Row[2]/MinMax[1]/Max,text,12.156862745098
+/doc[8]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[8]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""1C""}"
+/doc[8]/Row[0]/PIDResponse[0]/PID,text,
+/doc[8]/Row[0]/PIDResponse[1]/Time,text,5251008049287591896
+/doc[8]/Row[0]/PIDResponse[2]/ValueMetric,text,6
+/doc[8]/Row[0]/PIDResponse[3]/ValueDescription,text,EOBD
+/doc[8]/Row[1]/Mean[0]/NumberOfSamples,text,0
+/doc[8]/Row[1]/Mean[1]/TotalSum,text,0
+/doc[8]/Row[2]/MinMax,text,
+/doc[9]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[9]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""1F""}"
+/doc[9]/Row[0]/PIDResponse[0]/PID,text,
+/doc[9]/Row[0]/PIDResponse[1]/Time,text,5251008049432129470
+/doc[9]/Row[0]/PIDResponse[2]/ValueMetric,text,98
+/doc[9]/Row[1]/Mean[0]/NumberOfSamples,text,1
+/doc[9]/Row[1]/Mean[1]/TotalSum,text,98
+/doc[9]/Row[2]/MinMax[0]/Min,text,98
+/doc[9]/Row[2]/MinMax[1]/Max,text,98
+/doc[10]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[10]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""21""}"
+/doc[10]/Row[0]/PIDResponse[0]/PID,text,
+/doc[10]/Row[0]/PIDResponse[1]/Time,text,5251008049288544252
+/doc[10]/Row[0]/PIDResponse[2]/ValueMetric,text,791
+/doc[10]/Row[1]/Mean[0]/NumberOfSamples,text,0
+/doc[10]/Row[1]/Mean[1]/TotalSum,text,0
+/doc[10]/Row[2]/MinMax,text,
+/doc[11]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[11]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""23""}"
+/doc[11]/Row[0]/PIDResponse[0]/PID,text,
+/doc[11]/Row[0]/PIDResponse[1]/Time,text,5251008049542964467
+/doc[11]/Row[0]/PIDResponse[2]/ValueMetric,text,50330
+/doc[11]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[11]/Row[1]/Mean[1]/TotalSum,text,921860
+/doc[11]/Row[2]/MinMax[0]/Min,text,49070
+/doc[11]/Row[2]/MinMax[1]/Max,text,63640
+/doc[12]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[12]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""2F""}"
+/doc[12]/Row[0]/PIDResponse[0]/PID,text,
+/doc[12]/Row[0]/PIDResponse[1]/Time,text,5251008049433099617
+/doc[12]/Row[0]/PIDResponse[2]/ValueMetric,text,16.8627450980392
+/doc[12]/Row[1]/Mean[0]/NumberOfSamples,text,1
+/doc[12]/Row[1]/Mean[1]/TotalSum,text,16.8627450980392
+/doc[12]/Row[2]/MinMax[0]/Min,text,16.8627450980392
+/doc[12]/Row[2]/MinMax[1]/Max,text,16.8627450980392
+/doc[13]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[13]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""30""}"
+/doc[13]/Row[0]/PIDResponse[0]/PID,text,
+/doc[13]/Row[0]/PIDResponse[1]/Time,text,5251008049289932351
+/doc[13]/Row[0]/PIDResponse[2]/ValueMetric,text,28
+/doc[13]/Row[1]/Mean[0]/NumberOfSamples,text,0
+/doc[13]/Row[1]/Mean[1]/TotalSum,text,0
+/doc[13]/Row[2]/MinMax,text,
+/doc[14]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[14]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""31""}"
+/doc[14]/Row[0]/PIDResponse[0]/PID,text,
+/doc[14]/Row[0]/PIDResponse[1]/Time,text,5251008049290469875
+/doc[14]/Row[0]/PIDResponse[2]/ValueMetric,text,2017
+/doc[14]/Row[1]/Mean[0]/NumberOfSamples,text,0
+/doc[14]/Row[1]/Mean[1]/TotalSum,text,0
+/doc[14]/Row[2]/MinMax,text,
+/doc[15]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[15]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""33""}"
+/doc[15]/Row[0]/PIDResponse[0]/PID,text,
+/doc[15]/Row[0]/PIDResponse[1]/Time,text,5251008049543373954
+/doc[15]/Row[0]/PIDResponse[2]/ValueMetric,text,104
+/doc[15]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[15]/Row[1]/Mean[1]/TotalSum,text,1872
+/doc[15]/Row[2]/MinMax[0]/Min,text,104
+/doc[15]/Row[2]/MinMax[1]/Max,text,104
+/doc[16]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[16]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""42""}"
+/doc[16]/Row[0]/PIDResponse[0]/PID,text,
+/doc[16]/Row[0]/PIDResponse[1]/Time,text,5251008049434056050
+/doc[16]/Row[0]/PIDResponse[2]/ValueMetric,text,13.863
+/doc[16]/Row[1]/Mean[0]/NumberOfSamples,text,1
+/doc[16]/Row[1]/Mean[1]/TotalSum,text,13.863
+/doc[16]/Row[2]/MinMax[0]/Min,text,13.863
+/doc[16]/Row[2]/MinMax[1]/Max,text,13.863
+/doc[17]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[17]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""45""}"
+/doc[17]/Row[0]/PIDResponse[0]/PID,text,
+/doc[17]/Row[0]/PIDResponse[1]/Time,text,5251008049543910237
+/doc[17]/Row[0]/PIDResponse[2]/ValueMetric,text,11.3725490196078
+/doc[17]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[17]/Row[1]/Mean[1]/TotalSum,text,205.098039215686
+/doc[17]/Row[2]/MinMax[0]/Min,text,9.41176470588235
+/doc[17]/Row[2]/MinMax[1]/Max,text,14.1176470588235
+/doc[18]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[18]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""46""}"
+/doc[18]/Row[0]/PIDResponse[0]/PID,text,
+/doc[18]/Row[0]/PIDResponse[1]/Time,text,5251008049517203515
+/doc[18]/Row[0]/PIDResponse[2]/ValueMetric,text,11
+/doc[18]/Row[1]/Mean[0]/NumberOfSamples,text,4
+/doc[18]/Row[1]/Mean[1]/TotalSum,text,44
+/doc[18]/Row[2]/MinMax[0]/Min,text,11
+/doc[18]/Row[2]/MinMax[1]/Max,text,11
+/doc[19]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[19]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""47""}"
+/doc[19]/Row[0]/PIDResponse[0]/PID,text,
+/doc[19]/Row[0]/PIDResponse[1]/Time,text,5251008049544328397
+/doc[19]/Row[0]/PIDResponse[2]/ValueMetric,text,10.5882352941176
+/doc[19]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[19]/Row[1]/Mean[1]/TotalSum,text,189.411764705882
+/doc[19]/Row[2]/MinMax[0]/Min,text,9.01960784313725
+/doc[19]/Row[2]/MinMax[1]/Max,text,13.3333333333333
+/doc[20]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[20]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""49""}"
+/doc[20]/Row[0]/PIDResponse[0]/PID,text,
+/doc[20]/Row[0]/PIDResponse[1]/Time,text,5251008049544860874
+/doc[20]/Row[0]/PIDResponse[2]/ValueMetric,text,0
+/doc[20]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[20]/Row[1]/Mean[1]/TotalSum,text,42.3529411764706
+/doc[20]/Row[2]/MinMax[0]/Min,text,0
+/doc[20]/Row[2]/MinMax[1]/Max,text,18.8235294117647
+/doc[21]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[21]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""4A""}"
+/doc[21]/Row[0]/PIDResponse[0]/PID,text,
+/doc[21]/Row[0]/PIDResponse[1]/Time,text,5251008049545353112
+/doc[21]/Row[0]/PIDResponse[2]/ValueMetric,text,0
+/doc[21]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[21]/Row[1]/Mean[1]/TotalSum,text,32.156862745098
+/doc[21]/Row[2]/MinMax[0]/Min,text,0
+/doc[21]/Row[2]/MinMax[1]/Max,text,16.078431372549
+/doc[22]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[22]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""4C""}"
+/doc[22]/Row[0]/PIDResponse[0]/PID,text,
+/doc[22]/Row[0]/PIDResponse[1]/Time,text,5251008049545838827
+/doc[22]/Row[0]/PIDResponse[2]/ValueMetric,text,10.9803921568627
+/doc[22]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[22]/Row[1]/Mean[1]/TotalSum,text,201.56862745098
+/doc[22]/Row[2]/MinMax[0]/Min,text,8.23529411764706
+/doc[22]/Row[2]/MinMax[1]/Max,text,15.2941176470588
+/doc[23]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[23]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""51""}"
+/doc[23]/Row[0]/PIDResponse[0]/PID,text,
+/doc[23]/Row[0]/PIDResponse[1]/Time,text,5251008049294787075
+/doc[23]/Row[0]/PIDResponse[2]/ValueMetric,text,4
+/doc[23]/Row[0]/PIDResponse[3]/ValueDescription,text,Diesel
+/doc[23]/Row[1]/Mean[0]/NumberOfSamples,text,0
+/doc[23]/Row[1]/Mean[1]/TotalSum,text,0
+/doc[23]/Row[2]/MinMax,text,
+/doc[24]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[24]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""59""}"
+/doc[24]/Row[0]/PIDResponse[0]/PID,text,
+/doc[24]/Row[0]/PIDResponse[1]/Time,text,5251008049546303081
+/doc[24]/Row[0]/PIDResponse[2]/ValueMetric,text,49940
+/doc[24]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[24]/Row[1]/Mean[1]/TotalSum,text,898710
+/doc[24]/Row[2]/MinMax[0]/Min,text,41820
+/doc[24]/Row[2]/MinMax[1]/Max,text,55760
+/doc[25]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[25]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""5A""}"
+/doc[25]/Row[0]/PIDResponse[0]/PID,text,
+/doc[25]/Row[0]/PIDResponse[1]/Time,text,5251008049546784441
+/doc[25]/Row[0]/PIDResponse[2]/ValueMetric,text,0
+/doc[25]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[25]/Row[1]/Mean[1]/TotalSum,text,36.4705882352941
+/doc[25]/Row[2]/MinMax[0]/Min,text,0
+/doc[25]/Row[2]/MinMax[1]/Max,text,10.5882352941176
+/doc[26]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[26]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""5C""}"
+/doc[26]/Row[0]/PIDResponse[0]/PID,text,
+/doc[26]/Row[0]/PIDResponse[1]/Time,text,5251008049437895836
+/doc[26]/Row[0]/PIDResponse[2]/ValueMetric,text,35
+/doc[26]/Row[1]/Mean[0]/NumberOfSamples,text,1
+/doc[26]/Row[1]/Mean[1]/TotalSum,text,35
+/doc[26]/Row[2]/MinMax[0]/Min,text,35
+/doc[26]/Row[2]/MinMax[1]/Max,text,35
+/doc[27]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[27]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""5D""}"
+/doc[27]/Row[0]/PIDResponse[0]/PID,text,
+/doc[27]/Row[0]/PIDResponse[1]/Time,text,5251008049547275558
+/doc[27]/Row[0]/PIDResponse[2]/ValueMetric,text,-1.3515625
+/doc[27]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[27]/Row[1]/Mean[1]/TotalSum,text,-22.890625
+/doc[27]/Row[2]/MinMax[0]/Min,text,-1.890625
+/doc[27]/Row[2]/MinMax[1]/Max,text,0.1640625
+/doc[28]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[28]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""66""}"
+/doc[28]/Row[0]/PIDResponse[0]/PID,text,
+/doc[28]/Row[0]/PIDResponse[1]/Time,text,5251008049547752780
+/doc[28]/Row[0]/PIDResponse[2]/ValueMetric,text,1
+/doc[28]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[28]/Row[1]/Mean[1]/TotalSum,text,18
+/doc[28]/Row[2]/MinMax[0]/Min,text,1
+/doc[28]/Row[2]/MinMax[1]/Max,text,1
+/doc[29]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[29]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""66.1""}"
+/doc[29]/Row[0]/PIDResponse[0]/PID,text,
+/doc[29]/Row[0]/PIDResponse[1]/Time,text,5251008049547752780
+/doc[29]/Row[0]/PIDResponse[2]/ValueMetric,text,16.59375
+/doc[29]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[29]/Row[1]/Mean[1]/TotalSum,text,251
+/doc[29]/Row[2]/MinMax[0]/Min,text,10
+/doc[29]/Row[2]/MinMax[1]/Max,text,26.40625
+/doc[30]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[30]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""67""}"
+/doc[30]/Row[0]/PIDResponse[0]/PID,text,
+/doc[30]/Row[0]/PIDResponse[1]/Time,text,5251008049297664532
+/doc[30]/Row[0]/PIDResponse[2]/ValueMetric,text,3
+/doc[30]/Row[1]/Mean[0]/NumberOfSamples,text,0
+/doc[30]/Row[1]/Mean[1]/TotalSum,text,0
+/doc[30]/Row[2]/MinMax,text,
+/doc[31]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[31]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""67.1""}"
+/doc[31]/Row[0]/PIDResponse[0]/PID,text,
+/doc[31]/Row[0]/PIDResponse[1]/Time,text,5251008049297664532
+/doc[31]/Row[0]/PIDResponse[2]/ValueMetric,text,34
+/doc[31]/Row[1]/Mean[0]/NumberOfSamples,text,0
+/doc[31]/Row[1]/Mean[1]/TotalSum,text,0
+/doc[31]/Row[2]/MinMax,text,
+/doc[32]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[32]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""67.2""}"
+/doc[32]/Row[0]/PIDResponse[0]/PID,text,
+/doc[32]/Row[0]/PIDResponse[1]/Time,text,5251008049297664532
+/doc[32]/Row[0]/PIDResponse[2]/ValueMetric,text,135
+/doc[32]/Row[1]/Mean[0]/NumberOfSamples,text,0
+/doc[32]/Row[1]/Mean[1]/TotalSum,text,0
+/doc[32]/Row[2]/MinMax,text,
+/doc[33]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[33]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""68""}"
+/doc[33]/Row[0]/PIDResponse[0]/PID,text,
+/doc[33]/Row[0]/PIDResponse[1]/Time,text,5251008049439277645
+/doc[33]/Row[0]/PIDResponse[2]/ValueMetric,text,6
+/doc[33]/Row[1]/Mean[0]/NumberOfSamples,text,1
+/doc[33]/Row[1]/Mean[1]/TotalSum,text,6
+/doc[33]/Row[2]/MinMax[0]/Min,text,6
+/doc[33]/Row[2]/MinMax[1]/Max,text,6
+/doc[34]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[34]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""68.2""}"
+/doc[34]/Row[0]/PIDResponse[0]/PID,text,
+/doc[34]/Row[0]/PIDResponse[1]/Time,text,5251008049439277645
+/doc[34]/Row[0]/PIDResponse[2]/ValueMetric,text,11
+/doc[34]/Row[1]/Mean[0]/NumberOfSamples,text,1
+/doc[34]/Row[1]/Mean[1]/TotalSum,text,11
+/doc[34]/Row[2]/MinMax[0]/Min,text,11
+/doc[34]/Row[2]/MinMax[1]/Max,text,11
+/doc[35]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[35]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""68.3""}"
+/doc[35]/Row[0]/PIDResponse[0]/PID,text,
+/doc[35]/Row[0]/PIDResponse[1]/Time,text,5251008049439277645
+/doc[35]/Row[0]/PIDResponse[2]/ValueMetric,text,19
+/doc[35]/Row[1]/Mean[0]/NumberOfSamples,text,1
+/doc[35]/Row[1]/Mean[1]/TotalSum,text,19
+/doc[35]/Row[2]/MinMax[0]/Min,text,19
+/doc[35]/Row[2]/MinMax[1]/Max,text,19
+/doc[36]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[36]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""69""}"
+/doc[36]/Row[0]/PIDResponse[0]/PID,text,
+/doc[36]/Row[0]/PIDResponse[1]/Time,text,5251008049548167775
+/doc[36]/Row[0]/PIDResponse[2]/ValueMetric,text,63
+/doc[36]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[36]/Row[1]/Mean[1]/TotalSum,text,1134
+/doc[36]/Row[2]/MinMax[0]/Min,text,63
+/doc[36]/Row[2]/MinMax[1]/Max,text,63
+/doc[37]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[37]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""69.1""}"
+/doc[37]/Row[0]/PIDResponse[0]/PID,text,
+/doc[37]/Row[0]/PIDResponse[1]/Time,text,5251008049548167775
+/doc[37]/Row[0]/PIDResponse[2]/ValueMetric,text,0
+/doc[37]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[37]/Row[1]/Mean[1]/TotalSum,text,0
+/doc[37]/Row[2]/MinMax[0]/Min,text,0
+/doc[37]/Row[2]/MinMax[1]/Max,text,0
+/doc[38]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[38]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""69.2""}"
+/doc[38]/Row[0]/PIDResponse[0]/PID,text,
+/doc[38]/Row[0]/PIDResponse[1]/Time,text,5251008049548167775
+/doc[38]/Row[0]/PIDResponse[2]/ValueMetric,text,100
+/doc[38]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[38]/Row[1]/Mean[1]/TotalSum,text,1800
+/doc[38]/Row[2]/MinMax[0]/Min,text,100
+/doc[38]/Row[2]/MinMax[1]/Max,text,100
+/doc[39]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[39]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""69.3""}"
+/doc[39]/Row[0]/PIDResponse[0]/PID,text,
+/doc[39]/Row[0]/PIDResponse[1]/Time,text,5251008049548167775
+/doc[39]/Row[0]/PIDResponse[2]/ValueMetric,text,99.21875
+/doc[39]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[39]/Row[1]/Mean[1]/TotalSum,text,1785.9375
+/doc[39]/Row[2]/MinMax[0]/Min,text,99.21875
+/doc[39]/Row[2]/MinMax[1]/Max,text,99.21875
+/doc[40]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[40]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""69.4""}"
+/doc[40]/Row[0]/PIDResponse[0]/PID,text,
+/doc[40]/Row[0]/PIDResponse[1]/Time,text,5251008049548167775
+/doc[40]/Row[0]/PIDResponse[2]/ValueMetric,text,0
+/doc[40]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[40]/Row[1]/Mean[1]/TotalSum,text,0
+/doc[40]/Row[2]/MinMax[0]/Min,text,0
+/doc[40]/Row[2]/MinMax[1]/Max,text,0
+/doc[41]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[41]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""69.5""}"
+/doc[41]/Row[0]/PIDResponse[0]/PID,text,
+/doc[41]/Row[0]/PIDResponse[1]/Time,text,5251008049548167775
+/doc[41]/Row[0]/PIDResponse[2]/ValueMetric,text,100
+/doc[41]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[41]/Row[1]/Mean[1]/TotalSum,text,1800
+/doc[41]/Row[2]/MinMax[0]/Min,text,100
+/doc[41]/Row[2]/MinMax[1]/Max,text,100
+/doc[42]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[42]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""69.6""}"
+/doc[42]/Row[0]/PIDResponse[0]/PID,text,
+/doc[42]/Row[0]/PIDResponse[1]/Time,text,5251008049548167775
+/doc[42]/Row[0]/PIDResponse[2]/ValueMetric,text,99.21875
+/doc[42]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[42]/Row[1]/Mean[1]/TotalSum,text,1785.9375
+/doc[42]/Row[2]/MinMax[0]/Min,text,99.21875
+/doc[42]/Row[2]/MinMax[1]/Max,text,99.21875
+/doc[43]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[43]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""6C""}"
+/doc[43]/Row[0]/PIDResponse[0]/PID,text,
+/doc[43]/Row[0]/PIDResponse[1]/Time,text,5251008049548711178
+/doc[43]/Row[0]/PIDResponse[2]/ValueMetric,text,3
+/doc[43]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[43]/Row[1]/Mean[1]/TotalSum,text,54
+/doc[43]/Row[2]/MinMax[0]/Min,text,3
+/doc[43]/Row[2]/MinMax[1]/Max,text,3
+/doc[44]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[44]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""6C.1""}"
+/doc[44]/Row[0]/PIDResponse[0]/PID,text,
+/doc[44]/Row[0]/PIDResponse[1]/Time,text,5251008049548711178
+/doc[44]/Row[0]/PIDResponse[2]/ValueMetric,text,11.3725490196078
+/doc[44]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[44]/Row[1]/Mean[1]/TotalSum,text,225.490196078431
+/doc[44]/Row[2]/MinMax[0]/Min,text,5.49019607843137
+/doc[44]/Row[2]/MinMax[1]/Max,text,46.2745098039216
+/doc[45]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[45]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""6C.2""}"
+/doc[45]/Row[0]/PIDResponse[0]/PID,text,
+/doc[45]/Row[0]/PIDResponse[1]/Time,text,5251008049548711178
+/doc[45]/Row[0]/PIDResponse[2]/ValueMetric,text,11.7647058823529
+/doc[45]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[45]/Row[1]/Mean[1]/TotalSum,text,209.803921568627
+/doc[45]/Row[2]/MinMax[0]/Min,text,5.88235294117647
+/doc[45]/Row[2]/MinMax[1]/Max,text,25.0980392156863
+/doc[46]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[46]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""6D""}"
+/doc[46]/Row[0]/PIDResponse[0]/PID,text,
+/doc[46]/Row[0]/PIDResponse[1]/Time,text,5251008049549133219
+/doc[46]/Row[0]/PIDResponse[2]/ValueMetric,text,7
+/doc[46]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[46]/Row[1]/Mean[1]/TotalSum,text,126
+/doc[46]/Row[2]/MinMax[0]/Min,text,7
+/doc[46]/Row[2]/MinMax[1]/Max,text,7
+/doc[47]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[47]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""6D.1""}"
+/doc[47]/Row[0]/PIDResponse[0]/PID,text,
+/doc[47]/Row[0]/PIDResponse[1]/Time,text,5251008049549133219
+/doc[47]/Row[0]/PIDResponse[2]/ValueMetric,text,50080
+/doc[47]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[47]/Row[1]/Mean[1]/TotalSum,text,897520
+/doc[47]/Row[2]/MinMax[0]/Min,text,40000
+/doc[47]/Row[2]/MinMax[1]/Max,text,56570
+/doc[48]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[48]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""6D.2""}"
+/doc[48]/Row[0]/PIDResponse[0]/PID,text,
+/doc[48]/Row[0]/PIDResponse[1]/Time,text,5251008049549133219
+/doc[48]/Row[0]/PIDResponse[2]/ValueMetric,text,50040
+/doc[48]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[48]/Row[1]/Mean[1]/TotalSum,text,893840
+/doc[48]/Row[2]/MinMax[0]/Min,text,40880
+/doc[48]/Row[2]/MinMax[1]/Max,text,56590
+/doc[49]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[49]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""6D.3""}"
+/doc[49]/Row[0]/PIDResponse[0]/PID,text,
+/doc[49]/Row[0]/PIDResponse[1]/Time,text,5251008049549133219
+/doc[49]/Row[0]/PIDResponse[2]/ValueMetric,text,18
+/doc[49]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[49]/Row[1]/Mean[1]/TotalSum,text,324
+/doc[49]/Row[2]/MinMax[0]/Min,text,18
+/doc[49]/Row[2]/MinMax[1]/Max,text,18
+/doc[50]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[50]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""6F""}"
+/doc[50]/Row[0]/PIDResponse[0]/PID,text,
+/doc[50]/Row[0]/PIDResponse[1]/Time,text,5251008049549663675
+/doc[50]/Row[0]/PIDResponse[2]/ValueMetric,text,12
+/doc[50]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[50]/Row[1]/Mean[1]/TotalSum,text,216
+/doc[50]/Row[2]/MinMax[0]/Min,text,12
+/doc[50]/Row[2]/MinMax[1]/Max,text,12
+/doc[51]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[51]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""6F.1""}"
+/doc[51]/Row[0]/PIDResponse[0]/PID,text,
+/doc[51]/Row[0]/PIDResponse[1]/Time,text,5251008049549663675
+/doc[51]/Row[0]/PIDResponse[2]/ValueMetric,text,104
+/doc[51]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[51]/Row[1]/Mean[1]/TotalSum,text,1872
+/doc[51]/Row[2]/MinMax[0]/Min,text,104
+/doc[51]/Row[2]/MinMax[1]/Max,text,104
+/doc[52]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[52]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""6F.2""}"
+/doc[52]/Row[0]/PIDResponse[0]/PID,text,
+/doc[52]/Row[0]/PIDResponse[1]/Time,text,5251008049549663675
+/doc[52]/Row[0]/PIDResponse[2]/ValueMetric,text,104
+/doc[52]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[52]/Row[1]/Mean[1]/TotalSum,text,1872
+/doc[52]/Row[2]/MinMax[0]/Min,text,104
+/doc[52]/Row[2]/MinMax[1]/Max,text,104
+/doc[53]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[53]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""70""}"
+/doc[53]/Row[0]/PIDResponse[0]/PID,text,
+/doc[53]/Row[0]/PIDResponse[1]/Time,text,5251008049550312863
+/doc[53]/Row[0]/PIDResponse[2]/ValueMetric,text,7
+/doc[53]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[53]/Row[1]/Mean[1]/TotalSum,text,126
+/doc[53]/Row[2]/MinMax[0]/Min,text,7
+/doc[53]/Row[2]/MinMax[1]/Max,text,7
+/doc[54]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[54]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""70.1""}"
+/doc[54]/Row[0]/PIDResponse[0]/PID,text,
+/doc[54]/Row[0]/PIDResponse[1]/Time,text,5251008049550312863
+/doc[54]/Row[0]/PIDResponse[2]/ValueMetric,text,92.28125
+/doc[54]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[54]/Row[1]/Mean[1]/TotalSum,text,1784.875
+/doc[54]/Row[2]/MinMax[0]/Min,text,92.28125
+/doc[54]/Row[2]/MinMax[1]/Max,text,123.59375
+/doc[55]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[55]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""70.2""}"
+/doc[55]/Row[0]/PIDResponse[0]/PID,text,
+/doc[55]/Row[0]/PIDResponse[1]/Time,text,5251008049550312863
+/doc[55]/Row[0]/PIDResponse[2]/ValueMetric,text,91.8125
+/doc[55]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[55]/Row[1]/Mean[1]/TotalSum,text,1635.8125
+/doc[55]/Row[2]/MinMax[0]/Min,text,72.8125
+/doc[55]/Row[2]/MinMax[1]/Max,text,104.84375
+/doc[56]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[56]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""70.5""}"
+/doc[56]/Row[0]/PIDResponse[0]/PID,text,
+/doc[56]/Row[0]/PIDResponse[1]/Time,text,5251008049550312863
+/doc[56]/Row[0]/PIDResponse[2]/ValueMetric,text,1
+/doc[56]/Row[0]/PIDResponse[3]/ValueDescription,text,Boost A Control Open Loop (no fault present)
+/doc[56]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[56]/Row[1]/Mean[1]/TotalSum,text,18
+/doc[56]/Row[2]/MinMax[0]/Min,text,1
+/doc[56]/Row[2]/MinMax[1]/Max,text,1
+/doc[57]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[57]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""72""}"
+/doc[57]/Row[0]/PIDResponse[0]/PID,text,
+/doc[57]/Row[0]/PIDResponse[1]/Time,text,5251008049550784126
+/doc[57]/Row[0]/PIDResponse[2]/ValueMetric,text,3
+/doc[57]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[57]/Row[1]/Mean[1]/TotalSum,text,54
+/doc[57]/Row[2]/MinMax[0]/Min,text,3
+/doc[57]/Row[2]/MinMax[1]/Max,text,3
+/doc[58]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[58]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""72.1""}"
+/doc[58]/Row[0]/PIDResponse[0]/PID,text,
+/doc[58]/Row[0]/PIDResponse[1]/Time,text,5251008049550784126
+/doc[58]/Row[0]/PIDResponse[2]/ValueMetric,text,0
+/doc[58]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[58]/Row[1]/Mean[1]/TotalSum,text,0
+/doc[58]/Row[2]/MinMax[0]/Min,text,0
+/doc[58]/Row[2]/MinMax[1]/Max,text,0
+/doc[59]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[59]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""72.2""}"
+/doc[59]/Row[0]/PIDResponse[0]/PID,text,
+/doc[59]/Row[0]/PIDResponse[1]/Time,text,5251008049550784126
+/doc[59]/Row[0]/PIDResponse[2]/ValueMetric,text,17.2549019607843
+/doc[59]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[59]/Row[1]/Mean[1]/TotalSum,text,310.588235294118
+/doc[59]/Row[2]/MinMax[0]/Min,text,17.2549019607843
+/doc[59]/Row[2]/MinMax[1]/Max,text,17.2549019607843
+/doc[60]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[60]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""73""}"
+/doc[60]/Row[0]/PIDResponse[0]/PID,text,
+/doc[60]/Row[0]/PIDResponse[1]/Time,text,5251008049551252735
+/doc[60]/Row[0]/PIDResponse[2]/ValueMetric,text,1
+/doc[60]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[60]/Row[1]/Mean[1]/TotalSum,text,18
+/doc[60]/Row[2]/MinMax[0]/Min,text,1
+/doc[60]/Row[2]/MinMax[1]/Max,text,1
+/doc[61]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[61]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""73.1""}"
+/doc[61]/Row[0]/PIDResponse[0]/PID,text,
+/doc[61]/Row[0]/PIDResponse[1]/Time,text,5251008049551252735
+/doc[61]/Row[0]/PIDResponse[2]/ValueMetric,text,122.77
+/doc[61]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[61]/Row[1]/Mean[1]/TotalSum,text,2248.3
+/doc[61]/Row[2]/MinMax[0]/Min,text,121.23
+/doc[61]/Row[2]/MinMax[1]/Max,text,132.77
+/doc[62]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[62]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""77""}"
+/doc[62]/Row[0]/PIDResponse[0]/PID,text,
+/doc[62]/Row[0]/PIDResponse[1]/Time,text,5251008049443170287
+/doc[62]/Row[0]/PIDResponse[2]/ValueMetric,text,3
+/doc[62]/Row[1]/Mean[0]/NumberOfSamples,text,1
+/doc[62]/Row[1]/Mean[1]/TotalSum,text,3
+/doc[62]/Row[2]/MinMax[0]/Min,text,3
+/doc[62]/Row[2]/MinMax[1]/Max,text,3
+/doc[63]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[63]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""77.1""}"
+/doc[63]/Row[0]/PIDResponse[0]/PID,text,
+/doc[63]/Row[0]/PIDResponse[1]/Time,text,5251008049443170287
+/doc[63]/Row[0]/PIDResponse[2]/ValueMetric,text,-40
+/doc[63]/Row[1]/Mean[0]/NumberOfSamples,text,1
+/doc[63]/Row[1]/Mean[1]/TotalSum,text,-40
+/doc[63]/Row[2]/MinMax[0]/Min,text,-40
+/doc[63]/Row[2]/MinMax[1]/Max,text,-40
+/doc[64]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[64]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""77.2""}"
+/doc[64]/Row[0]/PIDResponse[0]/PID,text,
+/doc[64]/Row[0]/PIDResponse[1]/Time,text,5251008049443170287
+/doc[64]/Row[0]/PIDResponse[2]/ValueMetric,text,12
+/doc[64]/Row[1]/Mean[0]/NumberOfSamples,text,1
+/doc[64]/Row[1]/Mean[1]/TotalSum,text,12
+/doc[64]/Row[2]/MinMax[0]/Min,text,12
+/doc[64]/Row[2]/MinMax[1]/Max,text,12
+/doc[65]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[65]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""78""}"
+/doc[65]/Row[0]/PIDResponse[0]/PID,text,
+/doc[65]/Row[0]/PIDResponse[1]/Time,text,5251008049443755689
+/doc[65]/Row[0]/PIDResponse[2]/ValueMetric,text,15
+/doc[65]/Row[1]/Mean[0]/NumberOfSamples,text,1
+/doc[65]/Row[1]/Mean[1]/TotalSum,text,15
+/doc[65]/Row[2]/MinMax[0]/Min,text,15
+/doc[65]/Row[2]/MinMax[1]/Max,text,15
+/doc[66]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[66]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""78.1""}"
+/doc[66]/Row[0]/PIDResponse[0]/PID,text,
+/doc[66]/Row[0]/PIDResponse[1]/Time,text,5251008049443755689
+/doc[66]/Row[0]/PIDResponse[2]/ValueMetric,text,123.5
+/doc[66]/Row[1]/Mean[0]/NumberOfSamples,text,1
+/doc[66]/Row[1]/Mean[1]/TotalSum,text,123.5
+/doc[66]/Row[2]/MinMax[0]/Min,text,123.5
+/doc[66]/Row[2]/MinMax[1]/Max,text,123.5
+/doc[67]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[67]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""78.2""}"
+/doc[67]/Row[0]/PIDResponse[0]/PID,text,
+/doc[67]/Row[0]/PIDResponse[1]/Time,text,5251008049443755689
+/doc[67]/Row[0]/PIDResponse[2]/ValueMetric,text,85.2
+/doc[67]/Row[1]/Mean[0]/NumberOfSamples,text,1
+/doc[67]/Row[1]/Mean[1]/TotalSum,text,85.2
+/doc[67]/Row[2]/MinMax[0]/Min,text,85.2
+/doc[67]/Row[2]/MinMax[1]/Max,text,85.2
+/doc[68]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[68]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""78.3""}"
+/doc[68]/Row[0]/PIDResponse[0]/PID,text,
+/doc[68]/Row[0]/PIDResponse[1]/Time,text,5251008049443755689
+/doc[68]/Row[0]/PIDResponse[2]/ValueMetric,text,83.1
+/doc[68]/Row[1]/Mean[0]/NumberOfSamples,text,1
+/doc[68]/Row[1]/Mean[1]/TotalSum,text,83.1
+/doc[68]/Row[2]/MinMax[0]/Min,text,83.1
+/doc[68]/Row[2]/MinMax[1]/Max,text,83.1
+/doc[69]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[69]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""78.4""}"
+/doc[69]/Row[0]/PIDResponse[0]/PID,text,
+/doc[69]/Row[0]/PIDResponse[1]/Time,text,5251008049443755689
+/doc[69]/Row[0]/PIDResponse[2]/ValueMetric,text,-40
+/doc[69]/Row[1]/Mean[0]/NumberOfSamples,text,1
+/doc[69]/Row[1]/Mean[1]/TotalSum,text,-40
+/doc[69]/Row[2]/MinMax[0]/Min,text,-40
+/doc[69]/Row[2]/MinMax[1]/Max,text,-40
+/doc[70]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[70]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""7A""}"
+/doc[70]/Row[0]/PIDResponse[0]/PID,text,
+/doc[70]/Row[0]/PIDResponse[1]/Time,text,5251008049551689597
+/doc[70]/Row[0]/PIDResponse[2]/ValueMetric,text,1
+/doc[70]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[70]/Row[1]/Mean[1]/TotalSum,text,18
+/doc[70]/Row[2]/MinMax[0]/Min,text,1
+/doc[70]/Row[2]/MinMax[1]/Max,text,1
+/doc[71]/Row,attributes,"{""type"": ""PIDDataGridRow""}"
+/doc[71]/Row[0]/PIDResponse[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""7A.1""}"
+/doc[71]/Row[0]/PIDResponse[0]/PID,text,
+/doc[71]/Row[0]/PIDResponse[1]/Time,text,5251008049551689597
+/doc[71]/Row[0]/PIDResponse[2]/ValueMetric,text,6.31
+/doc[71]/Row[1]/Mean[0]/NumberOfSamples,text,18
+/doc[71]/Row[1]/Mean[1]/TotalSum,text,117.59
+/doc[71]/Row[2]/MinMax[0]/Min,text,5.75
+/doc[71]/Row[2]/MinMax[1]/Max,text,10.33

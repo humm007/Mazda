@@ -1,0 +1,194 @@
+[
+  {
+    "copy": "Raw_Data/FORScan/Ignition_ON_Engine_OFF__01_All_Module_DTCs.txt",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "8da7842d385da93a49a916d0a6990faf6527ed8e280f20edbf29766c1daad3f2"
+  },
+  {
+    "copy": "Raw_Data/FORScan/Ignition_ON_Engine_OFF__02_PCM_Baseline.csv",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "eecf44dadad192a890a7f8618d2123fbdb1d4ed736e0b0fbfdab3c863b721b09"
+  },
+  {
+    "copy": "Raw_Data/FORScan/Ignition_ON_Engine_OFF__02_PCM_Baseline.fsl",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "1d18899b24163cf93cc1416130648bc93534c5073cde2788c6b6767d38af5029"
+  },
+  {
+    "copy": "Raw_Data/FORScan/Ignition_ON_Engine_OFF__03_PCM_All_Read_PIDs.csv",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "9cec69080df1a165524d1bbf869637af4f1fbab81d43ee354577fd09eaab402c"
+  },
+  {
+    "copy": "Raw_Data/FORScan/Ignition_ON_Engine_OFF__03_PCM_All_Read_PIDs.fsl",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "5b66ba0388ccf57914d23a927ee085b21687bcccb16809029447df5712a17c6b"
+  },
+  {
+    "copy": "Raw_Data/FORScan/Ignition_ON_Engine_OFF__04_SSU_Clutch_Test.csv",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "f9564769b8f01429541d3d67595a72081eb927f4c5f305bb081114b2dfcbbc6b"
+  },
+  {
+    "copy": "Raw_Data/FORScan/Ignition_ON_Engine_OFF__04_SSU_Clutch_Test.fsl",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "47ceae7da2b8f43634ba63153327e8e709fc067db84ce63e108877c16c0e83da"
+  },
+  {
+    "copy": "Raw_Data/FORScan/Mixed_Engine_OFF_Start_Cold_Idle_Manoeuvre__05_PCM.csv",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "d32d3bf6bf216eed98ba9484f4f57ff0ee99494d625d9c61f8757861d40e960d"
+  },
+  {
+    "copy": "Raw_Data/FORScan/Mixed_Engine_OFF_Start_Cold_Idle_Manoeuvre__05_PCM.fsl",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "ba57ab3338a4a4738cf92aeca372f0b00a7db4afe5ba4cbeb2bcdb6d1a754db7"
+  },
+  {
+    "copy": "Raw_Data/FORScan/Configuration__PCM_All_PIDs.PCM",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "d958b1f0308547e981a3416bea3440b48616c1b43d035588b71ad91e8bac5700"
+  },
+  {
+    "copy": "Raw_Data/FORScan/Configuration__SSU_PIDs.SSU",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "89a75ba0d27b9a1988181eeba14dcb52ca069c67a766a2d78ac2ed98a589cf77"
+  },
+  {
+    "copy": "Raw_Data/OBDwiz/Ignition_ON_Engine_OFF__Diagnostic_Report.drt",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "1cc584f4fce92418056eabfb8facb3eece29d8f38725a7eee9a45d806aa1736b"
+  },
+  {
+    "copy": "Raw_Data/OBDwiz/Ignition_ON_Engine_OFF__Trouble_Codes.dtc",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "9c69fe19d0b27e15e919c4897dae624b3032ce4329aa6fe1feecdaa00fa08c1e"
+  },
+  {
+    "copy": "Raw_Data/OBDwiz/Historical_Freeze_Frame__Saved_Engine_OFF.dff",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "1476cf8cedf77d0740dd15993403b26ad4678774fc547d546e2c3960ca2408b9"
+  },
+  {
+    "copy": "Raw_Data/OBDwiz/Ignition_ON_Engine_OFF__Data_Grid.dgf",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "bf33d15fbac33573f2590a36c1680cab0d8665f0f1f6348b4ec6386c04b836de"
+  },
+  {
+    "copy": "Raw_Data/OBDwiz/Ignition_ON_Engine_OFF__Emissions_Readiness.erd",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "c24cee486e22522dcbe3e6cab9df008f28c95058d110481d785de8e14e32042f"
+  },
+  {
+    "copy": "Raw_Data/OBDwiz/Vehicle_Identification__Calibration_and_CVN.s09",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "a06971d95c6a20e9a40ca5fe0f9e7591a55d344421dce7037d8e8233465f9496"
+  },
+  {
+    "copy": "Raw_Data/OBDwiz/Engine_Running_Session__Trouble_Codes.dtc",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "5636c31136b44686e9ec719232a781926124ae00584930c81302a7b3e490284c"
+  },
+  {
+    "copy": "Raw_Data/OBDwiz/Historical_Freeze_Frame__Saved_Running_Session.dff",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "b8e835ab3c314c562c56455ff44130c772b535dbd0cb87977f332a3c70324b3e"
+  },
+  {
+    "copy": "Raw_Data/OBDwiz/Engine_ON_Cold_Running__Data_Grid.dgf",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "13170ef096bb5d39a9bbd1938f934f354ad7ad5ad1f95131e6ac5f633abee0e9"
+  },
+  {
+    "copy": "Raw_Data/OBDwiz/Engine_ON_Cold_Running__CSVLog_20261207_011927.csv",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "a96915b752622fbe04f65a68be7cde25eab68cda88f7a61f1b0c0f281ec23c22"
+  },
+  {
+    "copy": "Raw_Data/OBDwiz/Engine_ON_Cold_Running__CSVLog_20261207_011956.csv",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "248e7e321f6459b0f9b9dbfe98064e0f67a7dbf95d94468905de6c92b336a3d8"
+  },
+  {
+    "copy": "Raw_Data/OBDwiz/Configuration__Logging Configuration.logcfg",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "a52a68ed3e1947b5d2748a9e49c638ca9b8fb5faac845148649b486d43a9eeac"
+  },
+  {
+    "copy": "Raw_Data/OBDwiz/Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "2197c8a9275887817d847e4a597a659b99cf4f0f5622e47c65b1e85de58ff3d7"
+  },
+  {
+    "copy": "Raw_Data/OBDwiz/Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "8fedf60a339c7801e044906c8f1aadb84f7124f78746e38e26b9425038fd7617"
+  },
+  {
+    "copy": "Raw_Data/OBDwiz/Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "04b3730e0b56d102cf2a617c8c955086dca7b59d44857352f34bb51ba745afa1"
+  },
+  {
+    "copy": "Raw_Data/OBDwiz/Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "9a7fa510bd5cb0ab5d930ee25a22d4851fe61a4b6058e1db7e1d99d6a5d39e67"
+  },
+  {
+    "copy": "Raw_Data/OBDwiz/Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "9656bc1a080c349a981600df5ec3af70652dbe6f6f68ed5e34341795b6e5b19f"
+  },
+  {
+    "copy": "Raw_Data/FORScan/Automatic_Save_Copy__Configuration__PCM_All_PIDs.PCM",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "d958b1f0308547e981a3416bea3440b48616c1b43d035588b71ad91e8bac5700"
+  },
+  {
+    "copy": "Raw_Data/FORScan/Automatic_Save_Copy__Configuration__SSU_PIDs.SSU",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "89a75ba0d27b9a1988181eeba14dcb52ca069c67a766a2d78ac2ed98a589cf77"
+  },
+  {
+    "copy": "Raw_Data/FORScan/Automatic_Save_Copy__Mixed_Engine_OFF_Start_Cold_Idle_Manoeuvre__05_PCM.fsl",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "ba57ab3338a4a4738cf92aeca372f0b00a7db4afe5ba4cbeb2bcdb6d1a754db7"
+  },
+  {
+    "copy": "Raw_Data/FORScan/Automatic_Save_Copy__Ignition_ON_Engine_OFF__04_SSU_Clutch_Test.fsl",
+    "copy_matches_original_capture": true,
+    "source_still_matches_original_capture": true,
+    "sha256": "47ceae7da2b8f43634ba63153327e8e709fc067db84ce63e108877c16c0e83da"
+  }
+]

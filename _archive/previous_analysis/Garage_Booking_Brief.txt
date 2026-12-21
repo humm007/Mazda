@@ -1,0 +1,14 @@
+Garage booking brief - Mazda CK66 JYB, 2.2 SKYACTIV-D manual
+Prepared from recordings on 6-7 December 2026. Owner authorisation for repairs is still required.
+
+Reported symptoms: flashing DPF warning; engine/DSC/SCBS/TPMS warnings and disabled cruise/gear indication, reported association with deceleration and gear/clutch changes. Owner reports diesel-smelling/thin oil and a cold level between MAX and X. Please verify these observations.
+
+Recorded faults: FORScan PCM P2458:00-2F PRESENT; P0101:00-68 historical/not present at scan but confirmed/stored in generic OBD. SSU P0830:23-08 clutch switch A historical. Parking module B1B36:14-0A right-front outer sensor circuit PRESENT. See full original report for remaining historical ABS/FSC/communication codes.
+
+Cold recordings: FORScan DPF differential pressure about 6.2 kPa median selected idle, peak 14.9 kPa near 1,914 rpm; later OBDwiz about 6.47 kPa median, max 9.88 at up to 1,367.75 rpm. Same ECU sensor, not independent gauge verification. Engine-off OBD differential about -0.1 kPa. REG_DIS 826.7 km; PM_ACC 8.87-8.94 g/L, PM_GEN 22.90-22.92 g/L. OIL_DIL zero is a PCM estimate and not proof of clean oil. Live coolant never reached normal warm operating temperature (max 41 C in OBDwiz).
+
+Please quote diagnosis + suitable oil/filter service, with DPF cleaning conditional on actual verified restriction and substrate condition. Check pressure pipes/ports/sensor and independent pressure measurement before condemning DPF. Diagnose P0101/intake/MAF/EGR/shutter with valid OEM channels; generic MAF/MAP scaling differs across software. Check both clutch-related inputs, adjustment and harness for intermittent faults. Six press/release transitions worked in the SSU log.
+
+Please preserve codes/freeze frames before resets. Avoid blind forced regeneration or DPF/oil counter resets. Confirm safe oil/pressure/loading conditions first. Provide before/after comparable pressures, actual repairs, correct post-service resets, complete module rescan and safe warm verification. Advise collection/recovery because lamp is flashing.
+
+Full raw evidence, SHA-256 manifest and report are in the attached diagnostic folder. No source/raw data was edited during analysis.

@@ -1,0 +1,339 @@
+===OBD2_PCM DTC P0101-C===
+Code: P0101 - MAF circuit range/performance problem
+
+Status (-43):
+ - Confirmed - malfunction is confirmed 
+
+Module: On Board Diagnostic II (PCM)
+
+Diagnostic Trouble Code details
+
+MAF circuit range/performance problem
+
+This DTC may be caused by :
+
+open or short circuit
+
+Incorrect or low voltage from VPWR.
+
+Sensor
+
+Improper connection
+
+Intake system leaks
+
+Broken or leak in inlet duct from MAF sensor.
+
+Loose clamps on inlet duct.
+
+sensor open circuit
+
+Faulty or damaged PCM.
+
+Signal shorted to ground or signal return.
+
+Open ground between sensor and PCM.
+
+===END OBD2_PCM DTC P0101-C===
+
+===PCM DTC P0101:00-68===
+Code: P0101 - Mass or Volume Air Flow Sensor "A" Circuit Range/Performance
+
+Status (-68):
+ - Previously Set DTC - Not Present at Time of Request
+ - Malfunction Indicator Lamp is Off for this DTC
+ - Test not complete
+
+Module: Powertrain Control Module
+
+ Freeze Frame  #1:
+-DTC: ---  - DTC That Caused Required Snapshot Data Storage
+-LOAD: 0.39 % - Calculated Load Value
+-ECT: 85 °C - Engine coolant temperature
+-RPM: 1069 1/min - Engine Revolutions Per Minute
+-VSS: 63.0 km/h - Vehicle Speed
+-IAT: 15 °C - Intake Air Temperature
+-MAF: 5.08 g/s - Mass Air Flow
+-TP: 81.57 % - Throttle Position
+-ISV_POS: 81.57 % - Intake Shatter Valve Position
+-RUNTM: 4194 s - Time Since Engine Start
+-FRP: 38710.0 kPa - Fuel Rail Pressure
+-FLI: 23.53 % - Fuel Level
+-WARM_UPS: 14   - Number Of Warm-ups Since DTCs Cleared
+-CLR_DIST: 1108.0 km - Distance since diagnostic trouble codes cleared
+-BARO: 101.0 kPa - Barometric pressure
+-VPWR: 13.85 V - Control Module Voltage
+-TP_REL: 82.35 % - Relative Throttle Position
+-AAT: 15 °C - Ambient Air Temperature
+-IAT: 15 °C - Intake Air Temperature
+-APP_D: 0.00 % - Accelerator Pedal Position D
+-APP_E: 0.00 % - Accelerator Pedal Position E
+-TAC_PCT: 82.35 % - Commanded Throttle Actuator Control
+-ISV_DSD: 82.35 % - Intake Shatter Valve Control Desired
+-FUEL_TYPE: DSL  - Type of fuel currently being utilized by the vehicle
+-FRP_ABS: 38710.0 kPa - Fuel Rail Pressure (Absolute)
+-APP_REL: 0.00 % - Accelerator Pedal Position Relative
+-EOT: 89 °C - Engine Oil Temperature
+-ECT2_SUP: Yes  - Engine Coolant Temperature Sensor 1 supported
+-ECT1_SUP: Yes  - Engine Coolant Temperature Sensor 1 supported
+-ECT2: 135 °C - Engine Coolant Temperature 2 - Voltage
+-ECT1: 85 °C - Engine Coolant Temperature Sensor 1
+===END PCM DTC P0101:00-68===
+
+===PCM DTC P2458:00-2F===
+Code: P2458 - Particulate Filter Regeneration Duration Bank 1
+
+Status (-2F):
+ - DTC Present at Time of Request
+ - Malfunction Indicator Lamp is Off for this DTC
+
+Module: Powertrain Control Module
+
+ Freeze Frame  #1:
+-DTC: ---  - DTC That Caused Required Snapshot Data Storage
+-LOAD: 36.86 % - Calculated Load Value
+-ECT: 84 °C - Engine coolant temperature
+-RPM: 2248 1/min - Engine Revolutions Per Minute
+-VSS: 134.0 km/h - Vehicle Speed
+-IAT: 12 °C - Intake Air Temperature
+-MAF: 16.09 g/s - Mass Air Flow
+-TP: 90.98 % - Throttle Position
+-ISV_POS: 90.98 % - Intake Shatter Valve Position
+-RUNTM: 4194 s - Time Since Engine Start
+-FRP: 108370.0 kPa - Fuel Rail Pressure
+-FLI: 43.53 % - Fuel Level
+-WARM_UPS: 17   - Number Of Warm-ups Since DTCs Cleared
+-CLR_DIST: 1553.0 km - Distance since diagnostic trouble codes cleared
+-BARO: 101.0 kPa - Barometric pressure
+-VPWR: 13.84 V - Control Module Voltage
+-TP_REL: 91.76 % - Relative Throttle Position
+-AAT: 12 °C - Ambient Air Temperature
+-IAT: 12 °C - Intake Air Temperature
+-APP_D: 30.98 % - Accelerator Pedal Position D
+-APP_E: 29.41 % - Accelerator Pedal Position E
+-TAC_PCT: 82.35 % - Commanded Throttle Actuator Control
+-ISV_DSD: 82.35 % - Intake Shatter Valve Control Desired
+-FUEL_TYPE: DSL  - Type of fuel currently being utilized by the vehicle
+-FRP_ABS: 108370.0 kPa - Fuel Rail Pressure (Absolute)
+-APP_REL: 30.98 % - Accelerator Pedal Position Relative
+-EOT: 90 °C - Engine Oil Temperature
+-ECT2_SUP: Yes  - Engine Coolant Temperature Sensor 1 supported
+-ECT1_SUP: Yes  - Engine Coolant Temperature Sensor 1 supported
+-ECT2: 135 °C - Engine Coolant Temperature 2 - Voltage
+-ECT1: 84 °C - Engine Coolant Temperature Sensor 1
+===END PCM DTC P2458:00-2F===
+
+===HUD_MZ DTC None===
+Successful DTC reading, no error codes found
+
+Module: Head Up Display
+
+===END HUD_MZ DTC None===
+
+===AM DTC None===
+Successful DTC reading, no error codes found
+
+Module: Amplifier Module
+
+===END AM DTC None===
+
+===CMU DTC U0100:00-08===
+Code: U0100 - Lost Communication With ECM/PCM A
+
+Status (-08):
+ - Previously Set DTC - Not Present at Time of Request
+ - Malfunction Indicator Lamp is Off for this DTC
+
+Module: Connectivity Master Unit
+
+===END CMU DTC U0100:00-08===
+
+===ABS DTC C1031:54-68===
+Code: C1031 - Deflation Detection System
+
+Additional Fault Symptom (:54):
+ - Missing Calibration
+
+Status (-68):
+ - Previously Set DTC - Not Present at Time of Request
+ - Malfunction Indicator Lamp is Off for this DTC
+ - Test not complete
+
+Module: Antilock braking system
+
+ Freeze Frame  #1:
+-EVENT_TIME: 319550618 s (Sat Nov 28 21:22:11 2026) - Event time
+-TOTAL_DISTANCE: 226373 km - Total Distance
+-MODULE_VOLTAGE: 14.0 V - Control Module Voltage
+-OUTDOOR_TEMPERATURE: 12 °C - Outside temperature
+-PWR_MODE_KEY: Running (Position 2)  - Power Mode Key State
+-SHIFT_STATUS: D  - Shift Position Status
+-RPM_STATUS: Over 1500 rpm  - Engine RPM Status
+-ECT_STATUS: Over 80 degrees C  - Engine Coolant Temperature Status
+-CFG_STATUS: Config Complete  - Configuration Status
+-APP_STATUS: Over 20%  - Accelerator Pedal Position Status
+-VSPD_STATUS: Over 10 km/h  - Vehicle Speed Status
+-IG-ON_TIMER: 7005 s - Times Since Ignition Switch ON
+===END ABS DTC C1031:54-68===
+
+===ABS DTC U0401:00-68===
+Code: U0401 - Invalid Data Received From ECM/PCM 'A'
+
+Status (-68):
+ - Previously Set DTC - Not Present at Time of Request
+ - Malfunction Indicator Lamp is Off for this DTC
+ - Test not complete
+
+Module: Antilock braking system
+
+ Freeze Frame  #1:
+-EVENT_TIME: 316937862 s (Thu Oct 29 15:36:15 2026) - Event time
+-TOTAL_DISTANCE: 225215 km - Total Distance
+-MODULE_VOLTAGE: 12.5 V - Control Module Voltage
+-OUTDOOR_TEMPERATURE: 17 °C - Outside temperature
+-PWR_MODE_KEY: Ignition On (Position 2)  - Power Mode Key State
+===END ABS DTC U0401:00-68===
+
+===EPB DTC None===
+Successful DTC reading, no error codes found
+
+Module: Electric Parking Brake
+
+===END EPB DTC None===
+
+===RCM DTC None===
+Successful DTC reading, no error codes found
+
+Module: Restraint Control Module
+
+===END RCM DTC None===
+
+===AFS/ALM DTC None===
+Successful DTC reading, no error codes found
+
+Module: Adaptive Front Lighting System / Auto Leveling Module
+
+===END AFS/ALM DTC None===
+
+===SSU DTC None===
+Successful DTC reading, no error codes found
+
+Module: Start Stop Unit
+
+===END SSU DTC None===
+
+===EPS DTC None===
+Successful DTC reading, no error codes found
+
+Module: Electronic-Controlled Power Steering
+
+===END EPS DTC None===
+
+===F_BCM DTC None===
+Successful DTC reading, no error codes found
+
+Module: Front Body Control Module
+
+===END F_BCM DTC None===
+
+===IC DTC None===
+Successful DTC reading, no error codes found
+
+Module: Instrument Cluster
+
+===END IC DTC None===
+
+===FSC DTC U0401:68-48===
+Code: U0401 - Invalid Data Received From ECM/PCM 'A'
+
+Additional Fault Symptom (:68):
+ - Event Information
+
+Status (-48):
+ - Previously Set DTC - Not Present at Time of Request
+ - Malfunction Indicator Lamp is Off for this DTC
+ - Test not complete
+
+Module: Forward Sensing Camera
+
+ Freeze Frame  #1:
+-ECU_POWER_SUPPLY: 12.8 V - ECU Power Supply Voltage
+===END FSC DTC U0401:68-48===
+
+===FSC DTC U0415:68-48===
+Code: U0415 - Invalid Data Received From Anti-Lock Brake System (ABS) Control Module
+
+Additional Fault Symptom (:68):
+ - Event Information
+
+Status (-48):
+ - Previously Set DTC - Not Present at Time of Request
+ - Malfunction Indicator Lamp is Off for this DTC
+ - Test not complete
+
+Module: Forward Sensing Camera
+
+ Freeze Frame  #1:
+-ECU_POWER_SUPPLY: 12.9 V - ECU Power Supply Voltage
+===END FSC DTC U0415:68-48===
+
+===FSC DTC C1001:92-08===
+Code: C1001 - Vision System Camera
+
+Additional Fault Symptom (:92):
+ - Performance Or Incorrect Operation
+
+Status (-08):
+ - Previously Set DTC - Not Present at Time of Request
+ - Malfunction Indicator Lamp is Off for this DTC
+
+Module: Forward Sensing Camera
+
+ Freeze Frame  #1:
+-ECU_POWER_SUPPLY: 14.2 V - ECU Power Supply Voltage
+===END FSC DTC C1001:92-08===
+
+===FSC DTC C1001:97-08===
+Code: C1001 - Vision System Camera
+
+Additional Fault Symptom (:97):
+ - Component Or System Operation Obstructed Or Blocked
+
+Status (-08):
+ - Previously Set DTC - Not Present at Time of Request
+ - Malfunction Indicator Lamp is Off for this DTC
+
+Module: Forward Sensing Camera
+
+ Freeze Frame  #1:
+-ECU_POWER_SUPPLY: 14.1 V - ECU Power Supply Voltage
+===END FSC DTC C1001:97-08===
+
+===R_BCM DTC None===
+Successful DTC reading, no error codes found
+
+Module: Rear Body Control Module
+
+===END R_BCM DTC None===
+
+===PSM_MZ DTC B1B36:14-08===
+Code: B1B36 - Right Front Outer Sensor
+
+Additional Fault Symptom (:14):
+ - Circuit Short To Ground Or Open
+
+Status (-08):
+ - Previously Set DTC - Not Present at Time of Request
+ - Malfunction Indicator Lamp is Off for this DTC
+
+Module: Parking Sensor Module
+
+===END PSM_MZ DTC B1B36:14-08===
+
+===EATC DTC None===
+Successful DTC reading, no error codes found
+
+Module: Electronic Automatic Temperature Control
+
+===END EATC DTC None===
+

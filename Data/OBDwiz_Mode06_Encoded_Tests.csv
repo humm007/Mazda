@@ -1,0 +1,11 @@
+EcuId,OBDMID,TID,UnitScalingId,RawValue,RawMin,RawMax,TestsComplete,interpretation
+7E0,1,134,20,31,0,100,True,"Completion flag and encoded values preserved; no unsigned raw comparison used to declare a component failed. OEM test identity, scaling and signedness need verification."
+7E0,1,135,47,98,64,137,True,"Completion flag and encoded values preserved; no unsigned raw comparison used to declare a component failed. OEM test identity, scaling and signedness need verification."
+7E0,33,132,150,0,0,0,False,"Completion flag and encoded values preserved; no unsigned raw comparison used to declare a component failed. OEM test identity, scaling and signedness need verification."
+7E0,33,144,150,0,0,0,False,"Completion flag and encoded values preserved; no unsigned raw comparison used to declare a component failed. OEM test identity, scaling and signedness need verification."
+7E0,49,129,132,0,0,0,True,"Completion flag and encoded values preserved; no unsigned raw comparison used to declare a component failed. OEM test identity, scaling and signedness need verification."
+7E0,49,130,132,0,0,0,True,"Completion flag and encoded values preserved; no unsigned raw comparison used to declare a component failed. OEM test identity, scaling and signedness need verification."
+7E0,133,146,131,62621,32768,3000,True,"Completion flag and encoded values preserved; no unsigned raw comparison used to declare a component failed. OEM test identity, scaling and signedness need verification."
+7E0,133,147,131,62621,57536,32767,True,"Completion flag and encoded values preserved; no unsigned raw comparison used to declare a component failed. OEM test identity, scaling and signedness need verification."
+7E0,178,128,23,724,130,65535,False,"Completion flag and encoded values preserved; no unsigned raw comparison used to declare a component failed. OEM test identity, scaling and signedness need verification."
+7E0,178,129,23,2274,20,65535,False,"Completion flag and encoded values preserved; no unsigned raw comparison used to declare a component failed. OEM test identity, scaling and signedness need verification."

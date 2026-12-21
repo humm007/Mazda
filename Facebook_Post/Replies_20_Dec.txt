@@ -1,0 +1,13 @@
+Replies to the comments on the 20 Dec post. No VIN, registration or name.
+
+--- Zoltán Kunos ("Show me the PM_GEN") — attach PM_GEN_history.png ---
+Here you go 👇 PM_GEN was 24.4 before the static regen and only dropped to 16.4 after, while PM_ACC went from 9.9 to 0.02. REG_DIS (879 km) and the regen count (105) didn't reset either, and PM_GEN is creeping up again. What should PM_GEN read after a good regen, and what brings it down: a second static regen, or the DPF learned values reset?
+
+--- Steve Bedford (DPF pressure sensor tubes) ---
+Thanks Steve. The DPF pressure reading still reacts: it goes up with revs, and it dropped from 2.48 to 0.25 kPa at idle after the regen. The separate exhaust pressure sensor dropped about 2.5–3 kPa as well. I haven't physically checked the pipes yet, so I'll check them for splits or blockage. The number that's stuck high is PM_GEN though, and that's calculated, not taken from the pressure sensor.
+
+--- MSMT Independent Mazda Specialist Mobile Technician (P0101) ---
+Thanks, agreed P0101 has to be sorted, and the Mazda manual says it blocks regens too. I cleared it on 14 Dec before the forced regen, and it hadn't come back by the end of that day. After the regen the DPF reads clean (0.66 kPa at 2,000 rpm, soot 0.02 g/L), so I don't think DPF back pressure is causing the jerking right now. I'm reading codes tomorrow before the test drive, and if P0101 is back I'll chase that first.
+
+--- Bobby Jenkins (carbon buildup) ---
+Thanks Bobby. The DPF reads clean after the forced regen, but do you mean carbon in the intake manifold / EGR side? I haven't looked there yet. Both EGR valves follow the command in FORScan, but they're used parts, so they could be coked up. Is the intake manifold the usual place to check on the 2.2?

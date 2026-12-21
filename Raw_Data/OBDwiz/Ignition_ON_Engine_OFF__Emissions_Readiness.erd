@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<doc culture="" version="1.00">
+  <Statuses>
+    <MonitorStatusInfo>
+      <EcuId>7E0</EcuId>
+      <EcuName>ECM-EngineControl</EcuName>
+      <MILOn>False</MILOn>
+      <NumberOfTroubleCodes>1</NumberOfTroubleCodes>
+      <Status>
+        <RawByte1>14</RawByte1>
+        <RawByte2>233</RawByte2>
+        <RawByte3>1</RawByte3>
+      </Status>
+    </MonitorStatusInfo>
+  </Statuses>
+</doc>

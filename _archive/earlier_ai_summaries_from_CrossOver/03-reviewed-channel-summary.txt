@@ -1,0 +1,205 @@
+Source: 03-PCM-all-read-engine-off.csv
+Rows: 6732
+Duration seconds: 121.799
+PID columns: 181
+Values are exported ECU readings; successful numeric decoding does not establish physical validity.
+
+RPM(1/min) | first=0 last=0 unique=1 range=0..0 | errors=0 valid_rows=6732
+ECT(°C) | first=9 last=9 unique=1 range=9..9 | errors=0 valid_rows=6731
+BARO(kPa) | first=104.0 last=104.0 unique=1 range=104..104 | errors=0 valid_rows=6730
+MAF(g/s) #1 | first=0.59 last=0.63 unique=2 range=0.59..0.63 | errors=0 valid_rows=6729
+MAF(g/s) #2 | first=0.16 last=0.16 unique=1 range=0.16..0.16 | errors=0 valid_rows=6728
+EXHPRES1(kPa) | first=105.1 last=105.1 unique=3 range=105..105.2 | errors=0 valid_rows=6727
+DP_DPF(kPa) | no usable readings | errors=6726 valid_rows=0
+PM_ACC(g/L) | first=8.87 last=8.87 unique=1 range=8.87..8.87 | errors=0 valid_rows=6725
+PM_GEN(g/L) | first=22.90 last=22.90 unique=1 range=22.9..22.9 | errors=0 valid_rows=6724
+REG_DIS(km) | first=826.7 last=826.7 unique=1 range=826.7..826.7 | errors=0 valid_rows=6723
+OIL_DIL(g) | first=0.0 last=0.0 unique=1 range=0..0 | errors=0 valid_rows=6722
+BATT_V(V) | first=11.95 last=11.95 unique=1 range=11.95..11.95 | errors=0 valid_rows=6721
+ACCS | first=Off last=Off unique=1 states=['Off'] | errors=0 valid_rows=6720
+AC_PRES(kPa) | first=338.0 last=338.0 unique=2 range=337..338 | errors=0 valid_rows=6719
+AC_REQ | first=Off last=Off unique=1 states=['Off'] | errors=0 valid_rows=6720
+ALTT V(V) | first=0.00 last=0.00 unique=1 range=0..0 | errors=0 valid_rows=6718
+ALT_CUR_DSD(A) | first=0.00 last=0.00 unique=1 range=0..0 | errors=0 valid_rows=6717
+AMB_TEMP(°C) | first=10 last=10 unique=1 range=10..10 | errors=0 valid_rows=6716
+APP1(V) | first=0.76 last=0.76 unique=1 range=0.76..0.76 | errors=0 valid_rows=6715
+APP2(V) | first=0.38 last=0.38 unique=1 range=0.38..0.38 | errors=0 valid_rows=6714
+APP_E(%) | first=0.00 last=0.00 unique=1 range=0..0 | errors=0 valid_rows=6713
+APP_D(%) | first=0.00 last=0.00 unique=1 range=0..0 | errors=0 valid_rows=6712
+APP_REL(%) | first=0.00 last=0.00 unique=1 range=0..0 | errors=0 valid_rows=6711
+ARPMDES(1/min) | first=817 last=816 unique=4 range=815..818 | errors=0 valid_rows=6710
+BATT_CUR(A) | first=-13.00 last=-12.00 unique=2 range=-13..-12 | errors=0 valid_rows=6709
+BATT_DAY( ) | first=3766 last=3766 unique=1 range=3766..3766 | errors=0 valid_rows=6708
+BATT_RES(mΩ) | first=4.87 last=4.87 unique=1 range=4.87..4.87 | errors=0 valid_rows=6707
+BATT_RES( ) | first=5 last=5 unique=1 range=5..5 | errors=0 valid_rows=6707
+BATT_SOC(%) | first=80.00 last=80.00 unique=1 range=80..80 | errors=0 valid_rows=6706
+BATT_TEMP(°C) | first=13 last=13 unique=1 range=13..13 | errors=0 valid_rows=6705
+BBP(kPa) | first=40.4 last=40.4 unique=2 range=40.4..40.5 | errors=0 valid_rows=6704
+BFP(kPa) | first=0.0 last=0.0 unique=1 range=0..0 | errors=0 valid_rows=6703
+BOO | first=Low last=Low unique=1 states=['Low'] | errors=0 valid_rows=6702
+BOOST_A_STATUS | first=Open Loop last=Open Loop unique=1 states=['Open Loop'] | errors=0 valid_rows=6701
+BPA | first=Low last=Low unique=1 states=['Low'] | errors=0 valid_rows=6702
+BP_A_CMD(kPa) | first=50.0 last=50.0 unique=1 range=50..50 | errors=0 valid_rows=6701
+CACT11(°C) | first=-40 last=-40 unique=1 range=-40..-40 | errors=0 valid_rows=6700
+CACT12(°C) | first=9 last=9 unique=1 range=9..9 | errors=0 valid_rows=6700
+CAP_SYS 13 | first=Off last=Off unique=1 states=['Off'] | errors=0 valid_rows=6699
+CAP_SYS 14 | first=Off last=Off unique=1 states=['Off'] | errors=0 valid_rows=6699
+CAP_SYS 15 | first=Off last=Off unique=1 states=['Off'] | errors=0 valid_rows=6699
+CAP_SYS 16 | first=Off last=Off unique=1 states=['Off'] | errors=0 valid_rows=6699
+CAP_SYS_10 | first=Off last=Off unique=1 states=['Off'] | errors=0 valid_rows=6699
+CC_DIFP_WOA(°) | first=0.00 last=0.00 unique=1 range=0..0 | errors=0 valid_rows=6698
+CLR_DIST(km) | first=2017.0 last=2017.0 unique=1 range=2017..2017 | errors=0 valid_rows=6697
+CLU_CUT_SW | first=Off last=Off unique=1 states=['Off'] | errors=0 valid_rows=6696
+CLU_SW | first=Off last=Off unique=1 states=['Off'] | errors=0 valid_rows=6696
+COMP_BPV | first=OFF last=OFF unique=1 states=['OFF'] | errors=0 valid_rows=6695
+CPP(%) | first=0.21 last=0.25 unique=23 range=0.14..0.36 | errors=0 valid_rows=6694
+CPP/PNP | first=On last=On unique=1 states=['On'] | errors=0 valid_rows=6693
+DPF_LMP | first=On last=On unique=2 states=['On', 'Off'] | errors=0 valid_rows=6692
+DPF_LMP_CNT( ) | first=4 last=4 unique=1 range=4..4 | errors=0 valid_rows=6691
+DPF_REG_CNT( ) | first=105 last=105 unique=1 range=105..105 | errors=0 valid_rows=6690
+DTC | first=--- last=--- unique=1 states=['---'] | errors=0 valid_rows=6689
+ECT1(°C) | first=9 last=9 unique=1 range=9..9 | errors=0 valid_rows=6688
+ECT1_SUP | first=Yes last=Yes unique=1 states=['Yes'] | errors=0 valid_rows=6688
+ECT2(°C) | first=135 last=135 unique=1 range=135..135 | errors=0 valid_rows=6688
+ECT2_SUP | first=Yes last=Yes unique=1 states=['Yes'] | errors=0 valid_rows=6688
+ECT_V(V) | first=2.93 last=2.93 unique=2 range=2.92..2.93 | errors=0 valid_rows=6687
+EGRP(%) #1 | first=0.00 last=0.00 unique=1 range=0..0 | errors=0 valid_rows=6686
+EGRP(%) #2 | first=0.00 last=0.00 unique=1 range=0..0 | errors=0 valid_rows=6685
+EGRP_ACT(%) | no usable readings | errors=6686 valid_rows=0
+EGR_C_BP(%) | first=0.00 last=0.00 unique=1 range=0..0 | errors=0 valid_rows=6684
+EGR_C_BP_ACT(%) | first=100.00 last=100.00 unique=1 range=100..100 | errors=0 valid_rows=6683
+EGR_ERR#1(%) | first=99.22 last=99.22 unique=1 range=99.22..99.22 | errors=0 valid_rows=6686
+EGR_LRN(V) | first=0.95 last=0.95 unique=1 range=0.95..0.95 | errors=0 valid_rows=6682
+EOP(kPa) | first=8.0 last=8.0 unique=1 range=8..8 | errors=0 valid_rows=6681
+EOT(°C) | first=10 last=10 unique=1 range=10..10 | errors=0 valid_rows=6680
+EXHP_DIF_AVE(kPa) | first=0.0 last=0.0 unique=1 range=0..0 | errors=0 valid_rows=6679
+EXHTEMP1(°C) | first=4 last=4 unique=2 range=3..4 | errors=0 valid_rows=6678
+EXHTEMP2(°C) #1 | first=50 last=50 unique=1 range=50..50 | errors=0 valid_rows=6678
+EXHTEMP2(°C) #2 | first=50 last=50 unique=1 range=50..50 | errors=0 valid_rows=6678
+EXH_FL( ) | first=0 last=0 unique=1 range=0..0 | errors=0 valid_rows=6677
+FANDC(%) | first=0.00 last=0.00 unique=1 range=0..0 | errors=0 valid_rows=6676
+FANDC2(%) | first=0.00 last=0.00 unique=1 range=0..0 | errors=0 valid_rows=6675
+FIA_DSD( ) | first=0 last=0 unique=1 range=0..0 | errors=0 valid_rows=6674
+FIP_FL(A) | first=1.04 last=0.00 unique=105 range=0..1.04 | errors=0 valid_rows=6673
+FIP_SCV(A) | first=1.05 last=0.04 unique=102 range=0.04..1.05 | errors=0 valid_rows=6672
+FI_LRN_01( ) | first=0 last=0 unique=1 range=0..0 | errors=0 valid_rows=6671
+FI_LRN_02( ) | first=4 last=4 unique=1 range=4..4 | errors=0 valid_rows=6671
+FI_LRN_03( ) | first=-4 last=-4 unique=1 range=-4..-4 | errors=0 valid_rows=6671
+FI_LRN_04( ) | first=-8 last=-8 unique=1 range=-8..-8 | errors=0 valid_rows=6671
+FI_LRN_11( ) | first=4 last=4 unique=1 range=4..4 | errors=0 valid_rows=6670
+FI_LRN_12( ) | first=0 last=0 unique=1 range=0..0 | errors=0 valid_rows=6670
+FI_LRN_13( ) | first=-4 last=-4 unique=1 range=-4..-4 | errors=0 valid_rows=6670
+FI_LRN_14( ) | first=-12 last=-12 unique=1 range=-12..-12 | errors=0 valid_rows=6670
+FI_LRN_21( ) | first=0 last=0 unique=1 range=0..0 | errors=0 valid_rows=6669
+FI_LRN_22( ) | first=-8 last=-8 unique=1 range=-8..-8 | errors=0 valid_rows=6669
+FI_LRN_23( ) | first=-12 last=-12 unique=1 range=-12..-12 | errors=0 valid_rows=6669
+FI_LRN_24( ) | first=-12 last=-12 unique=1 range=-12..-12 | errors=0 valid_rows=6669
+FI_LRN_31( ) | first=-8 last=-8 unique=1 range=-8..-8 | errors=0 valid_rows=6668
+FI_LRN_32( ) | first=-12 last=-12 unique=1 range=-12..-12 | errors=0 valid_rows=6668
+FI_LRN_33( ) | first=-12 last=-12 unique=1 range=-12..-12 | errors=0 valid_rows=6668
+FI_LRN_34( ) | first=-8 last=-8 unique=1 range=-8..-8 | errors=0 valid_rows=6668
+FI_LRN_41( ) | first=-12 last=-12 unique=1 range=-12..-12 | errors=0 valid_rows=6667
+FI_LRN_42( ) | first=-20 last=-20 unique=1 range=-20..-20 | errors=0 valid_rows=6667
+FI_LRN_43( ) | first=-24 last=-24 unique=1 range=-24..-24 | errors=0 valid_rows=6667
+FI_LRN_44( ) | first=-20 last=-20 unique=1 range=-20..-20 | errors=0 valid_rows=6667
+FLI(%) | first=16.86 last=16.86 unique=1 range=16.86..16.86 | errors=0 valid_rows=6666
+FP_DUTY(%) | first=26.39 last=0.00 unique=120 range=0..26.39 | errors=0 valid_rows=6665
+FP_RCV( ) | first=0 last=0 unique=1 range=0..0 | errors=0 valid_rows=6664
+FRP(kPa) | first=0.0 last=0.0 unique=1 range=0..0 | errors=0 valid_rows=6663
+FRP_A(kPa) | first=0.0 last=0.0 unique=1 range=0..0 | errors=0 valid_rows=6662
+FRP_ABS(kPa) | first=0.0 last=0.0 unique=1 range=0..0 | errors=0 valid_rows=6661
+FRP_DSD(kPa) | first=0.0 last=0.0 unique=1 range=0..0 | errors=0 valid_rows=6662
+FRT(°C) | first=9 last=9 unique=1 range=9..9 | errors=0 valid_rows=6662
+FUEL_TIMING(°) | first=0.00 last=0.00 unique=1 range=0..0 | errors=0 valid_rows=6660
+FUEL_TYPE | first=DSL last=DSL unique=1 states=['DSL'] | errors=0 valid_rows=6659
+GENVDSD(V) | first=13.10 last=13.10 unique=1 range=13.1..13.1 | errors=0 valid_rows=6658
+GPC_DUTY(%) | first=0.00 last=0.00 unique=1 range=0..0 | errors=0 valid_rows=6657
+GP_LMP | first=Off last=Off unique=1 states=['Off'] | errors=0 valid_rows=6692
+HTR11(%) | first=0.00 last=0.00 unique=1 range=0..0 | errors=0 valid_rows=6656
+I-Stop_OFF | first=Off last=Off unique=1 states=['Off'] | errors=0 valid_rows=6655
+I-Stop_TRD | first=Off last=Off unique=1 states=['Off'] | errors=0 valid_rows=6655
+I-Stop_VSP | first=Off last=Off unique=1 states=['Off'] | errors=0 valid_rows=6655
+I-Stop_VST | first=Off last=Off unique=1 states=['Off'] | errors=0 valid_rows=6655
+IAT(°C) #1 | first=11 last=13 unique=3 range=11..13 | errors=0 valid_rows=6654
+IAT(°C) #2 | first=11 last=13 unique=3 range=11..13 | errors=0 valid_rows=6653
+IAT11(°C) | first=-40 last=-40 unique=1 range=-40..-40 | errors=0 valid_rows=6652
+IAT12(°C) | first=11 last=13 unique=3 range=11..13 | errors=0 valid_rows=6652
+IAT13(°C) | first=10 last=10 unique=1 range=10..10 | errors=0 valid_rows=6652
+INGEAR | first=Off last=Off unique=1 states=['Off'] | errors=0 valid_rows=6696
+INJ1_CMP(mm³) | first=0.000 last=0.000 unique=1 range=0..0 | errors=0 valid_rows=6651
+INJ2_CMP(mm³) | first=0.000 last=0.000 unique=1 range=0..0 | errors=0 valid_rows=6650
+INJ3_CMP(mm³) | first=0.000 last=0.000 unique=1 range=0..0 | errors=0 valid_rows=6649
+INJ4_CMP(mm³) | first=0.000 last=0.000 unique=1 range=0..0 | errors=0 valid_rows=6648
+INJ_AL_DIS(km) | first=65535.0 last=65535.0 unique=1 range=65535..65535 | errors=0 valid_rows=6667
+INJ_AL_FRQ( ) | first=96 last=96 unique=1 range=96..96 | errors=0 valid_rows=6667
+INJ_WL_DIS(km) | first=65535.0 last=65535.0 unique=1 range=65535..65535 | errors=0 valid_rows=6667
+INJ_WL_FRQ( ) | first=1 last=1 unique=1 range=1..1 | errors=0 valid_rows=6667
+ISV_ACT(°) | first=92.35 last=92.34 unique=9 range=92.29..92.37 | errors=0 valid_rows=6647
+ISV_DSD(%) | first=82.35 last=82.35 unique=1 range=82.35..82.35 | errors=0 valid_rows=6646
+ISV_DSD(°) | first=82.50 last=82.50 unique=1 range=82.5..82.5 | errors=0 valid_rows=6645
+ISV_LRN_C(°) | first=-0.77 last=-0.77 unique=1 range=-0.77..-0.77 | errors=0 valid_rows=6644
+ISV_POS(%) | first=91.76 last=91.76 unique=1 range=91.76..91.76 | errors=0 valid_rows=6643
+LOAD(%) | first=0.00 last=0.00 unique=1 range=0..0 | errors=0 valid_rows=6642
+LPEGRP(%) | first=0.00 last=0.00 unique=1 range=0..0 | errors=0 valid_rows=6686
+LPEGRP_ACT(%) | first=100.00 last=100.00 unique=1 range=100..100 | errors=0 valid_rows=6686
+LPEGR_ERR(%) | first=99.22 last=99.22 unique=1 range=99.22..99.22 | errors=0 valid_rows=6686
+MAF_A(%) | first=-106.00 last=-105.00 unique=2 range=-106..-105 | errors=0 valid_rows=6729
+MAF_V(V) | first=0.72 last=0.72 unique=1 range=0.72..0.72 | errors=0 valid_rows=6641
+MAP(kPa) #1 | first=10.0 last=10.0 unique=1 range=10..10 | errors=0 valid_rows=6640
+MAP(kPa) #2 | first=103.8 last=103.8 unique=2 range=103.8..103.9 | errors=0 valid_rows=6701
+MIL | first=On last=On unique=1 states=['On'] | errors=0 valid_rows=6692
+M_GEAR | first=Neutral last=Neutral unique=1 states=['Neutral'] | errors=0 valid_rows=6639
+MIL_DIST(km) | first=791.0 last=791.0 unique=1 range=791..791 | errors=0 valid_rows=6638
+O2(%) | first=0.00 last=0.00 unique=1 range=0..0 | errors=0 valid_rows=6637
+O2S11(mA) | first=0.01 last=0.00 unique=2 range=0..0.01 | errors=0 valid_rows=6664
+O2S11_CAL( ) | first=1 last=1 unique=1 range=1..1 | errors=0 valid_rows=6636
+O2S11_MODE( ) | first=0 last=0 unique=1 range=0..0 | errors=0 valid_rows=6635
+O2S_IMP(Ω) | first=480 last=480 unique=1 range=480..480 | errors=0 valid_rows=6664
+OILCHG_DIS(km) | first=6512.0 last=6512.0 unique=1 range=6512..6512 | errors=0 valid_rows=6634
+OIL_P_DUTY(%) | first=0.00 last=0.00 unique=1 range=0..0 | errors=0 valid_rows=6633
+PCVHC(%) | first=0.00 last=0.00 unique=1 range=0..0 | errors=0 valid_rows=6632
+PM_ACC_DSD(g/L) | first=8.87 last=8.87 unique=1 range=8.87..8.87 | errors=0 valid_rows=6631
+PN_SW | first=Open last=Open unique=1 states=['Open'] | errors=0 valid_rows=6630
+PRE_CHG_DIS(km) | first=0.0 last=0.0 unique=1 range=0..0 | errors=0 valid_rows=6629
+REGRP(%) | first=85.10 last=85.10 unique=2 range=85.1..85.49 | errors=0 valid_rows=6628
+REGV(%) | first=0.00 last=0.00 unique=1 range=0..0 | errors=0 valid_rows=6627
+REGVP(mm) | first=0.0 last=0.0 unique=2 range=-0.1..0 | errors=0 valid_rows=6628
+REGVP_DSD(mm) | first=19.0 last=19.0 unique=1 range=19..19 | errors=0 valid_rows=6628
+REGVP_DSD(%) | first=0.00 last=0.00 unique=1 range=0..0 | errors=0 valid_rows=6628
+REG_REQ_A | first=Off last=Off unique=1 states=['Off'] | errors=0 valid_rows=6626
+REG_REQ_F | first=Off last=Off unique=1 states=['Off'] | errors=0 valid_rows=6626
+REV_SW | first=Off last=Off unique=1 states=['Off'] | errors=0 valid_rows=6696
+RUNTM(s) | first=0 last=0 unique=1 range=0..0 | errors=0 valid_rows=6625
+SED_SW | first=Off last=Off unique=1 states=['Off'] | errors=0 valid_rows=6630
+TAC_A_CMD(%) | first=82.35 last=82.35 unique=1 range=82.35..82.35 | errors=0 valid_rows=6624
+TB_LRN_FRQ( ) | first=255 last=255 unique=1 range=255..255 | errors=0 valid_rows=6623
+TCA_CINP(kPa) | first=104.0 last=104.0 unique=1 range=104..104 | errors=0 valid_rows=6622
+TCB_CINP(kPa) | first=0.0 last=0.0 unique=1 range=0..0 | errors=0 valid_rows=6622
+TOTAL_DIST(km) | first=227264.0 last=227264.0 unique=1 range=227264..227264 | errors=0 valid_rows=6621
+TOTAL_TIME(s) | first=320251422 last=320251541 unique=56 range=3.20251e+08..3.20252e+08 | errors=0 valid_rows=6620
+TP_A_REL(%) | first=92.16 last=92.16 unique=2 range=92.16..92.55 | errors=0 valid_rows=6624
+TP_B(%) | first=91.37 last=91.76 unique=2 range=91.37..91.76 | errors=0 valid_rows=6619
+TP_REL(%) | first=92.16 last=92.16 unique=2 range=92.16..92.55 | errors=0 valid_rows=6618
+VPWR(V) | first=11.81 last=11.83 unique=14 range=11.73..11.86 | errors=0 valid_rows=6617
+VSS(km/h) | first=0.0 last=0.0 unique=1 range=0..0 | errors=0 valid_rows=6616
+WARM_UPS( ) | first=28 last=28 unique=1 range=28..28 | errors=0 valid_rows=6615
+WGV(%) | first=0.00 last=0.00 unique=1 range=0..0 | errors=0 valid_rows=6614
+WT_LEV_CNT( ) | first=0 last=0 unique=1 range=0..0 | errors=0 valid_rows=6667
+
+ALL-ERROR/NO-DATA COLUMNS (2): DP_DPF(kPa), EGRP_ACT(%)
+MIXED ERROR/DATA COLUMNS (0): 
+COLUMNS WITH NON-ERROR OUTPUT: 179 (includes status fields, defaults and values requiring validation)
+
+REVIEW NOTES
+- This file covers 181 selected PCM channels, not every vehicle module or operating condition.
+- DP_DPF and EGRP_ACT returned errors throughout; this is not proof of physical sensor failure.
+- MAP #1 is 10.0 kPa; MAP #2 is 103.8-103.9 kPa; BARO and TCA_CINP are 104.0 kPa. Validate the conflicting MAP channel definitions and source.
+- EXHPRES1 is 105.0-105.2 kPa: close to BARO for this static capture only.
+- EXHP_DIF_AVE is 0.0 kPa: engine-off average does not establish DPF restriction under flow or replace the missing direct measurement.
+- PM_ACC and PM_ACC_DSD are 8.87 g/L; PM_GEN is 22.90 g/L; these are ECU estimates and are not interchangeable direct soot or ash measurements.
+- REG_DIS is 826.7 km; DPF_REG_CNT is 105; these are reported counters, not independently verified regeneration history.
+- OIL_DIL is 0.0 g but OILCHG_DIS is 6512 km; neither establishes physical oil quality.
+- ECT2 is 135 C while ECT/ECT1 are 9 C; IAT11 and CACT11 are -40 C; do not diagnose physical temperature faults from these unvalidated channels.
+- EGR/cooler-bypass position aliases disagree and actual HP-EGR channel errors; no running actuator or flow diagnosis is possible from this record.
+- VPWR ranges 11.73-11.86 V under ignition load; BATT_V is fixed at 11.95 V. No running charging-system test was performed.
+- RPM and VSS remain zero throughout; no combustion, loaded DPF, turbo or injector balance test was performed.

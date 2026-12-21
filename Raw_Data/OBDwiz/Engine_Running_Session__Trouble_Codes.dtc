@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<doc culture="" version="1.00">
+  <Code>
+    <RawCode>0101</RawCode>
+    <Status>Stored</Status>
+    <EcuId>7E0</EcuId>
+    <ECU>ECM-EngineControl</ECU>
+    <Description>Mass or Volume Air Flow Sensor "A" Circuit Range/Performance</Description>
+  </Code>
+  <AdditionalInformation>
+    <PIDResults>
+      <PIDResult>
+        <Response>
+          <PID pt="1" uid="21" />
+          <Time>5251008048814467944</Time>
+          <ValueMetric>791</ValueMetric>
+        </Response>
+      </PIDResult>
+      <PIDResult>
+        <Response>
+          <PID pt="1" uid="30" />
+          <Time>5251008048815414721</Time>
+          <ValueMetric>28</ValueMetric>
+        </Response>
+      </PIDResult>
+      <PIDResult>
+        <Response>
+          <PID pt="1" uid="31" />
+          <Time>5251008048816381142</Time>
+          <ValueMetric>2017</ValueMetric>
+        </Response>
+      </PIDResult>
+    </PIDResults>
+    <MonitorStatus>
+      <Statuses>
+        <MonitorStatusInfo>
+          <EcuId>7E0</EcuId>
+          <EcuName>ECM-EngineControl</EcuName>
+          <MILOn>False</MILOn>
+          <NumberOfTroubleCodes>1</NumberOfTroubleCodes>
+          <Status>
+            <RawByte1>14</RawByte1>
+            <RawByte2>233</RawByte2>
+            <RawByte3>1</RawByte3>
+          </Status>
+        </MonitorStatusInfo>
+      </Statuses>
+    </MonitorStatus>
+    <FreezeFrameDTC>
+      <RawCode>0101</RawCode>
+      <Status>Stored</Status>
+      <EcuId>7E0</EcuId>
+      <ECU>ECM-EngineControl</ECU>
+      <Description>Mass or Volume Air Flow Sensor "A" Circuit Range/Performance</Description>
+    </FreezeFrameDTC>
+  </AdditionalInformation>
+</doc>

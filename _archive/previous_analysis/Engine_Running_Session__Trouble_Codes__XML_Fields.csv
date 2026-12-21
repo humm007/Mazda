@@ -1,0 +1,31 @@
+path,kind,value
+/doc,attributes,"{""culture"": """", ""version"": ""1.00""}"
+/doc[0]/Code[0]/RawCode,text,0101
+/doc[0]/Code[1]/Status,text,Stored
+/doc[0]/Code[2]/EcuId,text,7E0
+/doc[0]/Code[3]/ECU,text,ECM-EngineControl
+/doc[0]/Code[4]/Description,text,"Mass or Volume Air Flow Sensor ""A"" Circuit Range/Performance"
+/doc[1]/AdditionalInformation[0]/PIDResults[0]/PIDResult[0]/Response[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""21""}"
+/doc[1]/AdditionalInformation[0]/PIDResults[0]/PIDResult[0]/Response[0]/PID,text,
+/doc[1]/AdditionalInformation[0]/PIDResults[0]/PIDResult[0]/Response[1]/Time,text,5251008048814467944
+/doc[1]/AdditionalInformation[0]/PIDResults[0]/PIDResult[0]/Response[2]/ValueMetric,text,791
+/doc[1]/AdditionalInformation[0]/PIDResults[1]/PIDResult[0]/Response[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""30""}"
+/doc[1]/AdditionalInformation[0]/PIDResults[1]/PIDResult[0]/Response[0]/PID,text,
+/doc[1]/AdditionalInformation[0]/PIDResults[1]/PIDResult[0]/Response[1]/Time,text,5251008048815414721
+/doc[1]/AdditionalInformation[0]/PIDResults[1]/PIDResult[0]/Response[2]/ValueMetric,text,28
+/doc[1]/AdditionalInformation[0]/PIDResults[2]/PIDResult[0]/Response[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""31""}"
+/doc[1]/AdditionalInformation[0]/PIDResults[2]/PIDResult[0]/Response[0]/PID,text,
+/doc[1]/AdditionalInformation[0]/PIDResults[2]/PIDResult[0]/Response[1]/Time,text,5251008048816381142
+/doc[1]/AdditionalInformation[0]/PIDResults[2]/PIDResult[0]/Response[2]/ValueMetric,text,2017
+/doc[1]/AdditionalInformation[1]/MonitorStatus[0]/Statuses[0]/MonitorStatusInfo[0]/EcuId,text,7E0
+/doc[1]/AdditionalInformation[1]/MonitorStatus[0]/Statuses[0]/MonitorStatusInfo[1]/EcuName,text,ECM-EngineControl
+/doc[1]/AdditionalInformation[1]/MonitorStatus[0]/Statuses[0]/MonitorStatusInfo[2]/MILOn,text,False
+/doc[1]/AdditionalInformation[1]/MonitorStatus[0]/Statuses[0]/MonitorStatusInfo[3]/NumberOfTroubleCodes,text,1
+/doc[1]/AdditionalInformation[1]/MonitorStatus[0]/Statuses[0]/MonitorStatusInfo[4]/Status[0]/RawByte1,text,14
+/doc[1]/AdditionalInformation[1]/MonitorStatus[0]/Statuses[0]/MonitorStatusInfo[4]/Status[1]/RawByte2,text,233
+/doc[1]/AdditionalInformation[1]/MonitorStatus[0]/Statuses[0]/MonitorStatusInfo[4]/Status[2]/RawByte3,text,1
+/doc[1]/AdditionalInformation[2]/FreezeFrameDTC[0]/RawCode,text,0101
+/doc[1]/AdditionalInformation[2]/FreezeFrameDTC[1]/Status,text,Stored
+/doc[1]/AdditionalInformation[2]/FreezeFrameDTC[2]/EcuId,text,7E0
+/doc[1]/AdditionalInformation[2]/FreezeFrameDTC[3]/ECU,text,ECM-EngineControl
+/doc[1]/AdditionalInformation[2]/FreezeFrameDTC[4]/Description,text,"Mass or Volume Air Flow Sensor ""A"" Circuit Range/Performance"

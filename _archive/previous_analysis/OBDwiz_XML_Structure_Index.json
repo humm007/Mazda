@@ -1,0 +1,84 @@
+{
+  "Configuration__Logging Configuration.logcfg": {
+    "root": "Configuration",
+    "nodes": 83,
+    "top_level_elements": {
+      "Items": 1,
+      "CsvFileSettings": 1
+    }
+  },
+  "Engine_ON_Cold_Running__Data_Grid.dgf": {
+    "root": "doc",
+    "nodes": 778,
+    "top_level_elements": {
+      "Row": 72
+    }
+  },
+  "Engine_Running_Session__Trouble_Codes.dtc": {
+    "root": "doc",
+    "nodes": 41,
+    "top_level_elements": {
+      "Code": 1,
+      "AdditionalInformation": 1
+    }
+  },
+  "Historical_Freeze_Frame__Saved_Engine_OFF.dff": {
+    "root": "doc",
+    "nodes": 265,
+    "top_level_elements": {
+      "Frames": 1
+    }
+  },
+  "Historical_Freeze_Frame__Saved_Running_Session.dff": {
+    "root": "doc",
+    "nodes": 265,
+    "top_level_elements": {
+      "Frames": 1
+    }
+  },
+  "Ignition_ON_Engine_OFF__Data_Grid.dgf": {
+    "root": "doc",
+    "nodes": 748,
+    "top_level_elements": {
+      "Row": 72
+    }
+  },
+  "Ignition_ON_Engine_OFF__Diagnostic_Report.drt": {
+    "root": "doc",
+    "nodes": 831,
+    "top_level_elements": {
+      "CreatedDate": 1,
+      "VehicleIdentifier": 1,
+      "MonitorStatus": 1,
+      "TroubleCodes": 1,
+      "FreezeFrame": 1,
+      "Service05Results": 1,
+      "Service06Results": 1,
+      "Service09Results": 1,
+      "PIDResults": 1
+    }
+  },
+  "Ignition_ON_Engine_OFF__Emissions_Readiness.erd": {
+    "root": "doc",
+    "nodes": 11,
+    "top_level_elements": {
+      "Statuses": 1
+    }
+  },
+  "Ignition_ON_Engine_OFF__Trouble_Codes.dtc": {
+    "root": "doc",
+    "nodes": 41,
+    "top_level_elements": {
+      "Code": 1,
+      "AdditionalInformation": 1
+    }
+  },
+  "Vehicle_Identification__Calibration_and_CVN.s09": {
+    "root": "doc",
+    "nodes": 68,
+    "top_level_elements": {
+      "VehicleInformation": 1,
+      "TrackingCounters": 1
+    }
+  }
+}

@@ -1,0 +1,121 @@
+path,kind,value
+/Configuration,attributes,"{""culture"": """", ""version"": ""1.00""}"
+/Configuration[0]/Items[0]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[0]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""0D""}"
+/Configuration[0]/Items[0]/Item[0]/PID,text,
+/Configuration[0]/Items[1]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[1]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""11""}"
+/Configuration[0]/Items[1]/Item[0]/PID,text,
+/Configuration[0]/Items[2]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[2]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""47""}"
+/Configuration[0]/Items[2]/Item[0]/PID,text,
+/Configuration[0]/Items[3]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[3]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""49""}"
+/Configuration[0]/Items[3]/Item[0]/PID,text,
+/Configuration[0]/Items[4]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[4]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""4A""}"
+/Configuration[0]/Items[4]/Item[0]/PID,text,
+/Configuration[0]/Items[5]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[5]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""33""}"
+/Configuration[0]/Items[5]/Item[0]/PID,text,
+/Configuration[0]/Items[6]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[6]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""04""}"
+/Configuration[0]/Items[6]/Item[0]/PID,text,
+/Configuration[0]/Items[7]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[7]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""69.1""}"
+/Configuration[0]/Items[7]/Item[0]/PID,text,
+/Configuration[0]/Items[8]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[8]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""69.4""}"
+/Configuration[0]/Items[8]/Item[0]/PID,text,
+/Configuration[0]/Items[9]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[9]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""6D.1""}"
+/Configuration[0]/Items[9]/Item[0]/PID,text,
+/Configuration[0]/Items[10]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[10]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""6D.4""}"
+/Configuration[0]/Items[10]/Item[0]/PID,text,
+/Configuration[0]/Items[11]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[11]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""42""}"
+/Configuration[0]/Items[11]/Item[0]/PID,text,
+/Configuration[0]/Items[12]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[12]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""7A.1""}"
+/Configuration[0]/Items[12]/Item[0]/PID,text,
+/Configuration[0]/Items[13]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[13]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""7A.2""}"
+/Configuration[0]/Items[13]/Item[0]/PID,text,
+/Configuration[0]/Items[14]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[14]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""7A.3""}"
+/Configuration[0]/Items[14]/Item[0]/PID,text,
+/Configuration[0]/Items[15]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[15]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""69.3""}"
+/Configuration[0]/Items[15]/Item[0]/PID,text,
+/Configuration[0]/Items[16]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[16]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""69.6""}"
+/Configuration[0]/Items[16]/Item[0]/PID,text,
+/Configuration[0]/Items[17]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[17]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""05""}"
+/Configuration[0]/Items[17]/Item[0]/PID,text,
+/Configuration[0]/Items[18]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[18]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""67.1""}"
+/Configuration[0]/Items[18]/Item[0]/PID,text,
+/Configuration[0]/Items[19]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[19]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""67.2""}"
+/Configuration[0]/Items[19]/Item[0]/PID,text,
+/Configuration[0]/Items[20]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[20]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""5C""}"
+/Configuration[0]/Items[20]/Item[0]/PID,text,
+/Configuration[0]/Items[21]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[21]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""0C""}"
+/Configuration[0]/Items[21]/Item[0]/PID,text,
+/Configuration[0]/Items[22]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[22]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""5D""}"
+/Configuration[0]/Items[22]/Item[0]/PID,text,
+/Configuration[0]/Items[23]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[23]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""51""}"
+/Configuration[0]/Items[23]/Item[0]/PID,text,
+/Configuration[0]/Items[24]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[24]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""0F""}"
+/Configuration[0]/Items[24]/Item[0]/PID,text,
+/Configuration[0]/Items[25]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[25]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""10""}"
+/Configuration[0]/Items[25]/Item[0]/PID,text,
+/Configuration[0]/Items[26]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[26]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""66.1""}"
+/Configuration[0]/Items[26]/Item[0]/PID,text,
+/Configuration[0]/Items[27]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[27]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""0B""}"
+/Configuration[0]/Items[27]/Item[0]/PID,text,
+/Configuration[0]/Items[28]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[28]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""66.2""}"
+/Configuration[0]/Items[28]/Item[0]/PID,text,
+/Configuration[0]/Items[29]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[29]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""30""}"
+/Configuration[0]/Items[29]/Item[0]/PID,text,
+/Configuration[0]/Items[30]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[30]/Item[0]/PID,attributes,"{""pt"": ""1"", ""uid"": ""1C""}"
+/Configuration[0]/Items[30]/Item[0]/PID,text,
+/Configuration[0]/Items[31]/Item,attributes,"{""ItemType"": ""FuelLoggableItem""}"
+/Configuration[0]/Items[31]/Item[0]/PID,attributes,"{""pt"": ""11"", ""uid"": ""gUYAHV""}"
+/Configuration[0]/Items[31]/Item[0]/PID,text,
+/Configuration[0]/Items[32]/Item,attributes,"{""ItemType"": ""FuelLoggableItem""}"
+/Configuration[0]/Items[32]/Item[0]/PID,attributes,"{""pt"": ""11"", ""uid"": ""9syR5u""}"
+/Configuration[0]/Items[32]/Item[0]/PID,text,
+/Configuration[0]/Items[33]/Item,attributes,"{""ItemType"": ""FuelLoggableItem""}"
+/Configuration[0]/Items[33]/Item[0]/PID,attributes,"{""pt"": ""11"", ""uid"": ""1lg6UM""}"
+/Configuration[0]/Items[33]/Item[0]/PID,text,
+/Configuration[0]/Items[34]/Item,attributes,"{""ItemType"": ""FuelLoggableItem""}"
+/Configuration[0]/Items[34]/Item[0]/PID,attributes,"{""pt"": ""11"", ""uid"": ""3lSoGe""}"
+/Configuration[0]/Items[34]/Item[0]/PID,text,
+/Configuration[0]/Items[35]/Item,attributes,"{""ItemType"": ""FuelLoggableItem""}"
+/Configuration[0]/Items[35]/Item[0]/PID,attributes,"{""pt"": ""11"", ""uid"": ""lu80Qi""}"
+/Configuration[0]/Items[35]/Item[0]/PID,text,
+/Configuration[0]/Items[36]/Item,attributes,"{""ItemType"": ""FuelLoggableItem""}"
+/Configuration[0]/Items[36]/Item[0]/PID,attributes,"{""pt"": ""11"", ""uid"": ""IW4GkF""}"
+/Configuration[0]/Items[36]/Item[0]/PID,text,
+/Configuration[0]/Items[37]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[37]/Item[0]/PID,attributes,"{""pt"": ""2"", ""uid"": ""pw7WOX""}"
+/Configuration[0]/Items[37]/Item[0]/PID,text,
+/Configuration[0]/Items[38]/Item,attributes,"{""ItemType"": ""PIDLoggableItem""}"
+/Configuration[0]/Items[38]/Item[0]/PID,attributes,"{""pt"": ""17"", ""uid"": ""yqhhvF""}"
+/Configuration[0]/Items[38]/Item[0]/PID,text,
+/Configuration[1]/CsvFileSettings[0]/TimeColumnFormat,text,Seconds
+/Configuration[1]/CsvFileSettings[1]/Precision,text,0

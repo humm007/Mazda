@@ -1,0 +1,4 @@
+﻿Recording date,Approximate start time (UK),Stage,Recording length (seconds),Mean DPF differential pressure at idle (kPa),Mean DPF differential pressure near 2000 rpm (kPa),Mean mass airflow at idle (g/s),Mean mass airflow near 2000 rpm (g/s),Mean coolant temperature at idle (deg C),PM_ACC at end of log (g/L),PM_GEN at end of log (g/L),REG_DIS at end of log (km),DPF_REG_CNT at end of log
+2026-12-14,13:50,Before static regeneration,332,2.479,5.263,4.47,9.117,83.861,9.92,24.4,879.0,105.0
+2026-12-14,15:56,After static regeneration,333,0.246,0.656,4.285,10.063,95.815,0.02,16.43,879.0,105.0
+2026-12-14,19:22,"After oil change, idle recording",135,0.224,,4.322,,72.421,0.15,16.612,880.125,105.0

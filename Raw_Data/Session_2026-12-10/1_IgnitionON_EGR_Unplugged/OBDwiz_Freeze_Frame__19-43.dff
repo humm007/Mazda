@@ -1,0 +1,359 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<doc culture="" version="1.10">
+  <Frames>
+    <Frame>
+      <EcuId>7E0</EcuId>
+      <TroubleCode>
+        <RawCode>0101</RawCode>
+        <Status>Stored</Status>
+        <EcuId>7E0</EcuId>
+        <ECU>ECM-EngineControl</ECU>
+        <Description>Mass or Volume Air Flow Sensor "A" Circuit Range/Performance</Description>
+      </TroubleCode>
+      <Data>
+        <Response>
+          <Response>
+            <PID pt="1" uid="04" />
+            <Time>5251011304273206815</Time>
+            <ValueMetric>0.392156862745098</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="05" />
+            <Time>5251011304274168466</Time>
+            <ValueMetric>85</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="0C" />
+            <Time>5251011304274804466</Time>
+            <ValueMetric>1068.75</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="0D" />
+            <Time>5251011304275767911</Time>
+            <ValueMetric>63</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="0F" />
+            <Time>5251011304276730093</Time>
+            <ValueMetric>15</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="10" />
+            <Time>5251011304277630064</Time>
+            <ValueMetric>19.7665369649805</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="11" />
+            <Time>5251011304278634712</Time>
+            <ValueMetric>81.5686274509804</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="1F" />
+            <Time>5251011304279291174</Time>
+            <ValueMetric>4194</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="23" />
+            <Time>5251011304280247277</Time>
+            <ValueMetric>38710</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="2F" />
+            <Time>5251011304281200925</Time>
+            <ValueMetric>23.5294117647059</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="30" />
+            <Time>5251011304282154830</Time>
+            <ValueMetric>14</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="31" />
+            <Time>5251011304283129527</Time>
+            <ValueMetric>1108</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="33" />
+            <Time>5251011304283766882</Time>
+            <ValueMetric>101</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="42" />
+            <Time>5251011304284743501</Time>
+            <ValueMetric>13.847</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="45" />
+            <Time>5251011304285682175</Time>
+            <ValueMetric>82.3529411764706</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="46" />
+            <Time>5251011304286641285</Time>
+            <ValueMetric>15</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="49" />
+            <Time>5251011304287610683</Time>
+            <ValueMetric>0</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="4A" />
+            <Time>5251011304288253631</Time>
+            <ValueMetric>0</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="4C" />
+            <Time>5251011304289201415</Time>
+            <ValueMetric>82.3529411764706</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="51" />
+            <Time>5251011304290171565</Time>
+            <ValueMetric>4</ValueMetric>
+            <ValueDescription>Diesel</ValueDescription>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="59" />
+            <Time>5251011304291073042</Time>
+            <ValueMetric>38710</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="5A" />
+            <Time>5251011304292036847</Time>
+            <ValueMetric>0</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="5C" />
+            <Time>5251011304292737908</Time>
+            <ValueMetric>89</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="67" />
+            <Time>5251011304293692733</Time>
+            <ValueMetric>3</ValueMetric>
+          </Response>
+          <Response>
+            <PID pt="1" uid="67.1" />
+            <Time>5251011304293692733</Time>
+            <ValueMetric>85</ValueMetric>
+          </Response>
+          <Response>
+            <PID pt="1" uid="67.2" />
+            <Time>5251011304293692733</Time>
+            <ValueMetric>135</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="6C" />
+            <Time>5251011304294811553</Time>
+            <ValueMetric>3</ValueMetric>
+          </Response>
+          <Response>
+            <PID pt="1" uid="6C.1" />
+            <Time>5251011304294811553</Time>
+            <ValueMetric>82.3529411764706</ValueMetric>
+          </Response>
+          <Response>
+            <PID pt="1" uid="6C.2" />
+            <Time>5251011304294811553</Time>
+            <ValueMetric>82.3529411764706</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="6D" />
+            <Time>5251011304295708908</Time>
+            <ValueMetric>7</ValueMetric>
+          </Response>
+          <Response>
+            <PID pt="1" uid="6D.1" />
+            <Time>5251011304295708908</Time>
+            <ValueMetric>40000</ValueMetric>
+          </Response>
+          <Response>
+            <PID pt="1" uid="6D.2" />
+            <Time>5251011304295708908</Time>
+            <ValueMetric>38780</ValueMetric>
+          </Response>
+          <Response>
+            <PID pt="1" uid="6D.3" />
+            <Time>5251011304295708908</Time>
+            <ValueMetric>51</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="6F" />
+            <Time>5251011304296672881</Time>
+            <ValueMetric>12</ValueMetric>
+          </Response>
+          <Response>
+            <PID pt="1" uid="6F.1" />
+            <Time>5251011304296672881</Time>
+            <ValueMetric>104</ValueMetric>
+          </Response>
+          <Response>
+            <PID pt="1" uid="6F.2" />
+            <Time>5251011304296672881</Time>
+            <ValueMetric>104</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="70" />
+            <Time>5251011304297368363</Time>
+            <ValueMetric>7</ValueMetric>
+          </Response>
+          <Response>
+            <PID pt="1" uid="70.1" />
+            <Time>5251011304297368363</Time>
+            <ValueMetric>121.71875</ValueMetric>
+          </Response>
+          <Response>
+            <PID pt="1" uid="70.2" />
+            <Time>5251011304297368363</Time>
+            <ValueMetric>108.125</ValueMetric>
+          </Response>
+          <Response>
+            <PID pt="1" uid="70.5" />
+            <Time>5251011304297368363</Time>
+            <ValueMetric>1</ValueMetric>
+            <ValueDescription>Boost A Control Open Loop (no fault present)</ValueDescription>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="73" />
+            <Time>5251011304298269550</Time>
+            <ValueMetric>1</ValueMetric>
+          </Response>
+          <Response>
+            <PID pt="1" uid="73.1" />
+            <Time>5251011304298269550</Time>
+            <ValueMetric>130.8</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="77" />
+            <Time>5251011304299479393</Time>
+            <ValueMetric>3</ValueMetric>
+          </Response>
+          <Response>
+            <PID pt="1" uid="77.1" />
+            <Time>5251011304299479393</Time>
+            <ValueMetric>-40</ValueMetric>
+          </Response>
+          <Response>
+            <PID pt="1" uid="77.2" />
+            <Time>5251011304299479393</Time>
+            <ValueMetric>13</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="78" />
+            <Time>5251011304300416979</Time>
+            <ValueMetric>15</ValueMetric>
+          </Response>
+          <Response>
+            <PID pt="1" uid="78.1" />
+            <Time>5251011304300416979</Time>
+            <ValueMetric>234.4</ValueMetric>
+          </Response>
+          <Response>
+            <PID pt="1" uid="78.2" />
+            <Time>5251011304300416979</Time>
+            <ValueMetric>211</ValueMetric>
+          </Response>
+          <Response>
+            <PID pt="1" uid="78.3" />
+            <Time>5251011304300416979</Time>
+            <ValueMetric>249.1</ValueMetric>
+          </Response>
+          <Response>
+            <PID pt="1" uid="78.4" />
+            <Time>5251011304300416979</Time>
+            <ValueMetric>-40</ValueMetric>
+          </Response>
+        </Response>
+        <Response>
+          <Response>
+            <PID pt="1" uid="7A" />
+            <Time>5251011304301311820</Time>
+            <ValueMetric>1</ValueMetric>
+          </Response>
+          <Response>
+            <PID pt="1" uid="7A.1" />
+            <Time>5251011304301311820</Time>
+            <ValueMetric>3.29</ValueMetric>
+          </Response>
+        </Response>
+      </Data>
+      <MonitorStatusInfo>
+        <Statuses>
+          <MonitorStatusInfo>
+            <EcuId>7E0</EcuId>
+            <EcuName>ECM-EngineControl</EcuName>
+            <MILOn>False</MILOn>
+            <NumberOfTroubleCodes>1</NumberOfTroubleCodes>
+            <Status>
+              <RawByte1>14</RawByte1>
+              <RawByte2>233</RawByte2>
+              <RawByte3>1</RawByte3>
+            </Status>
+          </MonitorStatusInfo>
+        </Statuses>
+      </MonitorStatusInfo>
+      <DTCSnapshotRecordNumber>0</DTCSnapshotRecordNumber>
+    </Frame>
+  </Frames>
+</doc>

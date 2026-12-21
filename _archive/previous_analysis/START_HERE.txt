@@ -1,0 +1,23 @@
+START HERE - Mazda diagnostic evidence, 7 December 2026
+
+Analysis/Detailed_Diagnostic_Report.pdf : readable full assessment and next steps.
+Analysis/Detailed_Diagnostic_Report.html : same assessment plus searchable per-channel tables.
+Analysis/Detailed_Diagnostic_Report.txt : plain-text assessment.
+Analysis/Garage_Booking_Brief.txt : short handover for a Mazda diesel specialist.
+Analysis/raw_manifest.csv and .json : every original path, renamed copy, size and SHA-256.
+Analysis/Raw_Data_Final_Integrity_Check.json : copied and source files checked against capture hashes.
+
+Raw_Data/FORScan : original-byte DTC text, CSVs, FSL native replays and PID configurations.
+Raw_Data/OBDwiz : original-byte native SQLite logs, CSVs, XML reports/snapshots and configuration.
+
+Ignition_ON_Engine_OFF = RPM zero in available live data; SSU condition also follows test context.
+Engine_ON_Cold_Running = live running data, not fully warm.
+Mixed_Engine_OFF... = engine-off section followed by running; do not treat whole file as running.
+Historical_Freeze_Frame = older fault-event data, regardless of when the file was saved.
+Configuration = selected channels/profile only, not extra measurements.
+
+Copies were renamed only. Contents of original source files and raw copies were not changed.
+All decoded tables, figures and interpretation live in Analysis, outside Raw_Data.
+The proprietary FORScan FSL files are preserved for native replay; numeric review uses their associated CSV exports.
+OBDwiz native logs were read as SQLite with mode=ro and decoded with their stored PID metadata.
+No DTC clear, service reset, actuator command, programming or vehicle communication was performed by this preservation/analysis process.

@@ -1,0 +1,9 @@
+path,kind,value
+/doc,attributes,"{""culture"": """", ""version"": ""1.00""}"
+/doc[0]/Statuses[0]/MonitorStatusInfo[0]/EcuId,text,7E0
+/doc[0]/Statuses[0]/MonitorStatusInfo[1]/EcuName,text,ECM-EngineControl
+/doc[0]/Statuses[0]/MonitorStatusInfo[2]/MILOn,text,False
+/doc[0]/Statuses[0]/MonitorStatusInfo[3]/NumberOfTroubleCodes,text,1
+/doc[0]/Statuses[0]/MonitorStatusInfo[4]/Status[0]/RawByte1,text,14
+/doc[0]/Statuses[0]/MonitorStatusInfo[4]/Status[1]/RawByte2,text,233
+/doc[0]/Statuses[0]/MonitorStatusInfo[4]/Status[2]/RawByte3,text,1

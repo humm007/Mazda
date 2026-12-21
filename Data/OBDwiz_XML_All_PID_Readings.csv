@@ -1,0 +1,384 @@
+file,xml_path,pid_type,pid_uid,description,metric_unit,value_metric_text
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,0D,Vehicle speed,km/h,0
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,10,Mass air flow rate,g/s,11.4396887159533
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,04,Calculated load value,%,19.6078431372549
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,05,Engine coolant temperature,°C,34
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,0B,Intake manifold absolute pressure,kPa,90
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,0C,Engine RPM,RPM,802.5
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,0F,Intake air temperature,°C,11
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,11,Absolute throttle position,%,10.9803921568627
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,1C,OBD requirements to which vehicle or engine is certified,,6
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,1F,Time since engine start,s,98
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,21,Distance with MIL active,km,791
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,23,Fuel rail pressure,kPa,50330
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,2F,Fuel level,%,16.8627450980392
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,30,Number of warm-ups since DTCs cleared,,28
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,31,Distance since DTCs cleared,km,2017
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,33,Barometric pressure,kPa,104
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,42,Control module voltage,V,13.863
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,45,Relative intake throttle position,%,11.3725490196078
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,46,Ambient air temperature,C,11
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,47,Absolute throttle position B,%,10.5882352941176
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,49,Accelerator pedal position D,%,0
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,4A,Accelerator pedal position E,%,0
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,4C,Commanded intake throttle control,%,10.9803921568627
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,51,Fuel type,,4
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,59,Absolute fuel rail pressure,kPa,49940
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,5A,Relative accelerator pedal position,%,0
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,5C,Engine oil temperature,°C,35
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,5D,Fuel injection timing,deg,-1.3515625
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,66,MAF support/capability field,encoded,1
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,66.1,Mass air flow sensor A,g/s,16.59375
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,67,Coolant-temperature support/capability field,encoded,3
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,67.1,Engine coolant temperature 1,°C,34
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,67.2,Engine coolant temperature 2,°C,135
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,68,Intake-temperature support/capability field,encoded,6
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,68.2,"Intake air temperature, sensor 1",C,11
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,68.3,"Intake air temperature, sensor 2",C,19
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,69,EGR support/capability field,encoded,63
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,69.1,Commanded EGR A duty cycle/position,%,0
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,69.2,EGR A actual position alias,%,100
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,69.3,EGR A error,%,99.21875
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,69.4,Commanded EGR B duty cycle/position,%,0
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,69.5,EGR B actual position alias,%,100
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,69.6,EGR B error,%,99.21875
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,6C,Throttle support/capability field,encoded,3
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,6C.1,Commanded throttle A,%,11.3725490196078
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,6C.2,Relative throttle A,%,11.7647058823529
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,6D,Fuel-pressure support/capability field,encoded,7
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,6D.1,Commanded fuel rail pressure A,kPa,50080
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,6D.2,Actual fuel rail pressure A,kPa,50040
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,6D.3,Fuel rail temperature A,C,18
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,6F,Compressor-inlet-pressure support/capability field,encoded,12
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,6F.1,Turbo compressor inlet pressure A,kPa,104
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,6F.2,Turbo compressor inlet pressure B,kPa,104
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,70,Boost control support/capability field,encoded,7
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,70.1,Commanded boost pressure A,kPa,92.28125
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,70.2,Actual boost pressure A,kPa,91.8125
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,70.5,Boost control A status,encoded,1
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,72,Wastegate support/capability field,encoded,3
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,72.1,Commanded wastegate A,%,0
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,72.2,Wastegate A position,%,17.2549019607843
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,73,Exhaust-pressure support/capability field,encoded,1
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,73.1,Absolute exhaust pressure bank 1 sensor 1,kPa,122.77
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,77,Charge-air-temperature support/capability field,encoded,3
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,77.1,Charge air cooler temperature sensor 1,C,-40
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,77.2,Charge air cooler temperature sensor 2,C,12
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,78,Exhaust-temperature support/capability field,encoded,15
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,78.1,Exhaust gas temperature sensor 1,C,123.5
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,78.2,Exhaust gas temperature sensor 2,C,85.2
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,78.3,Exhaust gas temperature sensor 3,C,83.1
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,78.4,Exhaust gas temperature sensor 4,C,-40
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,7A,DPF support/capability field,encoded,1
+Engine_ON_Cold_Running__Data_Grid.dgf,/doc/Row/PIDResponse,1,7A.1,DPF bank 1 delta pressure,kPa,6.31
+Engine_Running_Session__Trouble_Codes.dtc,/doc/AdditionalInformation/PIDResults/PIDResult/Response,1,21,Distance with MIL active,km,791
+Engine_Running_Session__Trouble_Codes.dtc,/doc/AdditionalInformation/PIDResults/PIDResult/Response,1,30,Number of warm-ups since DTCs cleared,,28
+Engine_Running_Session__Trouble_Codes.dtc,/doc/AdditionalInformation/PIDResults/PIDResult/Response,1,31,Distance since DTCs cleared,km,2017
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,04,Calculated load value,%,0.392156862745098
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,05,Engine coolant temperature,°C,85
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,0C,Engine RPM,RPM,1068.75
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,0D,Vehicle speed,km/h,63
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,0F,Intake air temperature,°C,15
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,10,Mass air flow rate,g/s,19.7665369649805
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,11,Absolute throttle position,%,81.5686274509804
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,1F,Time since engine start,s,4194
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,23,Fuel rail pressure,kPa,38710
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,2F,Fuel level,%,23.5294117647059
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,30,Number of warm-ups since DTCs cleared,,14
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,31,Distance since DTCs cleared,km,1108
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,33,Barometric pressure,kPa,101
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,42,Control module voltage,V,13.847
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,45,Relative intake throttle position,%,82.3529411764706
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,46,Ambient air temperature,C,15
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,49,Accelerator pedal position D,%,0
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,4A,Accelerator pedal position E,%,0
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,4C,Commanded intake throttle control,%,82.3529411764706
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,51,Fuel type,,4
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,59,Absolute fuel rail pressure,kPa,38710
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,5A,Relative accelerator pedal position,%,0
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,5C,Engine oil temperature,°C,89
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,67,Coolant-temperature support/capability field,encoded,3
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,67.1,Engine coolant temperature 1,°C,85
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,67.2,Engine coolant temperature 2,°C,135
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,6C,Throttle support/capability field,encoded,3
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,6C.1,Commanded throttle A,%,82.3529411764706
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,6C.2,Relative throttle A,%,82.3529411764706
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,6D,Fuel-pressure support/capability field,encoded,7
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,6D.1,Commanded fuel rail pressure A,kPa,40000
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,6D.2,Actual fuel rail pressure A,kPa,38780
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,6D.3,Fuel rail temperature A,C,51
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,6F,Compressor-inlet-pressure support/capability field,encoded,12
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,6F.1,Turbo compressor inlet pressure A,kPa,104
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,6F.2,Turbo compressor inlet pressure B,kPa,104
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,70,Boost control support/capability field,encoded,7
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,70.1,Commanded boost pressure A,kPa,121.71875
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,70.2,Actual boost pressure A,kPa,108.125
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,70.5,Boost control A status,encoded,1
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,73,Exhaust-pressure support/capability field,encoded,1
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,73.1,Absolute exhaust pressure bank 1 sensor 1,kPa,130.8
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,77,Charge-air-temperature support/capability field,encoded,3
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,77.1,Charge air cooler temperature sensor 1,C,-40
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,77.2,Charge air cooler temperature sensor 2,C,13
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,78,Exhaust-temperature support/capability field,encoded,15
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,78.1,Exhaust gas temperature sensor 1,C,234.4
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,78.2,Exhaust gas temperature sensor 2,C,211
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,78.3,Exhaust gas temperature sensor 3,C,249.1
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,78.4,Exhaust gas temperature sensor 4,C,-40
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,7A,DPF support/capability field,encoded,1
+Historical_Freeze_Frame__Saved_Engine_OFF.dff,/doc/Frames/Frame/Data/Response/Response,1,7A.1,DPF bank 1 delta pressure,kPa,3.29
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,04,Calculated load value,%,0.392156862745098
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,05,Engine coolant temperature,°C,85
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,0C,Engine RPM,RPM,1068.75
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,0D,Vehicle speed,km/h,63
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,0F,Intake air temperature,°C,15
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,10,Mass air flow rate,g/s,19.7665369649805
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,11,Absolute throttle position,%,81.5686274509804
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,1F,Time since engine start,s,4194
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,23,Fuel rail pressure,kPa,38710
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,2F,Fuel level,%,23.5294117647059
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,30,Number of warm-ups since DTCs cleared,,14
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,31,Distance since DTCs cleared,km,1108
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,33,Barometric pressure,kPa,101
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,42,Control module voltage,V,13.847
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,45,Relative intake throttle position,%,82.3529411764706
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,46,Ambient air temperature,C,15
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,49,Accelerator pedal position D,%,0
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,4A,Accelerator pedal position E,%,0
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,4C,Commanded intake throttle control,%,82.3529411764706
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,51,Fuel type,,4
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,59,Absolute fuel rail pressure,kPa,38710
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,5A,Relative accelerator pedal position,%,0
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,5C,Engine oil temperature,°C,89
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,67,Coolant-temperature support/capability field,encoded,3
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,67.1,Engine coolant temperature 1,°C,85
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,67.2,Engine coolant temperature 2,°C,135
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,6C,Throttle support/capability field,encoded,3
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,6C.1,Commanded throttle A,%,82.3529411764706
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,6C.2,Relative throttle A,%,82.3529411764706
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,6D,Fuel-pressure support/capability field,encoded,7
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,6D.1,Commanded fuel rail pressure A,kPa,40000
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,6D.2,Actual fuel rail pressure A,kPa,38780
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,6D.3,Fuel rail temperature A,C,51
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,6F,Compressor-inlet-pressure support/capability field,encoded,12
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,6F.1,Turbo compressor inlet pressure A,kPa,104
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,6F.2,Turbo compressor inlet pressure B,kPa,104
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,70,Boost control support/capability field,encoded,7
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,70.1,Commanded boost pressure A,kPa,121.71875
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,70.2,Actual boost pressure A,kPa,108.125
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,70.5,Boost control A status,encoded,1
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,73,Exhaust-pressure support/capability field,encoded,1
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,73.1,Absolute exhaust pressure bank 1 sensor 1,kPa,130.8
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,77,Charge-air-temperature support/capability field,encoded,3
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,77.1,Charge air cooler temperature sensor 1,C,-40
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,77.2,Charge air cooler temperature sensor 2,C,13
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,78,Exhaust-temperature support/capability field,encoded,15
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,78.1,Exhaust gas temperature sensor 1,C,234.4
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,78.2,Exhaust gas temperature sensor 2,C,211
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,78.3,Exhaust gas temperature sensor 3,C,249.1
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,78.4,Exhaust gas temperature sensor 4,C,-40
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,7A,DPF support/capability field,encoded,1
+Historical_Freeze_Frame__Saved_Running_Session.dff,/doc/Frames/Frame/Data/Response/Response,1,7A.1,DPF bank 1 delta pressure,kPa,3.29
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,0D,Vehicle speed,km/h,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,10,Mass air flow rate,g/s,0.622568093385214
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,04,Calculated load value,%,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,05,Engine coolant temperature,°C,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,0B,Intake manifold absolute pressure,kPa,100
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,0C,Engine RPM,RPM,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,0F,Intake air temperature,°C,13
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,11,Absolute throttle position,%,91.7647058823529
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,1C,OBD requirements to which vehicle or engine is certified,,6
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,1F,Time since engine start,s,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,21,Distance with MIL active,km,791
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,23,Fuel rail pressure,kPa,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,2F,Fuel level,%,16.8627450980392
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,30,Number of warm-ups since DTCs cleared,,28
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,31,Distance since DTCs cleared,km,2017
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,33,Barometric pressure,kPa,104
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,42,Control module voltage,V,11.816
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,45,Relative intake throttle position,%,92.156862745098
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,46,Ambient air temperature,C,13
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,47,Absolute throttle position B,%,91.7647058823529
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,49,Accelerator pedal position D,%,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,4A,Accelerator pedal position E,%,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,4C,Commanded intake throttle control,%,82.3529411764706
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,51,Fuel type,,4
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,59,Absolute fuel rail pressure,kPa,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,5A,Relative accelerator pedal position,%,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,5C,Engine oil temperature,°C,10
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,5D,Fuel injection timing,deg,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,66,MAF support/capability field,encoded,1
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,66.1,Mass air flow sensor A,g/s,0.625
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,67,Coolant-temperature support/capability field,encoded,3
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,67.1,Engine coolant temperature 1,°C,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,67.2,Engine coolant temperature 2,°C,135
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,68,Intake-temperature support/capability field,encoded,6
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,68.2,"Intake air temperature, sensor 1",C,13
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,68.3,"Intake air temperature, sensor 2",C,10
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,69,EGR support/capability field,encoded,63
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,69.1,Commanded EGR A duty cycle/position,%,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,69.2,EGR A actual position alias,%,100
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,69.3,EGR A error,%,99.21875
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,69.4,Commanded EGR B duty cycle/position,%,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,69.5,EGR B actual position alias,%,100
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,69.6,EGR B error,%,99.21875
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,6C,Throttle support/capability field,encoded,3
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,6C.1,Commanded throttle A,%,82.3529411764706
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,6C.2,Relative throttle A,%,92.5490196078431
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,6D,Fuel-pressure support/capability field,encoded,7
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,6D.1,Commanded fuel rail pressure A,kPa,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,6D.2,Actual fuel rail pressure A,kPa,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,6D.3,Fuel rail temperature A,C,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,6F,Compressor-inlet-pressure support/capability field,encoded,12
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,6F.1,Turbo compressor inlet pressure A,kPa,104
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,6F.2,Turbo compressor inlet pressure B,kPa,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,70,Boost control support/capability field,encoded,7
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,70.1,Commanded boost pressure A,kPa,50
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,70.2,Actual boost pressure A,kPa,103.84375
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,70.5,Boost control A status,encoded,1
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,72,Wastegate support/capability field,encoded,3
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,72.1,Commanded wastegate A,%,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,72.2,Wastegate A position,%,85.0980392156863
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,73,Exhaust-pressure support/capability field,encoded,1
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,73.1,Absolute exhaust pressure bank 1 sensor 1,kPa,105.13
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,77,Charge-air-temperature support/capability field,encoded,3
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,77.1,Charge air cooler temperature sensor 1,C,-40
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,77.2,Charge air cooler temperature sensor 2,C,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,78,Exhaust-temperature support/capability field,encoded,15
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,78.1,Exhaust gas temperature sensor 1,C,3.5
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,78.2,Exhaust gas temperature sensor 2,C,50
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,78.3,Exhaust gas temperature sensor 3,C,50
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,78.4,Exhaust gas temperature sensor 4,C,-40
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,7A,DPF support/capability field,encoded,1
+Ignition_ON_Engine_OFF__Data_Grid.dgf,/doc/Row/PIDResponse,1,7A.1,DPF bank 1 delta pressure,kPa,-0.08
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/TroubleCodes/AdditionalInformation/PIDResults/PIDResult/Response,1,21,Distance with MIL active,km,791
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/TroubleCodes/AdditionalInformation/PIDResults/PIDResult/Response,1,30,Number of warm-ups since DTCs cleared,,28
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/TroubleCodes/AdditionalInformation/PIDResults/PIDResult/Response,1,31,Distance since DTCs cleared,km,2017
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,04,Calculated load value,%,0.392156862745098
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,05,Engine coolant temperature,°C,85
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,0C,Engine RPM,RPM,1068.75
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,0D,Vehicle speed,km/h,63
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,0F,Intake air temperature,°C,15
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,10,Mass air flow rate,g/s,19.7665369649805
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,11,Absolute throttle position,%,81.5686274509804
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,1F,Time since engine start,s,4194
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,23,Fuel rail pressure,kPa,38710
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,2F,Fuel level,%,23.5294117647059
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,30,Number of warm-ups since DTCs cleared,,14
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,31,Distance since DTCs cleared,km,1108
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,33,Barometric pressure,kPa,101
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,42,Control module voltage,V,13.847
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,45,Relative intake throttle position,%,82.3529411764706
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,46,Ambient air temperature,C,15
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,49,Accelerator pedal position D,%,0
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,4A,Accelerator pedal position E,%,0
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,4C,Commanded intake throttle control,%,82.3529411764706
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,51,Fuel type,,4
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,59,Absolute fuel rail pressure,kPa,38710
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,5A,Relative accelerator pedal position,%,0
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,5C,Engine oil temperature,°C,89
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,67,Coolant-temperature support/capability field,encoded,3
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,67.1,Engine coolant temperature 1,°C,85
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,67.2,Engine coolant temperature 2,°C,135
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,6C,Throttle support/capability field,encoded,3
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,6C.1,Commanded throttle A,%,82.3529411764706
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,6C.2,Relative throttle A,%,82.3529411764706
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,6D,Fuel-pressure support/capability field,encoded,7
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,6D.1,Commanded fuel rail pressure A,kPa,40000
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,6D.2,Actual fuel rail pressure A,kPa,38780
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,6D.3,Fuel rail temperature A,C,51
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,6F,Compressor-inlet-pressure support/capability field,encoded,12
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,6F.1,Turbo compressor inlet pressure A,kPa,104
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,6F.2,Turbo compressor inlet pressure B,kPa,104
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,70,Boost control support/capability field,encoded,7
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,70.1,Commanded boost pressure A,kPa,121.71875
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,70.2,Actual boost pressure A,kPa,108.125
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,70.5,Boost control A status,encoded,1
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,73,Exhaust-pressure support/capability field,encoded,1
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,73.1,Absolute exhaust pressure bank 1 sensor 1,kPa,130.8
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,77,Charge-air-temperature support/capability field,encoded,3
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,77.1,Charge air cooler temperature sensor 1,C,-40
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,77.2,Charge air cooler temperature sensor 2,C,13
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,78,Exhaust-temperature support/capability field,encoded,15
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,78.1,Exhaust gas temperature sensor 1,C,234.4
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,78.2,Exhaust gas temperature sensor 2,C,211
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,78.3,Exhaust gas temperature sensor 3,C,249.1
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,78.4,Exhaust gas temperature sensor 4,C,-40
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,7A,DPF support/capability field,encoded,1
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/FreezeFrame/Frames/Frame/Data/Response/Response,1,7A.1,DPF bank 1 delta pressure,kPa,3.29
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,04,Calculated load value,%,0
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,05,Engine coolant temperature,°C,9
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,0B,Intake manifold absolute pressure,kPa,100
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,0C,Engine RPM,RPM,0
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,0D,Vehicle speed,km/h,0
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,0F,Intake air temperature,°C,13
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,10,Mass air flow rate,g/s,0.622568093385214
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,11,Absolute throttle position,%,91.7647058823529
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,1C,OBD requirements to which vehicle or engine is certified,,6
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,1F,Time since engine start,s,0
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,21,Distance with MIL active,km,791
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,23,Fuel rail pressure,kPa,0
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,2F,Fuel level,%,16.8627450980392
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,30,Number of warm-ups since DTCs cleared,,28
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,31,Distance since DTCs cleared,km,2017
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,33,Barometric pressure,kPa,104
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,42,Control module voltage,V,11.845
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,45,Relative intake throttle position,%,92.156862745098
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,46,Ambient air temperature,C,13
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,47,Absolute throttle position B,%,91.7647058823529
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,49,Accelerator pedal position D,%,0
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,4A,Accelerator pedal position E,%,0
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,4C,Commanded intake throttle control,%,82.3529411764706
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,4F,External-equipment maximum-range configuration 1,packed configuration,4294967295
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,50,External-equipment airflow-range configuration 2,application-decoded configuration,3.89105058365759
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,51,Fuel type,,4
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,59,Absolute fuel rail pressure,kPa,0
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,5A,Relative accelerator pedal position,%,0
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,5C,Engine oil temperature,°C,10
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,5D,Fuel injection timing,deg,0
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,66,MAF support/capability field,encoded,1
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,66.1,Mass air flow sensor A,g/s,0.625
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,67,Coolant-temperature support/capability field,encoded,3
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,67.1,Engine coolant temperature 1,°C,9
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,67.2,Engine coolant temperature 2,°C,135
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,68,Intake-temperature support/capability field,encoded,6
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,68.2,"Intake air temperature, sensor 1",C,13
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,68.3,"Intake air temperature, sensor 2",C,10
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,69,EGR support/capability field,encoded,63
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,69.1,Commanded EGR A duty cycle/position,%,0
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,69.2,EGR A actual position alias,%,100
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,69.3,EGR A error,%,99.21875
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,69.4,Commanded EGR B duty cycle/position,%,0
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,69.5,EGR B actual position alias,%,100
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,69.6,EGR B error,%,99.21875
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,6C,Throttle support/capability field,encoded,3
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,6C.1,Commanded throttle A,%,82.3529411764706
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,6C.2,Relative throttle A,%,92.5490196078431
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,6D,Fuel-pressure support/capability field,encoded,7
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,6D.1,Commanded fuel rail pressure A,kPa,0
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,6D.2,Actual fuel rail pressure A,kPa,0
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,6D.3,Fuel rail temperature A,C,9
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,6F,Compressor-inlet-pressure support/capability field,encoded,12
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,6F.1,Turbo compressor inlet pressure A,kPa,104
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,6F.2,Turbo compressor inlet pressure B,kPa,0
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,70,Boost control support/capability field,encoded,7
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,70.1,Commanded boost pressure A,kPa,50
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,70.2,Actual boost pressure A,kPa,103.8125
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,70.5,Boost control A status,encoded,1
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,72,Wastegate support/capability field,encoded,3
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,72.1,Commanded wastegate A,%,0
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,72.2,Wastegate A position,%,85.0980392156863
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,73,Exhaust-pressure support/capability field,encoded,1
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,73.1,Absolute exhaust pressure bank 1 sensor 1,kPa,105.12
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,77,Charge-air-temperature support/capability field,encoded,3
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,77.1,Charge air cooler temperature sensor 1,C,-40
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,77.2,Charge air cooler temperature sensor 2,C,9
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,78,Exhaust-temperature support/capability field,encoded,15
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,78.1,Exhaust gas temperature sensor 1,C,3.6
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,78.2,Exhaust gas temperature sensor 2,C,50
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,78.3,Exhaust gas temperature sensor 3,C,50
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,78.4,Exhaust gas temperature sensor 4,C,-40
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,7A,DPF support/capability field,encoded,1
+Ignition_ON_Engine_OFF__Diagnostic_Report.drt,/doc/PIDResults/PIDResult/Response,1,7A.1,DPF bank 1 delta pressure,kPa,-0.08
+Ignition_ON_Engine_OFF__Trouble_Codes.dtc,/doc/AdditionalInformation/PIDResults/PIDResult/Response,1,21,Distance with MIL active,km,791
+Ignition_ON_Engine_OFF__Trouble_Codes.dtc,/doc/AdditionalInformation/PIDResults/PIDResult/Response,1,30,Number of warm-ups since DTCs cleared,,28
+Ignition_ON_Engine_OFF__Trouble_Codes.dtc,/doc/AdditionalInformation/PIDResults/PIDResult/Response,1,31,Distance since DTCs cleared,km,2017

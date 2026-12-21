@@ -1,0 +1,21 @@
+Subject — Mazda3 CK66 JYB | Technical guidance on flashing DPF light and P2458
+
+Hello Mazda UK Customer Relations,
+
+Could you ask your technical team for advice on my Mazda3 Fastback 2.2 SKYACTIV-D, registration CK66 JYB, VIN JMZBN622601501999? The last recorded mileage was 141,243 miles on 14 December 2026. I’m a mechanical and software engineer and can carry out checks and record live data with FORScan.
+
+The car drives normally. FORScan reported successful injector calibration and static regeneration. DPF differential pressure at around 2,000 rpm fell from 5.263 to 0.656 kPa and reported soot (PM_ACC) fell from 9.92 to 0.02 g/L. The regeneration count stayed at 105 and the logged distance since regeneration did not reset. After the oil and filter change and the oil data reset, the DPF light was still flashing and P2458:00-2F was present at key-on. OBDwiz showed no generic codes. The main EGR valve and cooler bypass valve had been replaced with used parts. On 10 December I found both connectors unplugged and reconnected them. Both valves responded to commands on the subsequent warm drives. P0101 was absent after clearing, with limited driving since.
+
+Could you advise on the following for this VIN?
+
+1. What sets and clears P2458:00-2F on this engine? Which Mazda diagnostic readings show why the fault returns at key-on, whether automatic regeneration is inhibited, and whether the static run was recorded by the PCM? Should the regeneration count and distance change after this procedure?
+2. Which checks should I do first, and what reference readings should I expect? In particular, is there a test for the differential pressure sensor and hoses at key-on/engine-off and at warm idle and around 2,000 rpm? Are exhaust temperature readings or soot and ash estimates needed to decide whether the filter needs further work?
+3. How should I confirm the earlier P0101 airflow fault is resolved after reconnecting the EGR valves? Are there specific MAF, intake leak or EGR checks, an EGR initialisation requirement, or a Mazda monitor or drive cycle I should use? Can an incomplete airflow monitor still prevent regeneration?
+4. Based on these readings, when would Mazda recommend another service regeneration, a DPF learned-values reset, or cleaning or replacement? What prerequisites apply, including oil level and possible fuel dilution, and which steps require Mazda diagnostic equipment? The oil was above MAX before the change. What should I monitor if it rises again?
+5. Does the recorded PCM calibration (SHBM-188K2-G, CVN E78B8308) match your records for this VIN, and are there any relevant technical bulletins, service campaigns or software updates?
+6. After correcting the cause, what is Mazda’s procedure for clearing the warning, and what should I record to confirm the repair? I’d like to confirm that the warning stays off, P2458 and P0101 stay clear and automatic regeneration works when due.
+
+The attached one-page report and CSV show the before-and-after readings. I can also provide the original live-data logs, fault reports with freeze frames, and service screenshots.
+
+Kind regards,
+Jabed

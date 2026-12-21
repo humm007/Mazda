@@ -1,0 +1,145 @@
+file,pid_uid,description,metric_unit,current_value_metric,min_metric,mean_metric,max_metric,statistics_samples
+Engine_ON_Cold_Running__Data_Grid.dgf,0D,Vehicle speed,km/h,0,0,0.0,0,19
+Engine_ON_Cold_Running__Data_Grid.dgf,10,Mass air flow rate,g/s,11.4396887159533,9.92217898832685,14.20438255171,19.1050583657588,19
+Engine_ON_Cold_Running__Data_Grid.dgf,04,Calculated load value,%,19.6078431372549,19.6078431372549,22.28758169934639,39.6078431372549,18
+Engine_ON_Cold_Running__Data_Grid.dgf,05,Engine coolant temperature,°C,34,,,,0
+Engine_ON_Cold_Running__Data_Grid.dgf,0B,Intake manifold absolute pressure,kPa,90,80,87.77777777777777,90,18
+Engine_ON_Cold_Running__Data_Grid.dgf,0C,Engine RPM,RPM,802.5,797.25,863.4027777777778,1172.25,18
+Engine_ON_Cold_Running__Data_Grid.dgf,0F,Intake air temperature,°C,11,11,11.0,11,4
+Engine_ON_Cold_Running__Data_Grid.dgf,11,Absolute throttle position,%,10.9803921568627,8.23529411764706,10.370370370370388,12.156862745098,18
+Engine_ON_Cold_Running__Data_Grid.dgf,1C,OBD requirements to which vehicle or engine is certified,,6,,,,0
+Engine_ON_Cold_Running__Data_Grid.dgf,1F,Time since engine start,s,98,98,98.0,98,1
+Engine_ON_Cold_Running__Data_Grid.dgf,21,Distance with MIL active,km,791,,,,0
+Engine_ON_Cold_Running__Data_Grid.dgf,23,Fuel rail pressure,kPa,50330,49070,51214.444444444445,63640,18
+Engine_ON_Cold_Running__Data_Grid.dgf,2F,Fuel level,%,16.8627450980392,16.8627450980392,16.8627450980392,16.8627450980392,1
+Engine_ON_Cold_Running__Data_Grid.dgf,30,Number of warm-ups since DTCs cleared,,28,,,,0
+Engine_ON_Cold_Running__Data_Grid.dgf,31,Distance since DTCs cleared,km,2017,,,,0
+Engine_ON_Cold_Running__Data_Grid.dgf,33,Barometric pressure,kPa,104,104,104.0,104,18
+Engine_ON_Cold_Running__Data_Grid.dgf,42,Control module voltage,V,13.863,13.863,13.863,13.863,1
+Engine_ON_Cold_Running__Data_Grid.dgf,45,Relative intake throttle position,%,11.3725490196078,9.41176470588235,11.394335511982554,14.1176470588235,18
+Engine_ON_Cold_Running__Data_Grid.dgf,46,Ambient air temperature,C,11,11,11.0,11,4
+Engine_ON_Cold_Running__Data_Grid.dgf,47,Absolute throttle position B,%,10.5882352941176,9.01960784313725,10.522875816993444,13.3333333333333,18
+Engine_ON_Cold_Running__Data_Grid.dgf,49,Accelerator pedal position D,%,0,0,2.3529411764705888,18.8235294117647,18
+Engine_ON_Cold_Running__Data_Grid.dgf,4A,Accelerator pedal position E,%,0,0,1.7864923747276669,16.078431372549,18
+Engine_ON_Cold_Running__Data_Grid.dgf,4C,Commanded intake throttle control,%,10.9803921568627,8.23529411764706,11.198257080609999,15.2941176470588,18
+Engine_ON_Cold_Running__Data_Grid.dgf,51,Fuel type,,4,,,,0
+Engine_ON_Cold_Running__Data_Grid.dgf,59,Absolute fuel rail pressure,kPa,49940,41820,49928.333333333336,55760,18
+Engine_ON_Cold_Running__Data_Grid.dgf,5A,Relative accelerator pedal position,%,0,0,2.026143790849672,10.5882352941176,18
+Engine_ON_Cold_Running__Data_Grid.dgf,5C,Engine oil temperature,°C,35,35,35.0,35,1
+Engine_ON_Cold_Running__Data_Grid.dgf,5D,Fuel injection timing,deg,-1.3515625,-1.890625,-1.2717013888888888,0.1640625,18
+Engine_ON_Cold_Running__Data_Grid.dgf,66,MAF support/capability field,encoded,1,1,1.0,1,18
+Engine_ON_Cold_Running__Data_Grid.dgf,66.1,Mass air flow sensor A,g/s,16.59375,10,13.944444444444445,26.40625,18
+Engine_ON_Cold_Running__Data_Grid.dgf,67,Coolant-temperature support/capability field,encoded,3,,,,0
+Engine_ON_Cold_Running__Data_Grid.dgf,67.1,Engine coolant temperature 1,°C,34,,,,0
+Engine_ON_Cold_Running__Data_Grid.dgf,67.2,Engine coolant temperature 2,°C,135,,,,0
+Engine_ON_Cold_Running__Data_Grid.dgf,68,Intake-temperature support/capability field,encoded,6,6,6.0,6,1
+Engine_ON_Cold_Running__Data_Grid.dgf,68.2,"Intake air temperature, sensor 1",C,11,11,11.0,11,1
+Engine_ON_Cold_Running__Data_Grid.dgf,68.3,"Intake air temperature, sensor 2",C,19,19,19.0,19,1
+Engine_ON_Cold_Running__Data_Grid.dgf,69,EGR support/capability field,encoded,63,63,63.0,63,18
+Engine_ON_Cold_Running__Data_Grid.dgf,69.1,Commanded EGR A duty cycle/position,%,0,0,0.0,0,18
+Engine_ON_Cold_Running__Data_Grid.dgf,69.2,EGR A actual position alias,%,100,100,100.0,100,18
+Engine_ON_Cold_Running__Data_Grid.dgf,69.3,EGR A error,%,99.21875,99.21875,99.21875,99.21875,18
+Engine_ON_Cold_Running__Data_Grid.dgf,69.4,Commanded EGR B duty cycle/position,%,0,0,0.0,0,18
+Engine_ON_Cold_Running__Data_Grid.dgf,69.5,EGR B actual position alias,%,100,100,100.0,100,18
+Engine_ON_Cold_Running__Data_Grid.dgf,69.6,EGR B error,%,99.21875,99.21875,99.21875,99.21875,18
+Engine_ON_Cold_Running__Data_Grid.dgf,6C,Throttle support/capability field,encoded,3,3,3.0,3,18
+Engine_ON_Cold_Running__Data_Grid.dgf,6C.1,Commanded throttle A,%,11.3725490196078,5.49019607843137,12.52723311546839,46.2745098039216,18
+Engine_ON_Cold_Running__Data_Grid.dgf,6C.2,Relative throttle A,%,11.7647058823529,5.88235294117647,11.655773420479278,25.0980392156863,18
+Engine_ON_Cold_Running__Data_Grid.dgf,6D,Fuel-pressure support/capability field,encoded,7,7,7.0,7,18
+Engine_ON_Cold_Running__Data_Grid.dgf,6D.1,Commanded fuel rail pressure A,kPa,50080,40000,49862.22222222222,56570,18
+Engine_ON_Cold_Running__Data_Grid.dgf,6D.2,Actual fuel rail pressure A,kPa,50040,40880,49657.77777777778,56590,18
+Engine_ON_Cold_Running__Data_Grid.dgf,6D.3,Fuel rail temperature A,C,18,18,18.0,18,18
+Engine_ON_Cold_Running__Data_Grid.dgf,6F,Compressor-inlet-pressure support/capability field,encoded,12,12,12.0,12,18
+Engine_ON_Cold_Running__Data_Grid.dgf,6F.1,Turbo compressor inlet pressure A,kPa,104,104,104.0,104,18
+Engine_ON_Cold_Running__Data_Grid.dgf,6F.2,Turbo compressor inlet pressure B,kPa,104,104,104.0,104,18
+Engine_ON_Cold_Running__Data_Grid.dgf,70,Boost control support/capability field,encoded,7,7,7.0,7,18
+Engine_ON_Cold_Running__Data_Grid.dgf,70.1,Commanded boost pressure A,kPa,92.28125,92.28125,99.15972222222223,123.59375,18
+Engine_ON_Cold_Running__Data_Grid.dgf,70.2,Actual boost pressure A,kPa,91.8125,72.8125,90.87847222222223,104.84375,18
+Engine_ON_Cold_Running__Data_Grid.dgf,70.5,Boost control A status,encoded,1,1,1.0,1,18
+Engine_ON_Cold_Running__Data_Grid.dgf,72,Wastegate support/capability field,encoded,3,3,3.0,3,18
+Engine_ON_Cold_Running__Data_Grid.dgf,72.1,Commanded wastegate A,%,0,0,0.0,0,18
+Engine_ON_Cold_Running__Data_Grid.dgf,72.2,Wastegate A position,%,17.2549019607843,17.2549019607843,17.254901960784334,17.2549019607843,18
+Engine_ON_Cold_Running__Data_Grid.dgf,73,Exhaust-pressure support/capability field,encoded,1,1,1.0,1,18
+Engine_ON_Cold_Running__Data_Grid.dgf,73.1,Absolute exhaust pressure bank 1 sensor 1,kPa,122.77,121.23,124.90555555555557,132.77,18
+Engine_ON_Cold_Running__Data_Grid.dgf,77,Charge-air-temperature support/capability field,encoded,3,3,3.0,3,1
+Engine_ON_Cold_Running__Data_Grid.dgf,77.1,Charge air cooler temperature sensor 1,C,-40,-40,-40.0,-40,1
+Engine_ON_Cold_Running__Data_Grid.dgf,77.2,Charge air cooler temperature sensor 2,C,12,12,12.0,12,1
+Engine_ON_Cold_Running__Data_Grid.dgf,78,Exhaust-temperature support/capability field,encoded,15,15,15.0,15,1
+Engine_ON_Cold_Running__Data_Grid.dgf,78.1,Exhaust gas temperature sensor 1,C,123.5,123.5,123.5,123.5,1
+Engine_ON_Cold_Running__Data_Grid.dgf,78.2,Exhaust gas temperature sensor 2,C,85.2,85.2,85.2,85.2,1
+Engine_ON_Cold_Running__Data_Grid.dgf,78.3,Exhaust gas temperature sensor 3,C,83.1,83.1,83.1,83.1,1
+Engine_ON_Cold_Running__Data_Grid.dgf,78.4,Exhaust gas temperature sensor 4,C,-40,-40,-40.0,-40,1
+Engine_ON_Cold_Running__Data_Grid.dgf,7A,DPF support/capability field,encoded,1,1,1.0,1,18
+Engine_ON_Cold_Running__Data_Grid.dgf,7A.1,DPF bank 1 delta pressure,kPa,6.31,5.75,6.532777777777778,10.33,18
+Ignition_ON_Engine_OFF__Data_Grid.dgf,0D,Vehicle speed,km/h,0,0,0.0,0,10
+Ignition_ON_Engine_OFF__Data_Grid.dgf,10,Mass air flow rate,g/s,0.622568093385214,0.622568093385214,0.622568093385214,0.622568093385214,10
+Ignition_ON_Engine_OFF__Data_Grid.dgf,04,Calculated load value,%,0,0,0.0,0,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,05,Engine coolant temperature,°C,9,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,0B,Intake manifold absolute pressure,kPa,100,100,100.0,100,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,0C,Engine RPM,RPM,0,0,0.0,0,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,0F,Intake air temperature,°C,13,13,13.0,13,2
+Ignition_ON_Engine_OFF__Data_Grid.dgf,11,Absolute throttle position,%,91.7647058823529,91.7647058823529,91.76470588235289,91.7647058823529,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,1C,OBD requirements to which vehicle or engine is certified,,6,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,1F,Time since engine start,s,0,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,21,Distance with MIL active,km,791,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,23,Fuel rail pressure,kPa,0,0,0.0,0,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,2F,Fuel level,%,16.8627450980392,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,30,Number of warm-ups since DTCs cleared,,28,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,31,Distance since DTCs cleared,km,2017,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,33,Barometric pressure,kPa,104,104,104.0,104,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,42,Control module voltage,V,11.816,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,45,Relative intake throttle position,%,92.156862745098,92.156862745098,92.156862745098,92.156862745098,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,46,Ambient air temperature,C,13,13,13.0,13,2
+Ignition_ON_Engine_OFF__Data_Grid.dgf,47,Absolute throttle position B,%,91.7647058823529,91.7647058823529,91.76470588235289,91.7647058823529,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,49,Accelerator pedal position D,%,0,0,0.0,0,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,4A,Accelerator pedal position E,%,0,0,0.0,0,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,4C,Commanded intake throttle control,%,82.3529411764706,82.3529411764706,82.35294117647055,82.3529411764706,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,51,Fuel type,,4,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,59,Absolute fuel rail pressure,kPa,0,0,0.0,0,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,5A,Relative accelerator pedal position,%,0,0,0.0,0,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,5C,Engine oil temperature,°C,10,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,5D,Fuel injection timing,deg,0,0,0.0,0,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,66,MAF support/capability field,encoded,1,1,1.0,1,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,66.1,Mass air flow sensor A,g/s,0.625,0.625,0.625,0.625,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,67,Coolant-temperature support/capability field,encoded,3,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,67.1,Engine coolant temperature 1,°C,9,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,67.2,Engine coolant temperature 2,°C,135,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,68,Intake-temperature support/capability field,encoded,6,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,68.2,"Intake air temperature, sensor 1",C,13,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,68.3,"Intake air temperature, sensor 2",C,10,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,69,EGR support/capability field,encoded,63,63,63.0,63,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,69.1,Commanded EGR A duty cycle/position,%,0,0,0.0,0,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,69.2,EGR A actual position alias,%,100,100,100.0,100,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,69.3,EGR A error,%,99.21875,99.21875,99.21875,99.21875,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,69.4,Commanded EGR B duty cycle/position,%,0,0,0.0,0,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,69.5,EGR B actual position alias,%,100,100,100.0,100,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,69.6,EGR B error,%,99.21875,99.21875,99.21875,99.21875,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,6C,Throttle support/capability field,encoded,3,3,3.0,3,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,6C.1,Commanded throttle A,%,82.3529411764706,82.3529411764706,82.35294117647055,82.3529411764706,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,6C.2,Relative throttle A,%,92.5490196078431,92.156862745098,92.33115468409589,92.5490196078431,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,6D,Fuel-pressure support/capability field,encoded,7,7,7.0,7,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,6D.1,Commanded fuel rail pressure A,kPa,0,0,0.0,0,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,6D.2,Actual fuel rail pressure A,kPa,0,0,0.0,0,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,6D.3,Fuel rail temperature A,C,9,9,9.0,9,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,6F,Compressor-inlet-pressure support/capability field,encoded,12,12,12.0,12,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,6F.1,Turbo compressor inlet pressure A,kPa,104,104,104.0,104,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,6F.2,Turbo compressor inlet pressure B,kPa,0,0,0.0,0,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,70,Boost control support/capability field,encoded,7,7,7.0,7,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,70.1,Commanded boost pressure A,kPa,50,50,50.0,50,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,70.2,Actual boost pressure A,kPa,103.84375,103.84375,103.86111111111111,103.90625,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,70.5,Boost control A status,encoded,1,1,1.0,1,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,72,Wastegate support/capability field,encoded,3,3,3.0,3,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,72.1,Commanded wastegate A,%,0,0,0.0,0,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,72.2,Wastegate A position,%,85.0980392156863,85.0980392156863,85.14161220043577,85.4901960784314,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,73,Exhaust-pressure support/capability field,encoded,1,1,1.0,1,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,73.1,Absolute exhaust pressure bank 1 sensor 1,kPa,105.13,105.04,105.09222222222223,105.13,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,77,Charge-air-temperature support/capability field,encoded,3,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,77.1,Charge air cooler temperature sensor 1,C,-40,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,77.2,Charge air cooler temperature sensor 2,C,9,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,78,Exhaust-temperature support/capability field,encoded,15,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,78.1,Exhaust gas temperature sensor 1,C,3.5,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,78.2,Exhaust gas temperature sensor 2,C,50,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,78.3,Exhaust gas temperature sensor 3,C,50,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,78.4,Exhaust gas temperature sensor 4,C,-40,,,,0
+Ignition_ON_Engine_OFF__Data_Grid.dgf,7A,DPF support/capability field,encoded,1,1,1.0,1,9
+Ignition_ON_Engine_OFF__Data_Grid.dgf,7A.1,DPF bank 1 delta pressure,kPa,-0.08,-0.08,-0.07888888888888888,-0.07,9

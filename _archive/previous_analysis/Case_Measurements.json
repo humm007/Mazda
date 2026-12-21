@@ -1,0 +1,453 @@
+{
+  "forscan_recordings": {
+    "Ignition_ON_Engine_OFF__02_PCM_Baseline.csv": {
+      "rows": 2915,
+      "channels_excluding_time": 12,
+      "duration_seconds": 52.555,
+      "rpm_min": 0.0,
+      "rpm_max": 0.0
+    },
+    "Ignition_ON_Engine_OFF__03_PCM_All_Read_PIDs.csv": {
+      "rows": 6732,
+      "channels_excluding_time": 181,
+      "duration_seconds": 121.799,
+      "rpm_min": 0.0,
+      "rpm_max": 0.0
+    },
+    "Ignition_ON_Engine_OFF__04_SSU_Clutch_Test.csv": {
+      "rows": 4251,
+      "channels_excluding_time": 68,
+      "duration_seconds": 68.019,
+      "rpm_min": null,
+      "rpm_max": null,
+      "CLUTCH_SW": [
+        {
+          "seconds": 0.0,
+          "state": "Off"
+        },
+        {
+          "seconds": 11.976,
+          "state": "On"
+        },
+        {
+          "seconds": 21.218,
+          "state": "Off"
+        },
+        {
+          "seconds": 24.414,
+          "state": "On"
+        },
+        {
+          "seconds": 31.626,
+          "state": "Off"
+        },
+        {
+          "seconds": 32.825,
+          "state": "On"
+        },
+        {
+          "seconds": 39.22,
+          "state": "Off"
+        },
+        {
+          "seconds": 40.421,
+          "state": "On"
+        },
+        {
+          "seconds": 47.617,
+          "state": "Off"
+        },
+        {
+          "seconds": 48.815,
+          "state": "On"
+        },
+        {
+          "seconds": 55.626,
+          "state": "Off"
+        },
+        {
+          "seconds": 56.826,
+          "state": "On"
+        },
+        {
+          "seconds": 63.221,
+          "state": "Off"
+        }
+      ],
+      "INHIBIT_SW": [
+        {
+          "seconds": 0.0,
+          "state": "Off"
+        },
+        {
+          "seconds": 14.023,
+          "state": "On"
+        },
+        {
+          "seconds": 18.819,
+          "state": "Off"
+        },
+        {
+          "seconds": 25.214,
+          "state": "On"
+        },
+        {
+          "seconds": 30.011,
+          "state": "Off"
+        },
+        {
+          "seconds": 33.625,
+          "state": "On"
+        },
+        {
+          "seconds": 38.422,
+          "state": "Off"
+        },
+        {
+          "seconds": 41.22,
+          "state": "On"
+        },
+        {
+          "seconds": 46.817,
+          "state": "Off"
+        },
+        {
+          "seconds": 50.014,
+          "state": "On"
+        },
+        {
+          "seconds": 54.411,
+          "state": "Off"
+        },
+        {
+          "seconds": 57.225,
+          "state": "On"
+        },
+        {
+          "seconds": 62.422,
+          "state": "Off"
+        }
+      ]
+    },
+    "Mixed_Engine_OFF_Start_Cold_Idle_Manoeuvre__05_PCM.csv": {
+      "rows": 12486,
+      "channels_excluding_time": 181,
+      "duration_seconds": 225.531,
+      "rpm_min": 0.0,
+      "rpm_max": 1914.0,
+      "RPM(1/min)": {
+        "min_time": 0.0,
+        "max_time": 122.058
+      },
+      "DP_DPF(kPa)": {
+        "min_time": 34.256,
+        "max_time": 122.074
+      },
+      "VPWR(V)": {
+        "min_time": 34.097,
+        "max_time": 40.484
+      },
+      "VSS(km/h)": {
+        "min_time": 2.124,
+        "max_time": 196.849
+      },
+      "APP_REL(%)": {
+        "min_time": 0.366,
+        "max_time": 122.377
+      },
+      "first_rpm_over_500_seconds": 33.089,
+      "M_GEAR": [
+        {
+          "seconds": 1.712,
+          "state": "Neutral"
+        },
+        {
+          "seconds": 191.118,
+          "state": "Reverse"
+        },
+        {
+          "seconds": 206.023,
+          "state": "Neutral"
+        }
+      ],
+      "CLU_SW": [
+        {
+          "seconds": 0.653,
+          "state": "Off"
+        },
+        {
+          "seconds": 30.518,
+          "state": "On"
+        },
+        {
+          "seconds": 51.92,
+          "state": "Off"
+        },
+        {
+          "seconds": 166.443,
+          "state": "On"
+        },
+        {
+          "seconds": 170.725,
+          "state": "Off"
+        },
+        {
+          "seconds": 179.482,
+          "state": "On"
+        },
+        {
+          "seconds": 222.067,
+          "state": "Off"
+        }
+      ],
+      "REV_SW": [
+        {
+          "seconds": 0.653,
+          "state": "Off"
+        },
+        {
+          "seconds": 192.173,
+          "state": "On"
+        },
+        {
+          "seconds": 207.1,
+          "state": "Off"
+        }
+      ],
+      "DPF_LMP": [
+        {
+          "seconds": 0.717,
+          "state": "On"
+        },
+        {
+          "seconds": 2.891,
+          "state": "Off"
+        },
+        {
+          "seconds": 15.633,
+          "state": "On"
+        },
+        {
+          "seconds": 30.584,
+          "state": "Off"
+        },
+        {
+          "seconds": 34.832,
+          "state": "On"
+        },
+        {
+          "seconds": 39.102,
+          "state": "Off"
+        },
+        {
+          "seconds": 45.498,
+          "state": "On"
+        },
+        {
+          "seconds": 49.81,
+          "state": "Off"
+        },
+        {
+          "seconds": 56.337,
+          "state": "On"
+        },
+        {
+          "seconds": 62.822,
+          "state": "Off"
+        },
+        {
+          "seconds": 67.09,
+          "state": "On"
+        },
+        {
+          "seconds": 71.341,
+          "state": "Off"
+        },
+        {
+          "seconds": 75.583,
+          "state": "On"
+        },
+        {
+          "seconds": 79.808,
+          "state": "Off"
+        },
+        {
+          "seconds": 86.252,
+          "state": "On"
+        },
+        {
+          "seconds": 90.58,
+          "state": "Off"
+        },
+        {
+          "seconds": 97.044,
+          "state": "On"
+        },
+        {
+          "seconds": 101.328,
+          "state": "Off"
+        },
+        {
+          "seconds": 105.552,
+          "state": "On"
+        },
+        {
+          "seconds": 111.946,
+          "state": "Off"
+        },
+        {
+          "seconds": 116.285,
+          "state": "On"
+        },
+        {
+          "seconds": 122.73,
+          "state": "Off"
+        },
+        {
+          "seconds": 129.301,
+          "state": "On"
+        },
+        {
+          "seconds": 135.882,
+          "state": "Off"
+        },
+        {
+          "seconds": 146.986,
+          "state": "On"
+        },
+        {
+          "seconds": 153.512,
+          "state": "Off"
+        },
+        {
+          "seconds": 160.085,
+          "state": "On"
+        },
+        {
+          "seconds": 166.507,
+          "state": "Off"
+        },
+        {
+          "seconds": 170.791,
+          "state": "On"
+        },
+        {
+          "seconds": 173.165,
+          "state": "Off"
+        },
+        {
+          "seconds": 175.259,
+          "state": "On"
+        },
+        {
+          "seconds": 179.546,
+          "state": "Off"
+        },
+        {
+          "seconds": 183.769,
+          "state": "On"
+        },
+        {
+          "seconds": 188.045,
+          "state": "Off"
+        },
+        {
+          "seconds": 192.239,
+          "state": "On"
+        },
+        {
+          "seconds": 196.539,
+          "state": "Off"
+        },
+        {
+          "seconds": 200.768,
+          "state": "On"
+        },
+        {
+          "seconds": 207.164,
+          "state": "Off"
+        },
+        {
+          "seconds": 211.46,
+          "state": "On"
+        },
+        {
+          "seconds": 215.749,
+          "state": "Off"
+        },
+        {
+          "seconds": 222.131,
+          "state": "On"
+        }
+      ],
+      "REG_REQ_A": [
+        {
+          "seconds": 1.92,
+          "state": "Off"
+        }
+      ],
+      "REG_REQ_F": [
+        {
+          "seconds": 1.92,
+          "state": "Off"
+        }
+      ],
+      "movement": {
+        "first_seconds": 196.849,
+        "last_seconds": 198.959,
+        "max_kmh": 1.0
+      }
+    }
+  },
+  "obdwiz_recordings": {
+    "Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg": {
+      "duration_seconds": 56.0224072,
+      "entries": 1679,
+      "channels": 35,
+      "rpm_min": 796.75,
+      "rpm_max": 1367.75,
+      "first_observed_running_seconds": 0.831122,
+      "app_local_start": "2026-12-07 01:19:55.135442"
+    },
+    "Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg": {
+      "duration_seconds": 12.9522856,
+      "entries": 286,
+      "channels": 27,
+      "rpm_min": 0.0,
+      "rpm_max": 0.0,
+      "first_observed_running_seconds": null,
+      "app_local_start": "2026-12-07 00:36:25.315120"
+    },
+    "Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg": {
+      "duration_seconds": 7.9960418,
+      "entries": 175,
+      "channels": 27,
+      "rpm_min": 0.0,
+      "rpm_max": 0.0,
+      "first_observed_running_seconds": null,
+      "app_local_start": "2026-12-07 00:36:55.982782"
+    },
+    "Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg": {
+      "duration_seconds": 8.7470167,
+      "entries": 193,
+      "channels": 27,
+      "rpm_min": 0.0,
+      "rpm_max": 0.0,
+      "first_observed_running_seconds": null,
+      "app_local_start": "2026-12-07 00:37:05.786087"
+    },
+    "Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg": {
+      "duration_seconds": 369.4913462,
+      "entries": 10570,
+      "channels": 35,
+      "rpm_min": 0.0,
+      "rpm_max": 1865.25,
+      "first_observed_running_seconds": 258.658042,
+      "app_local_start": "2026-12-07 01:08:45.437365"
+    }
+  },
+  "all_copies_verified": true,
+  "all_sources_still_identical": true,
+  "files": 32,
+  "bytes": 43997689
+}

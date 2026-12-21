@@ -1,0 +1,14 @@
+module_and_code,description,present_at_request,previously_set,status_lines
+OBD2_PCM DTC P0101-C,P0101 - MAF circuit range/performance problem,False,False,Confirmed - malfunction is confirmed
+PCM DTC P0101:00-68,"P0101 - Mass or Volume Air Flow Sensor ""A"" Circuit Range/Performance",False,True,Previously Set DTC - Not Present at Time of Request | Malfunction Indicator Lamp is Off for this DTC | Test not complete
+PCM DTC P2458:00-2F,P2458 - Particulate Filter Regeneration Duration Bank 1,True,False,DTC Present at Time of Request | Malfunction Indicator Lamp is Off for this DTC
+CMU DTC U0100:00-08,U0100 - Lost Communication With ECM/PCM A,False,True,Previously Set DTC - Not Present at Time of Request | Malfunction Indicator Lamp is Off for this DTC
+ABS DTC C1031:54-68,C1031 - Deflation Detection System,False,True,Missing Calibration | Previously Set DTC - Not Present at Time of Request | Malfunction Indicator Lamp is Off for this DTC | Test not complete
+ABS DTC U0401:00-68,U0401 - Invalid Data Received From ECM/PCM 'A',False,True,Previously Set DTC - Not Present at Time of Request | Malfunction Indicator Lamp is Off for this DTC | Test not complete
+SSU DTC P0830:23-08,P0830 - Clutch Pedal Switch A Circuit,False,True,Signal Stuck Low | Previously Set DTC - Not Present at Time of Request | Malfunction Indicator Lamp is Off for this DTC
+FSC DTC U0401:68-48,U0401 - Invalid Data Received From ECM/PCM 'A',False,True,Event Information | Previously Set DTC - Not Present at Time of Request | Malfunction Indicator Lamp is Off for this DTC | Test not complete
+FSC DTC U0415:68-48,U0415 - Invalid Data Received From Anti-Lock Brake System (ABS) Control Module,False,True,Event Information | Previously Set DTC - Not Present at Time of Request | Malfunction Indicator Lamp is Off for this DTC | Test not complete
+FSC DTC C1001:92-08,C1001 - Vision System Camera,False,True,Performance Or Incorrect Operation | Previously Set DTC - Not Present at Time of Request | Malfunction Indicator Lamp is Off for this DTC
+FSC DTC C1001:97-08,C1001 - Vision System Camera,False,True,Component Or System Operation Obstructed Or Blocked | Previously Set DTC - Not Present at Time of Request | Malfunction Indicator Lamp is Off for this DTC
+PSM_MZ DTC B1B36:14-0A,B1B36 - Right Front Outer Sensor,True,False,Circuit Short To Ground Or Open | DTC Present at Time of Request | Malfunction Indicator Lamp is Off for this DTC
+PSM_MZ DTC B1B36:2A-08,B1B36 - Right Front Outer Sensor,False,True,Stuck in Range | Previously Set DTC - Not Present at Time of Request | Malfunction Indicator Lamp is Off for this DTC

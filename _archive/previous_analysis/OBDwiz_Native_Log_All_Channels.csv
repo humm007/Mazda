@@ -1,0 +1,152 @@
+file,pid_type,pid_uid,name,metric_unit,fresh_samples,min,median_fresh_samples,max,first_elapsed_seconds,last_elapsed_seconds
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,04,Calculated load value,%,63,0.0,19.607843137254903,28.235294117647058,0.4485976,55.2936283
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,05,Engine coolant temperature,°C,5,38.0,39.0,41.0,0.6879136,55.5327549
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,0B,Intake manifold absolute pressure,kPa,63,70.0,90.0,100.0,1.0708532,55.9156184
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,0C,Engine RPM,RPM,63,796.75,854.75,1367.75,0.831122,55.6739878
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,0D,Vehicle speed,km/h,64,0.0,0.0,0.0,0.0,54.9498241
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,0F,Intake air temperature,°C,17,11.0,11.0,11.0,0.9756595,55.8187756
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,10,Mass air flow rate,g/s,64,9.53307392996109,15.291828793774318,23.77431906614786,0.0476644,55.0045702
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,11,Absolute throttle position,%,63,5.490196078431373,10.196078431372548,52.94117647058823,0.2076182,55.0523593
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,1C,OBD requirements to which vehicle or engine is certified,,5,6.0,6.0,6.0,1.1658575,56.0114707
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,30,Number of warm-ups since DTCs cleared,,5,28.0,28.0,28.0,1.1122874,55.9643848
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,33,Barometric pressure,kPa,63,104.0,104.0,104.0,0.398644,55.2443273
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,42,Control module voltage,V,8,13.678,13.7985,14.031,0.5906186,55.435071
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,47,Absolute throttle position B,%,63,4.705882352941177,9.803921568627452,53.333333333333336,0.2551363,55.1005316
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,49,Accelerator pedal position D,%,63,0.0,0.39215686274509803,13.333333333333334,0.3020281,55.14739
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,4A,Accelerator pedal position E,%,63,0.0,0.0,11.76470588235294,0.3515499,55.1969553
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,51,Fuel type,,5,4.0,4.0,4.0,0.9256716,55.7657744
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,5C,Engine oil temperature,°C,8,39.0,40.0,41.0,0.7817462,55.6284306
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,5D,Fuel injection timing,deg,63,-1.5859375,-1.1484375,-0.1015625,0.8783277,55.7254477
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,66.1,Mass air flow sensor A,g/s,63,7.0625,14.78125,25.625,1.0231157,55.8675239
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,67.1,Engine coolant temperature 1,°C,5,38.0,39.0,41.0,0.7356956,55.5784895
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,67.2,Engine coolant temperature 2,°C,5,135.0,135.0,135.0,0.7356956,55.5784895
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,69.1,Commanded EGR A duty cycle/position,%,63,0.0,0.0,0.0,0.4893801,55.3345874
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,69.3,EGR A error,%,63,99.21875,99.21875,99.21875,0.4893801,55.3345874
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,69.4,Commanded EGR B duty cycle/position,%,63,0.0,0.0,0.0,0.4893801,55.3345874
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,69.6,EGR B error,%,63,99.21875,99.21875,99.21875,0.4893801,55.3345874
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,6D.1,Commanded fuel rail pressure A,kPa,63,40000.0,50820.0,57080.0,0.5436331,55.3875422
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,1,7A.1,DPF bank 1 delta pressure,kPa,63,5.5200000000000005,6.47,9.88,0.6332751,55.4846599
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,2,pw7WOX,Adapter voltage,V,33,13.8,13.9,14.0,0.0576529,56.0223932
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,11,1lg6UM,Instant CO2 rate,g/km,64,0.0,0.0,0.0,0.0476644,55.0045702
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,11,3lSoGe,Instant Fuel Economy,l/100 km,64,0.0,0.0,0.0,0.0476644,55.0045702
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,11,9syR5u,Fuel Rate,l/hr,64,3.1707108227075254,5.0860789931594175,7.9073645415277465,0.0476644,55.0045702
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,11,IW4GkF,Total Fuel Economy,l/100 km,64,0.0,0.0,0.0,0.0476644,55.0045702
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,11,gUYAHV,CO2 flow,g/s,64,2.0677410984738387,3.316825517143749,5.156693106806185,0.0476644,55.0045702
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,11,lu80Qi,Total CO2,kg,64,1.0699269664095026,1.1603279301491578,1.2576466860862596,0.0476644,55.0045702
+Engine_ON_Cold_Running__Native_Log_20261207_011955.dlg,17,yqhhvF,PID refresh rate,Hz,63,17.429357196669244,18.581845060572775,24.41160499046618,1.177883,56.0224072
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,04,Calculated load value,%,15,0.0,0.0,0.0,0.4505368,12.6159861
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,05,Engine coolant temperature,°C,1,9.0,9.0,9.0,0.7055369,0.7055369
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,0B,Intake manifold absolute pressure,kPa,15,100.0,100.0,100.0,1.0900571,12.9522856
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,0C,Engine RPM,RPM,15,0.0,0.0,0.0,0.8499492,12.8105896
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,0D,Vehicle speed,km/h,16,0.0,0.0,0.0,0.0,12.2818824
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,0F,Intake air temperature,°C,4,15.0,15.0,15.0,0.9924237,11.2043671
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,10,Mass air flow rate,g/s,16,0.622568093385214,0.622568093385214,0.622568093385214,0.0492222,12.3299406
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,11,Absolute throttle position,%,15,91.76470588235294,91.76470588235294,91.76470588235294,0.2038974,12.3772934
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,1C,OBD requirements to which vehicle or engine is certified,,1,6.0,6.0,6.0,1.1865526,1.1865526
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,30,Number of warm-ups since DTCs cleared,,1,28.0,28.0,28.0,1.1377919,1.1377919
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,33,Barometric pressure,kPa,15,104.0,104.0,104.0,0.4010265,12.5689798
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,42,Control module voltage,V,2,11.766,11.7965,11.827,0.6090334,9.4030292
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,47,Absolute throttle position B,%,15,91.76470588235294,91.76470588235294,91.76470588235294,0.2559122,12.425131
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,49,Accelerator pedal position D,%,15,0.0,0.0,0.0,0.3058989,12.4718652
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,4A,Accelerator pedal position E,%,15,0.0,0.0,0.0,0.3529017,12.5203028
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,51,Fuel type,,1,4.0,4.0,4.0,0.9454694,0.9454694
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,5C,Engine oil temperature,°C,2,10.0,10.0,10.0,0.7998407,9.4990143
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,5D,Fuel injection timing,deg,15,0.0,0.0,0.0,0.8968392,12.8571826
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,66.1,Mass air flow sensor A,g/s,15,0.625,0.625,0.625,1.0354946,12.9042064
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,67.1,Engine coolant temperature 1,°C,1,9.0,9.0,9.0,0.7541599,0.7541599
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,67.2,Engine coolant temperature 2,°C,1,135.0,135.0,135.0,0.7541599,0.7541599
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,69.1,Commanded EGR A duty cycle/position,%,15,0.0,0.0,0.0,0.5129211,12.660969
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,69.3,EGR A error,%,15,99.21875,99.21875,99.21875,0.5129211,12.660969
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,69.4,Commanded EGR B duty cycle/position,%,15,0.0,0.0,0.0,0.5129211,12.660969
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,69.6,EGR B error,%,15,99.21875,99.21875,99.21875,0.5129211,12.660969
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,6D.1,Commanded fuel rail pressure A,kPa,15,0.0,0.0,0.0,0.5548873,12.71289
+Ignition_ON_Engine_OFF__Native_Log_20261207_003625.dlg,1,7A.1,DPF bank 1 delta pressure,kPa,15,-0.08,-0.07,-0.05,0.6515477,12.755278
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,04,Calculated load value,%,9,0.0,0.0,0.0,0.4504722,7.5808115
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,05,Engine coolant temperature,°C,1,9.0,9.0,9.0,0.6902526,0.6902526
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,0B,Intake manifold absolute pressure,kPa,9,100.0,100.0,100.0,1.074379,7.9960418
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,0C,Engine RPM,RPM,9,0.0,0.0,0.0,0.8338156,7.8057088
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,0D,Vehicle speed,km/h,10,0.0,0.0,0.0,0.0,7.2457376
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,0F,Intake air temperature,°C,3,16.0,16.0,16.0,0.9767464,7.9016213
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,10,Mass air flow rate,g/s,10,0.622568093385214,0.622568093385214,0.622568093385214,0.0494078,7.2948462
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,11,Absolute throttle position,%,9,91.76470588235294,91.76470588235294,91.76470588235294,0.2102895,7.3415627
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,1C,OBD requirements to which vehicle or engine is certified,,1,6.0,6.0,6.0,1.1681722,1.1681722
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,30,Number of warm-ups since DTCs cleared,,1,28.0,28.0,28.0,1.1214158,1.1214158
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,33,Barometric pressure,kPa,9,104.0,104.0,104.0,0.4015756,7.5328257
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,42,Control module voltage,V,1,11.828,11.828,11.828,0.5935587,0.5935587
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,47,Absolute throttle position B,%,9,91.76470588235294,91.76470588235294,91.76470588235294,0.2566606,7.3828371
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,49,Accelerator pedal position D,%,9,0.0,0.0,0.0,0.3063992,7.4365916
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,4A,Accelerator pedal position E,%,9,0.0,0.0,0.0,0.3540605,7.4843263
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,51,Fuel type,,1,4.0,4.0,4.0,0.9281485,0.9281485
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,5C,Engine oil temperature,°C,1,10.0,10.0,10.0,0.7848737,0.7848737
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,5D,Fuel injection timing,deg,9,0.0,0.0,0.0,0.881265,7.8533243
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,66.1,Mass air flow sensor A,g/s,9,0.625,0.625,0.625,1.0195945,7.9492081
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,67.1,Engine coolant temperature 1,°C,1,9.0,9.0,9.0,0.7365156,0.7365156
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,67.2,Engine coolant temperature 2,°C,1,135.0,135.0,135.0,0.7365156,0.7365156
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,69.1,Commanded EGR A duty cycle/position,%,9,0.0,0.0,0.0,0.491926,7.6465159
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,69.3,EGR A error,%,9,99.21875,99.21875,99.21875,0.491926,7.6465159
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,69.4,Commanded EGR B duty cycle/position,%,9,0.0,0.0,0.0,0.491926,7.6465159
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,69.6,EGR B error,%,9,99.21875,99.21875,99.21875,0.491926,7.6465159
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,6D.1,Commanded fuel rail pressure A,kPa,9,0.0,0.0,0.0,0.5460912,7.7102768
+Ignition_ON_Engine_OFF__Native_Log_20261207_003655.dlg,1,7A.1,DPF bank 1 delta pressure,kPa,9,-0.08,-0.07,-0.06,0.6358357,7.7508953
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,04,Calculated load value,%,10,0.0,0.0,0.0,0.4487533,8.4110032
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,05,Engine coolant temperature,°C,1,9.0,9.0,9.0,0.7366936,0.7366936
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,0B,Intake manifold absolute pressure,kPa,10,100.0,100.0,100.0,1.1219822,8.7470167
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,0C,Engine RPM,RPM,10,0.0,0.0,0.0,0.8801699,8.6025839
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,0D,Vehicle speed,km/h,11,0.0,0.0,0.0,0.0,8.0761493
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,0F,Intake air temperature,°C,3,16.0,16.0,16.0,1.0220625,7.8179957
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,10,Mass air flow rate,g/s,11,0.622568093385214,0.622568093385214,0.622568093385214,0.0471276,8.1250319
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,11,Absolute throttle position,%,10,91.76470588235294,91.76470588235294,91.76470588235294,0.2073511,8.1705192
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,1C,OBD requirements to which vehicle or engine is certified,,1,6.0,6.0,6.0,1.2149878,1.2149878
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,30,Number of warm-ups since DTCs cleared,,1,28.0,28.0,28.0,1.1689552,1.1689552
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,33,Barometric pressure,kPa,10,104.0,104.0,104.0,0.3952741,8.3630586
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,42,Control module voltage,V,1,11.829,11.829,11.829,0.6245127,0.6245127
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,47,Absolute throttle position B,%,10,91.76470588235294,91.76470588235294,91.76470588235294,0.2560713,8.2212789
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,49,Accelerator pedal position D,%,10,0.0,0.0,0.0,0.3033491,8.261754
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,4A,Accelerator pedal position E,%,10,0.0,0.0,0.0,0.3527754,8.3155841
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,51,Fuel type,,1,4.0,4.0,4.0,0.9762941,0.9762941
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,5C,Engine oil temperature,°C,1,10.0,10.0,10.0,0.8302968,0.8302968
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,5D,Fuel injection timing,deg,10,0.0,0.0,0.0,0.9292373,8.6494536
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,66.1,Mass air flow sensor A,g/s,10,0.625,0.625,0.625,1.0721088,8.6984593
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,67.1,Engine coolant temperature 1,°C,1,9.0,9.0,9.0,0.7830903,0.7830903
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,67.2,Engine coolant temperature 2,°C,1,135.0,135.0,135.0,0.7830903,0.7830903
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,69.1,Commanded EGR A duty cycle/position,%,10,0.0,0.0,0.0,0.5130477,8.45387
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,69.3,EGR A error,%,10,99.21875,99.21875,99.21875,0.5130477,8.45387
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,69.4,Commanded EGR B duty cycle/position,%,10,0.0,0.0,0.0,0.5130477,8.45387
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,69.6,EGR B error,%,10,99.21875,99.21875,99.21875,0.5130477,8.45387
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,6D.1,Commanded fuel rail pressure A,kPa,10,0.0,0.0,0.0,0.5771676,8.5021674
+Ignition_ON_Engine_OFF__Native_Log_20261207_003705.dlg,1,7A.1,DPF bank 1 delta pressure,kPa,10,-0.08,-0.07,-0.06,0.6901189,8.5566872
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,04,Calculated load value,%,401,0.0,0.0,36.07843137254902,0.450719,369.1052298
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,05,Engine coolant temperature,°C,24,21.0,22.0,30.0,0.7036195,361.2018793
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,0B,Intake manifold absolute pressure,kPa,401,80.0,100.0,100.0,1.1224553,369.4913145
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,0C,Engine RPM,RPM,401,0.0,0.0,1865.25,0.8653984,369.3223498
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,0D,Vehicle speed,km/h,402,0.0,0.0,0.0,0.0,368.7704922
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,0F,Intake air temperature,°C,104,10.0,14.0,16.0,1.0087949,368.5124888
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,10,Mass air flow rate,g/s,402,0.622568093385214,0.622568093385214,33.03501945525292,0.0487023,368.8107207
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,11,Absolute throttle position,%,401,5.490196078431373,91.76470588235294,91.76470588235294,0.2103405,368.8643172
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,1C,OBD requirements to which vehicle or engine is certified,,24,6.0,6.0,6.0,1.2157652,361.7006488
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,30,Number of warm-ups since DTCs cleared,,24,28.0,28.0,28.0,1.162526,361.6541211
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,33,Barometric pressure,kPa,401,104.0,104.0,104.0,0.4006327,369.0514664
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,42,Control module voltage,V,43,11.776,12.051,13.885,0.6036264,361.077599
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,47,Absolute throttle position B,%,401,4.705882352941177,91.76470588235294,91.76470588235294,0.2567402,368.9132972
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,49,Accelerator pedal position D,%,401,0.0,0.0,20.0,0.3043942,368.9593239
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,4A,Accelerator pedal position E,%,401,0.0,0.0,18.03921568627451,0.3530326,369.0087306
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,51,Fuel type,,24,4.0,4.0,4.0,0.9607847,361.4610963
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,5C,Engine oil temperature,°C,43,26.0,27.0,30.0,0.8162469,361.3029775
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,5D,Fuel injection timing,deg,401,-3.0078125,0.0,0.21875,0.9132754,369.3762238
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,66.1,Mass air flow sensor A,g/s,401,0.625,0.625,32.46875,1.06785,369.4244703
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,67.1,Engine coolant temperature 1,°C,24,21.0,22.0,30.0,0.769471,361.2536127
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,67.2,Engine coolant temperature 2,°C,24,135.0,135.0,135.0,0.769471,361.2536127
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,69.1,Commanded EGR A duty cycle/position,%,401,0.0,0.0,22.352941176470587,0.4911313,369.1715611
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,69.3,EGR A error,%,401,99.21875,99.21875,99.21875,0.4911313,369.1715611
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,69.4,Commanded EGR B duty cycle/position,%,401,0.0,0.0,47.84313725490196,0.4911313,369.1715611
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,69.6,EGR B error,%,401,99.21875,99.21875,99.21875,0.4911313,369.1715611
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,6D.1,Commanded fuel rail pressure A,kPa,401,0.0,0.0,73750.0,0.5608701,369.2320676
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,1,7A.1,DPF bank 1 delta pressure,kPa,401,-0.15,-0.1,15.27,0.6510448,369.274286
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,2,pw7WOX,Adapter voltage,V,203,11.2,12.0,14.1,0.0595627,368.6187868
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,11,1lg6UM,Instant CO2 rate,g/km,402,0.0,0.0,0.0,0.0487023,368.8107207
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,11,3lSoGe,Instant Fuel Economy,l/100 km,402,0.0,0.0,0.0,0.0487023,368.8107207
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,11,9syR5u,Fuel Rate,l/hr,402,0.20706682923804248,0.20706682923804248,10.98748362644363,0.0487023,368.8107207
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,11,IW4GkF,Total Fuel Economy,l/100 km,402,0.0,0.0,0.0,0.0487023,368.8107207
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,11,gUYAHV,CO2 flow,g/s,402,0.13503615336972005,0.13503615336972005,7.1653558881807715,0.0487023,368.8107207
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,11,lu80Qi,Total CO2,kg,402,0.0634007285925375,0.0891650252517156,0.5094419552776263,0.0487023,368.8107207
+Mixed_Engine_OFF_Cold_Running__Native_Log_20261207_010845.dlg,17,yqhhvF,PID refresh rate,Hz,401,12.648131434228606,18.327536128787855,23.457604716343457,1.2275989,369.4913462
