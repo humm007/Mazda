@@ -1,0 +1,40 @@
+Reddit post, 22 Dec 2026. Attach: Mazda3_P2458_two_regens_22_Dec.png (no VIN, registration or name on it).
+Post first in r/mazda. A day later, post in r/MechanicAdvice. Put the Ilford question on its own in r/CarTalkUK.
+Don't post it everywhere at once: Reddit's spam filter removes identical posts.
+
+--- TITLE ---
+2016 Mazda3 2.2 SkyActiv-D (227k km): P2458 + flashing DPF light come back within minutes of every clear, after two "successful" 60-min static regens. Regen counter never moves. All data in pic.
+
+--- BODY ---
+Manual, UK (Ilford, East London). FORScan + OBDLink EX on a Mac (CrossOver), plus OBDwiz. Every value is in the picture.
+
+**Short version**
+- Two FORScan static regens (14 and 21 Dec), both "successful". DPF pressure at idle 2.4 → 0.2 kPa and PM_ACC ~9 → 0.07 g/L, so the filter reads clean. Exhaust pressure at idle is 103–106 kPa (Mazda spec about 100).
+- But PM_GEN only went 24.4 → 16.4, then 18.3 → 9.4. DPF_REG_CNT is stuck at 105 and REG_DIS at 957 km. The PCM never counted either regen.
+- After regen 1 the filter refilled in 75 km: PM_ACC 0.15 → 8.9 g/L, while PM_GEN rose only 1.7. That's about 5× faster than the PCM's own model.
+
+**Code clearing (this part confuses me)**
+- 14 Dec: FORScan's clear did nothing, twice. Even an old P0101 stayed. Only OBDwiz's "Clear Trouble Codes" worked.
+- OBDwiz never even shows P2458 (it only reads generic OBD2 codes), but its clear still wipes it. FORScan then shows P2458 back straight away with a fresh snapshot (distance since clear 0).
+- 21 Dec: FORScan's clear worked this time (all 17 modules empty). P2458 was back within 5 minutes, engine off.
+- So I think both tools can clear it and the engine computer just sets it again by itself. Is that what P2458 does?
+
+**Drive log, 21 Dec (FORScan, 44 min, 22 km, up to 82 km/h and 2,470 rpm, 34 lift-offs)**
+- No new codes, MIL off, DPF light flashing the whole time.
+- EGR valve follows its command: median gap 0.7 % (it was open 82 % of the time). EGR cooler bypass: 0.4 %. Intake shutter: 0.2°. Fuel rail pressure within 2 % of target.
+- MAF at idle 4.9 g/s. Exhaust temp max 441 °C. Coolant 84–85 °C. Battery 14.05 V.
+- Regen request (REG_REQ_A/F) Off the whole drive, so no auto regen was tried.
+- PM_ACC 7.0 → 8.9 g/L in those 22 km; PM_GEN 17.9 → 18.3. DPF pressure at idle was back to 2.4 kPa (0.25 straight after regen 1).
+- FORScan showed "error" for EGR actual position 136 times (1–7 s each) and for DPF pressure 60 times (about 0.6 s each). No other value did. In a later idle log DPF pressure dropped out 5 more times.
+
+**Questions**
+1. What actually clears this: a 3rd static regen, Mazda IDS "DPF data reset", or FORScan "Reset DPF learned values"? Is there any app other than dealer IDS that can do the Mazda DPF data reset?
+2. What makes PM_ACC run 5× ahead of PM_GEN? Injector washers, worn exhaust cam, turbo flap, carbon in the MAP sensor or intake, EGR? Both EGR plugs were found unplugged on 10 Dec (used valves) and are reconnected now.
+3. Could the "error" dropouts on EGR position and DPF pressure point to wiring or a sensor?
+4. Anyone near Ilford / East London: a Mazda diesel specialist with IDS you'd trust?
+
+The PCM's oil-dilution estimate went from 0 to 201 g after regen 2, so I'm checking the dipstick before anything else. Today I'm recording a 10-mile drive starting from a clean filter (PM_ACC 0.07) and will update. Thanks!
+
+--- r/CarTalkUK VERSION (short, local question) ---
+TITLE: Mazda diesel specialist near Ilford / East London? (2016 Mazda3 2.2 SkyActiv-D, DPF/P2458 issue)
+BODY: My DPF light keeps flashing and P2458 comes back after two forced regens, even though the DPF reads clean. I've done what I can with FORScan, and I think it needs someone with Mazda IDS/MDARS who knows the 2.2 SkyActiv-D (injector washers, exhaust cam, DPF data reset). Any independent you'd recommend around Ilford, Romford, Barking or Stratford? Dealers welcome too if they were good. Thanks!
