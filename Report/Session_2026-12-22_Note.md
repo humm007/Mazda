@@ -63,3 +63,21 @@ All modules clear except the PCM: **P2458:00-2C**, "DTC Maturing - Intermittent 
 3. **R12:** 10–15 min with F_Drive_Check, then a code read. Check that the lamp stays off and the regen count/distance.
 4. **TPMS initialisation** (checklist 1.12): with cold tyres, set 35 psi front and 33 psi rear. Then ignition ON and hold the TPMS set switch until the light flashes twice and it beeps.
 5. Still open for the garage: the fast soot build-up and the boost shortfall under load.
+
+## Plan for 23 December (before the Bristol trip)
+
+**Morning, before starting the engine, cold, on level ground:**
+1. **Dipstick photo.** Below X: the trip is fine, change the oil afterwards. At or above X: change the oil and filter before the trip.
+2. **Coolant** in the expansion tank, between MIN and MAX.
+3. **Brake fluid and washer fluid** levels.
+4. **Tyres:** cold pressures 35 psi front, 33 psi rear (2.4 / 2.3 bar). Check tread and sidewalls (no cuts or bulges).
+5. **TPMS initialisation:** after setting pressures, ignition ON, hold the TPMS set switch until the light flashes twice and it beeps. The system learns on the next drive.
+6. **Under the car near the exhaust and DPF:** look for anything melted, burnt or hanging after three hot regens. The two rubber pipes to the DPF pressure sensor must be attached and not split.
+7. **EGR connectors** still plugged in (found off on 10 Dec).
+8. **Lights:** headlights, brake lights and indicators.
+
+**Then:**
+9. **R12:** 10–15 min test drive with F_Drive_Check, then a code read. Look at DPF_LMP, PM_GEN, DPF_REG_CNT, REG_DIS, OIL_DIL and P2458. If the DPF light or engine light comes on, don't do the long trip.
+10. **P2458 (optional):** if it's still stored after R12, clear it once. Then switch the ignition off and on, and do a code read before starting. If it comes back at key-on, don't clear again; go to the garage.
+11. **Bristol trip:** keep the adapter connected and record with F_Drive_Check. If the DPF light comes back or starts flashing, come off the motorway and stop.
+12. **After the trip:** oil and filter change (if not done before), then oil reset.
