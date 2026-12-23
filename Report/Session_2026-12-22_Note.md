@@ -1,6 +1,6 @@
 # Mazda3 DPF: third static regeneration, 22 December 2026
 
-**The DPF light is off after the third static regeneration.** `PM_GEN` fell from **10.15 to 1.65 g/L**, and the lamp read Off in all 3,741 samples of the after-regen log. P2458 is still stored as an old intermittent record (MIL off, not failing now). The PCM's fuel-in-oil estimate doubled to **395 g**. All files are in `Raw_Data/Session_2026-12-22/` with `MANIFEST.csv`.
+**The DPF light went out after the third static regeneration.** `PM_GEN` fell from **10.15 to 1.65 g/L**, and the lamp read Off in all 3,741 samples of the after-regen log. The last scan showed `P2458:00-2C` as maturing/intermittent with the MIL off. The PCM's fuel-in-oil estimate doubled to **395 g**. All files are in `Raw_Data/Session_2026-12-22/` with `MANIFEST.csv`.
 
 ## Timeline
 
@@ -28,7 +28,7 @@
 | Peak EXHTEMP1 | 441 °C | 379 °C | 463 °C |
 | Boost shortfall under load (median) | 36 kPa | 23 kPa | 21 kPa |
 
-- The filter is physically clean. At the same air flow, pressure is about a quarter of the 21 Dec level.
+- At comparable air flow, the measured pressure difference across the DPF was about a quarter of the 21 Dec level.
 - Soot built up at about 0.05 g/L per km, half the 0.12 g/L per km seen up to 21 Dec. PM_GEN rose about 0.015 g/L per km.
 - EGR, intake shutter and fuel pressure followed their commands. The high EGR_ERR values occur only when EGR is commanded shut (a placeholder of 99.22). The "error" entries are read glitches.
 - On the drive home the engine stopped twice and restarted (at about 1 min and 15 min). Battery dipped to 11.4 V on the restarts. This fits i-stop, or a light stall when pulling away.
@@ -56,28 +56,23 @@
 
 All modules clear except the PCM: **P2458:00-2C**, "DTC Maturing - Intermittent at Time of Request", MIL off for this DTC. The freeze frame has 0 rpm, 0 s run time, CLR_DIST 0 and WARM_UPS 0, matching the key-on recurrence after the 21 Dec clear. The ABS C1031 (TPMS not calibrated) and U0401 codes no longer appear.
 
-## Next steps
+## 23 December handover
 
-1. **Don't clear P2458 tonight.** If it's still stored after the R12 test drive, clear it once. Then switch the ignition off and on, and do a code read before starting. If it returns at key-on even with PM_GEN at 1.65, don't clear again; go to the garage.
-2. **Cold dipstick tomorrow morning, before starting.** Below X: the Bristol trip is fine, change the oil afterwards. At or above X: change the oil before the trip.
-3. **R12:** 10–15 min with F_Drive_Check, then a code read. Check that the lamp stays off and the regen count/distance.
-4. **TPMS initialisation** (checklist 1.12): with cold tyres, set 35 psi front and 33 psi rear. Then ignition ON and hold the TPMS set switch until the light flashes twice and it beeps.
-5. Still open for the garage: the fast soot build-up and the boost shortfall under load.
+The owner reported a smooth 10-mile commute with the DPF light off and an unusual smell. The source of the smell, the dipstick reading and the R12 scan are still to be recorded. The 21 December clear was done while the DPF light was flashing, so the next test checks whether the code returns now that the light is off and the soot estimate is lower.
 
-## Plan for 23 December (before the Bristol trip)
+### Before setting off from work
 
-**Morning, before starting the engine, cold, on level ground:**
-1. **Dipstick photo.** Below X: the trip is fine, change the oil afterwards. At or above X: change the oil and filter before the trip.
-2. **Coolant** in the expansion tank, between MIN and MAX.
-3. **Brake fluid and washer fluid** levels.
-4. **Tyres:** cold pressures 35 psi front, 33 psi rear (2.4 / 2.3 bar). Check tread and sidewalls (no cuts or bulges).
-5. **TPMS initialisation:** after setting pressures, ignition ON, hold the TPMS set switch until the light flashes twice and it beeps. The system learns on the next drive.
-6. **Under the car near the exhaust and DPF:** look for anything melted, burnt or hanging after three hot regens. The two rubber pipes to the DPF pressure sensor must be attached and not split.
-7. **EGR connectors** still plugged in (found off on 10 Dec).
-8. **Lights:** headlights, brake lights and indicators.
+- **Oil and smell.** Check and photograph the dipstick on level ground before restarting. If the level is above MAX or visibly rising, speak to the garage before adding mileage. At the X mark or above, or if there are exhaust fumes inside the cabin, leave the car parked and arrange an inspection. A persistent strong fuel or burning smell, smoke or a visible leak also needs inspection before driving. [Mazda oil guidance](https://owners-manual.mazda.com/gen/en/mazda3/mazda3_8fj4ee16e/contents/07030402.html) · [HSE exhaust-fume guidance](https://www.hse.gov.uk/mvr/mechanical-repair/exhaust.htm)
+- **Tyres for two people and light luggage.** Set both fronts to **35 psi (2.4 bar)** and both rears to **33 psi (2.3 bar)**. The nearby Asda is suitable for a cold check if the car has been parked for a couple of hours and the drive there is under two miles at low speed. Leave warm tyres inflated and make the final adjustment when cold. After adjusting all four, switch the ignition on and hold TPMS SET until the light flashes twice and it beeps. [Door sticker](../Car_Photos/5_Labels_VIN_Fuses/2026-10-24_2057_Tyre_Pressure_Label.jpg) · [Michelin cold tyre guidance](https://www.michelin.co.uk/auto/advice/tyre-pressure/inflate-tyres) · [Mazda TPMS instructions](https://owners-manual.mazda.com/gen/en/mazda3/mazda3_8fj4ee16e/contents/05120101.html)
 
-**Then:**
-9. **R12:** 10–15 min test drive with F_Drive_Check, then a code read. Look at DPF_LMP, PM_GEN, DPF_REG_CNT, REG_DIS, OIL_DIL and P2458. If the DPF light or engine light comes on, don't do the long trip.
-10. **P2458 (optional):** if it's still stored after R12, clear it once. Then switch the ignition off and on, and do a code read before starting. If it comes back at key-on, don't clear again; go to the garage.
-11. **Bristol trip:** keep the adapter connected and record with F_Drive_Check. If the DPF light comes back or starts flashing, come off the motorway and stop.
-12. **After the trip:** oil and filter change (if not done before), then oil reset.
+### R12 on the Windows laptop
+
+1. Use the wired **OBDLink EX** with [FORScan for Windows](https://forscan.org/download.html). Run one diagnostic app at a time. Use [G_Regen2.PCM](../Setup_Profiles/G_Regen2.PCM) for this drive because it includes the regeneration count, distance and oil-dilution estimate along with the pressure and soot data.
+2. Park, switch the ignition on with the engine off, and save the **all-module scan and Mazda PCM freeze frame**. The last generic OBD read was clear while the Mazda PCM showed `P2458`. If `P2458` is gone, proceed to monitoring. If it is present/current or there is a new relevant fault, save the scan for the garage and skip the test drive.
+3. If `P2458` is still maturing/intermittent and the DPF lamp is off, a **single code clear** is reasonable after saving the original read. Switch the ignition fully off and back on, then rescan **before starting**. Leave the DPF and pressure sensor learned values in place. [Mazda code clearing and verification](https://mazda3.neocities.org/esicont/srvc/html/id0102s4154100)
+4. If it stays clear at key-on, the dipstick is in range and the smell has gone, log a **20–30 minute normal drive**. Save the live log and rescan after parking. Keep the pre-clear scan, post-key-cycle scan, drive CSV or FSL, and final scan together for the 23 December session. If the fault returns, save the new status and freeze frame and leave the code stored. If the DPF lamp flashes, end the drive safely and arrange inspection. [Mazda DPF warning guidance](https://owners-manual.mazda.com/gen/en/mazda3/mazda3_8fj4ee16e/contents/05160100.html)
+
+### Bristol decision and follow-up
+
+- Recheck the dipstick on level ground the next morning and compare with the previous reading. **Recommend changing the oil and filter before the Bristol round trip**, then resetting the engine-oil data after the change. `OIL_DIL` rose from 195.3 to 395.2 g during the third static regen. It is a PCM estimate, and a normal dipstick level cannot establish the oil's fuel content. If the code, warning or abnormal smell returns, get it checked before the trip. Also check coolant on a cold engine, brake and washer fluid levels, tyre condition and lights before departure. [Mazda oil service guidance](https://owners-manual.mazda.com/gen/en/mazda3/mazda3_8fj4ee16e/contents/07030402.html)
+- A clear scan after R12 is encouraging. On later normal drives, look for an automatic regen with soot falling and either the regeneration count advancing or the distance since regen resetting. The count and distance were unchanged after the third static regen. If P2458 returns or the pressure signal is erratic, ask a Mazda specialist to check exhaust pressure sensor No. 2, its pipework and connector, and verify the pressure signal before considering another regen or a learned-value reset. [Mazda P2458 workshop procedure](https://mazda3.neocities.org/esicont/srvc/html/id0102s4154100)

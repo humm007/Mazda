@@ -1,6 +1,8 @@
 # Mazda3 2.2 diesel — diagnostics folder
 
-**Start here:** `Report/Mazda_Test_Checklist.pdf`. It is the step-by-step plan, with what each test means.
+**23 December handover:** [After-work checks, Windows laptop setup and Bristol decision](Report/Session_2026-12-22_Note.md#23-december-handover).
+
+**Full diagnostic checklist:** [Mazda Test Checklist](Report/Mazda_Test_Checklist.pdf).
 
 [Tyre sizes, pressures and replacement choices](Report/Tyre_Reference.md)
 
@@ -21,4 +23,4 @@
 | `Charts/` | Two overview charts of the cold run. |
 | `_archive/` | Everything else from the first analysis (scripts, HTML/TXT copies of the report, decoded samples, old manifests), plus copies of 3 earlier AI summary files found in the CrossOver folders. Kept, not needed day to day. |
 
-New test sessions: save them in CrossOver under `C:\Mazda_check\Session_N`. They will be copied into `Raw_Data/Session_N` with checksums before analysis.
+Save new test sessions together on the diagnostic laptop, for example in `C:\Mazda_check\Session_2026-12-23`. Copy the original scans and logs into the matching `Raw_Data/Session_YYYY-MM-DD` folder and record their checksums when archiving them.
