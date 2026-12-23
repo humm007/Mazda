@@ -58,7 +58,22 @@ All modules clear except the PCM: **P2458:00-2C**, "DTC Maturing - Intermittent 
 
 ## 23 December handover
 
-The owner reported a smooth 10-mile commute with the DPF light off and an unusual smell. The source of the smell, the dipstick reading and the R12 scan are still to be recorded. The 21 December clear was done while the DPF light was flashing, so the next test checks whether the code returns now that the light is off and the soot estimate is lower.
+The owner reported a smooth 10-mile commute with the DPF light off and an unusual smell. The dipstick reading and engine-bay photos were recorded on 23 December (below). The source of the drive smell and the R12 scan are still to be recorded. The 21 December clear was done while the DPF light was flashing, so the next test checks whether the code returns now that the light is off and the soot estimate is lower.
+
+### Recorded on 23 December (13:53–13:55)
+
+- **Dipstick**, engine off since about 09:00, level ground: [photo 1](../Car_Photos/Oil%20dipstick/2026-12-23_1353_Oil_Dipstick_1.jpg) · [photo 2](../Car_Photos/Oil%20dipstick/2026-12-23_1354_Oil_Dipstick_2.jpg). Measured in pixels on both photos, the oil edge is **about 46–49% of the way from MAX (F) to X**. The stick was held tip-up, so the true level may be slightly lower. The owner's 22 December reading, about MAX + 10%, was taken **before** the third regen and not repeated after it. The rise therefore happened across the regen and matches the `OIL_DIL` jump from 195 to 395 g (about 0.47 L of diesel, if the estimate is right). Before the 14 December oil change the level was also midway between MAX and X.
+- **Against the gate below:** above MAX, but below X, and the rise is explained by the regen rather than by normal driving. Short local driving continues.
+- **Oil by hand:** smell and feel normal, according to the owner. A hand check cannot detect a few per cent of diesel.
+- **Engine bay**, cover off, 9 photos in `Car_Photos/Engine/`:
+  - The top of the engine is dry, with no oil around the cam cover or fuel rail, and the hoses are on.
+  - The grey 2-pin plug at the passenger end looks seated ([close-up](../Car_Photos/Engine/2026-12-23_1355_Engine_Passenger_End_Closeup.jpg)).
+  - The two round metal holes on the black bracket on the driver side are welded sleeves with bolts inside, not electrical sockets.
+  - The yellow fibre edge of the foil insulator behind the cam cover is frayed. Show the garage ([photo](../Car_Photos/Engine/2026-12-23_1355_Turbo_Exhaust_Manifold_Heat_Shield.jpg)).
+  - The injector seats are under the cam cover and not visible.
+- **DPF location:** not visible in any photo. On the 2.2 SkyActiv-D the DPF is part of the "catalytic converter" bolted behind the engine, against the bulkhead, under the insulator. Exhaust gas pressure sensor No. 2 sits on top of it with two clipped air hoses ([Mazda removal page and figures](https://mazda3.neocities.org/esicont/srvc/html/id0140z7443600.html)). Photographing those hoses needs a cold engine and the phone held down behind the engine. Removing the insulator is a garage job.
+- **Tailpipe:** clean, no soot (finger and cloth test). That is expected with an intact DPF. It says nothing about P2458 or the soot load.
+- **R12 scan:** still to be recorded.
 
 ### Before setting off from work
 
@@ -74,5 +89,16 @@ The owner reported a smooth 10-mile commute with the DPF light off and an unusua
 
 ### Bristol decision and follow-up
 
-- Recheck the dipstick on level ground the next morning and compare with the previous reading. **Recommend changing the oil and filter before the Bristol round trip**, then resetting the engine-oil data after the change. `OIL_DIL` rose from 195.3 to 395.2 g during the third static regen. It is a PCM estimate, and a normal dipstick level cannot establish the oil's fuel content. If the code, warning or abnormal smell returns, get it checked before the trip. Also check coolant on a cold engine, brake and washer fluid levels, tyre condition and lights before departure. [Mazda oil service guidance](https://owners-manual.mazda.com/gen/en/mazda3/mazda3_8fj4ee16e/contents/07030402.html)
+- **Revised 23 December: the Bristol round trip (about 300 miles) can go ahead on the current oil. Change the oil and filter soon after the trip.**
+  - The earlier advice to change the oil before the trip was stricter than Mazda's rule, which is to replace the oil when the level exceeds the X mark.
+  - The level is about halfway between MAX and X, and the rise is explained by the third static regen. `OIL_DIL` fell slightly (198 → 195 g) on the two warm drives. The oil is under 90 km old (Castrol EDGE 5W-30 C3, 14 December).
+  - `OIL_DIL` is a PCM estimate, and neither the dipstick nor a hand check can establish the oil's fuel content.
+- Conditions for the trip:
+  1. Next morning's cold dipstick, held level for the photo, is no higher than on 23 December.
+  2. R12 shows no current P2458 or new fault, and the DPF lamp is off.
+  3. No further static regen before or during the trip.
+  4. Check the dipstick in Bristol before the return leg. At or near X, change the oil there before driving back.
+  5. **DPF lamp steady:** with the engine warm (coolant 80 °C or more), drive at 20 km/h or more for about 15–20 minutes. **Flashing:** engine output is restricted. Stop safely and have the car inspected immediately. [Mazda DPF warning guidance](https://owners-manual.mazda.com/gen/en/mazda3/mazda3_8fj4ee16e/contents/05160100.html)
+- If the code, warning or abnormal smell returns, get it checked before the trip. Also check coolant on a cold engine, brake and washer fluid levels, tyre condition and lights before departure. [Mazda oil service guidance](https://owners-manual.mazda.com/gen/en/mazda3/mazda3_8fj4ee16e/contents/07030402.html)
+- The oil change after the trip will be the first one done at home: kit, parts and Mazda specs are in [DIY_Oil_Change_Kit.md](DIY_Oil_Change_Kit.md). If more regenerations are needed, do them first and change the oil afterwards. Reset the engine-oil data after the change.
 - A clear scan after R12 is encouraging. On later normal drives, look for an automatic regen with soot falling and either the regeneration count advancing or the distance since regen resetting. The count and distance were unchanged after the third static regen. If P2458 returns or the pressure signal is erratic, ask a Mazda specialist to check exhaust pressure sensor No. 2, its pipework and connector, and verify the pressure signal before considering another regen or a learned-value reset. [Mazda P2458 workshop procedure](https://mazda3.neocities.org/esicont/srvc/html/id0102s4154100)
