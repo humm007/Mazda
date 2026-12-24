@@ -1,0 +1,155 @@
+===OBD2_PCM DTC None===
+Successful DTC reading, no error codes found
+
+Module: On Board Diagnostic II (PCM)
+
+===END OBD2_PCM DTC None===
+
+===PCM DTC P2458:00-28===
+Code: P2458 - Particulate Filter Regeneration Duration Bank 1
+
+Status (-28):
+ - Previously Set DTC - Not Present at Time of Request
+ - Malfunction Indicator Lamp is Off for this DTC
+
+Module: Powertrain Control Module
+
+ Freeze Frame  #1:
+-DTC: ---  - DTC That Caused Required Snapshot Data Storage
+-LOAD: 0.00 % - Calculated Load Value
+-ECT: 81 °C - Engine coolant temperature
+-RPM: 0 1/min - Engine Revolutions Per Minute
+-VSS: 0.0 km/h - Vehicle Speed
+-IAT: 26 °C - Intake Air Temperature
+-MAF: 0.17 g/s - Mass Air Flow
+-TP: 90.98 % - Throttle Position
+-ISV_POS: 90.98 % - Intake Shatter Valve Position
+-RUNTM: 0 s - Time Since Engine Start
+-FRP: 0.0 kPa - Fuel Rail Pressure
+-FLI: 26.67 % - Fuel Level
+-WARM_UPS: 0   - Number Of Warm-ups Since DTCs Cleared
+-CLR_DIST: 0.0 km - Distance since diagnostic trouble codes cleared
+-BARO: 100.0 kPa - Barometric pressure
+-VPWR: 11.92 V - Control Module Voltage
+-TP_REL: 91.76 % - Relative Throttle Position
+-AAT: 26 °C - Ambient Air Temperature
+-IAT: 26 °C - Intake Air Temperature
+-APP_D: 0.00 % - Accelerator Pedal Position D
+-APP_E: 0.00 % - Accelerator Pedal Position E
+-TAC_PCT: 82.35 % - Commanded Throttle Actuator Control
+-ISV_DSD: 82.35 % - Intake Shatter Valve Control Desired
+-FUEL_TYPE: DSL  - Type of fuel currently being utilized by the vehicle
+-FRP_ABS: 0.0 kPa - Fuel Rail Pressure (Absolute)
+-APP_REL: 0.00 % - Accelerator Pedal Position Relative
+-EOT: 82 °C - Engine Oil Temperature
+-ECT2_SUP: Yes  - Engine Coolant Temperature Sensor 1 supported
+-ECT1_SUP: Yes  - Engine Coolant Temperature Sensor 1 supported
+-ECT2: 135 °C - Engine Coolant Temperature 2 - Voltage
+-ECT1: 81 °C - Engine Coolant Temperature Sensor 1
+===END PCM DTC P2458:00-28===
+
+===HUD_MZ DTC None===
+Successful DTC reading, no error codes found
+
+Module: Head Up Display
+
+===END HUD_MZ DTC None===
+
+===AM DTC None===
+Successful DTC reading, no error codes found
+
+Module: Amplifier Module
+
+===END AM DTC None===
+
+===CMU DTC None===
+Successful DTC reading, no error codes found
+
+Module: Connectivity Master Unit
+
+===END CMU DTC None===
+
+===ABS DTC None===
+Successful DTC reading, no error codes found
+
+Module: Antilock braking system
+
+===END ABS DTC None===
+
+===EPB DTC None===
+Successful DTC reading, no error codes found
+
+Module: Electric Parking Brake
+
+===END EPB DTC None===
+
+===RCM DTC None===
+Successful DTC reading, no error codes found
+
+Module: Restraint Control Module
+
+===END RCM DTC None===
+
+===AFS/ALM DTC None===
+Successful DTC reading, no error codes found
+
+Module: Adaptive Front Lighting System / Auto Leveling Module
+
+===END AFS/ALM DTC None===
+
+===SSU DTC None===
+Successful DTC reading, no error codes found
+
+Module: Start Stop Unit
+
+===END SSU DTC None===
+
+===EPS DTC None===
+Successful DTC reading, no error codes found
+
+Module: Electronic-Controlled Power Steering
+
+===END EPS DTC None===
+
+===F_BCM DTC None===
+Successful DTC reading, no error codes found
+
+Module: Front Body Control Module
+
+===END F_BCM DTC None===
+
+===IC DTC None===
+Successful DTC reading, no error codes found
+
+Module: Instrument Cluster
+
+===END IC DTC None===
+
+===FSC DTC None===
+Successful DTC reading, no error codes found
+
+Module: Forward Sensing Camera
+
+===END FSC DTC None===
+
+===R_BCM DTC None===
+Successful DTC reading, no error codes found
+
+Module: Rear Body Control Module
+
+===END R_BCM DTC None===
+
+===PSM_MZ DTC None===
+Successful DTC reading, no error codes found
+
+Module: Parking Sensor Module
+
+===END PSM_MZ DTC None===
+
+===EATC DTC None===
+Successful DTC reading, no error codes found
+
+Module: Electronic Automatic Temperature Control
+
+===END EATC DTC None===
+
